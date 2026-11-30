@@ -85,6 +85,15 @@ APPS = [
         "kind": "github",
         "repo": "Reukix/Reloc",
     },
+    {
+        "name": "WQManager",
+        "bundleIdentifier": "mumu.pduola.WQManager",
+        "developerName": "hseons",
+        "subtitle": "iOS 26+ 应用数据备份与缓存清理",
+        "localizedDescription": "iOS 26+ 应用数据管理：备份应用数据容器为可校验的 .wqbackup 包、安全还原、按应用清理缓存与临时文件，全程本地，无账号无云端。",
+        "kind": "github",
+        "repo": "hseons/WQManager",
+    },
 ]
 
 
