@@ -54,14 +54,14 @@
       "subtitle": "A full Android, inside one app",
       "localizedDescription": "A full Android system inside one app. No jailbreak, no JIT.",
       "version": "1.2.6",
-      "versionDate": "2026-11-29",
+      "versionDate": "2026-11-28",
       "versionDescription": "",
       "downloadURL": "https://dl.twoyi.ai/twoyi_1.2.6_940.ipa",
       "size": 612990792,
       "versions": [
         {
           "version": "1.2.6",
-          "date": "2026-11-29",
+          "date": "2026-11-28",
           "localizedDescription": "",
           "downloadURL": "https://dl.twoyi.ai/twoyi_1.2.6_940.ipa",
           "size": 612990792,
@@ -76,18 +76,18 @@
       "developerName": "zxfccmm4",
       "subtitle": "Native iOS SSH client with Ghostty terminal",
       "localizedDescription": "Native iOS/iPadOS & macOS SSH client with Ghostty terminal, live telemetry charts, SFTP and iCloud sync.",
-      "version": "0.4.2",
+      "version": "0.3.0",
       "versionDate": "2026-11-28",
-      "versionDescription": "### Added\n- **Dedicated MCP tab in the macOS sidebar with official client brand icons, one-click installer, and software management tools.** Added an **MCP** tab (`⌘6`) with equal-height Surge-style cards and official brand vector icons for Claude Code, Codex CLI, Cursor, Claude Desktop, Windsurf, VS Code, and Gemini CLI, one-click config install/update/uninstall, live JSON-RPC handshake verification, Tamio Skill installation, a categorized tool catalog, access controls, and cross-Mac activity logs. Expanded the MCP server with `get_app_status`, `list_groups`, `list_sessions`, `open_terminal`, `open_files`, `open_monitor`, `close_session`, `navigate_app`, and `update_app_settings` so AI clients can manage Tamio itself with user approval.\n- **Native GitHub Releases auto-updater on macOS.** Replaced the unconfigured upstream Sparkle feed with an end-to-end native updater checking `zxfccmm4/tamio` releases on GitHub, verifying SHA-256 digests when present, streaming DMG downloads with progress, stripping quarantine attributes for ad-hoc signed releases, and atomically swapping and relaunching `Tamio.app` across both Debug and Release builds.\n- **Live AI context window meter and in-place rolling compaction.** Added a clickable token-usage pill (`used / budget`) in the macOS Assistant header with quick presets up to `1M`, an **Auto-Compact Long Context** toggle, and on-demand **Compact In-Place** rolling summaries without losing the active conversation.\n- **Synchronized `CoreHaptics` tactile feedback for iOS SSH connection flight animation.** Added multi-phase tactile feedback across whole-earth dive, takeoff, orbital cruise sweep, and emerald touchdown — matching chart reveal haptics, user intensity settings (`Soft` / `Medium` / `Heavy`), and Reduce Motion gating, with a cancellable `UIImpactFeedbackGenerator` fallback and instant stop on tap-to-skip or dismiss.\n\n### Changed\n- **Significantly expanded AI Agent context capacity and operational memory.** Raised default co",
-      "downloadURL": "https://github.com/zxfccmm4/tamio/releases/download/v0.4.2/TamioMobile-v0.4.2.ipa",
-      "size": 34453716,
+      "versionDescription": "### Added\n- **Redesigned FlowDown-inspired AI Assistant & SSH Terminal Copilot across macOS and iOS.** Extracted a shared `Foundation/TamioAssistant` package (`TamioAssistant` core + `TamioAssistantUI` components) powered by `Lakr233/MarkdownView` with streaming fade-in, full GFM tables, syntax highlighting, and native **Insert** / **Run in SSH** / **Save as Snippet** actions inside shell code block headers. Consecutive thoughts and tool calls fold into a single **Activity Summary** row that opens a live-updating **Trace** sheet (with an optional **Inline Activity Steps** mode), every tool call asks the model for a human-readable `reason`, tool approvals morph in place inside the composer card with risk grading and scrollable full commands, and messages now support **Rewrite** presets, **View Raw**, **Redo (Edit)** in composer, **Delete w/ After**, and file/image/terminal-snapshot attachments.\n- **Automatic AI secret redaction.** Private keys, embedded URL passwords, HTTP authorization headers, well-known API/JWT tokens, and secret environment assignments are now scrubbed locally by default before terminal context or command output is sent to AI models or recorded in agent activity logs.\n- **MCP background jobs and per-host access control.** External agents and in-app AI can now run long commands asynchronously with `start_command`, `poll_command` (offset-based incremental output), and `stop_command`. Servers can be set to **Full Access**, **Read-Only** (`observe`), or **Disabled** for AI & MCP in Edit Server and Settings › MCP.\n- **Command risk grading and Ask / Agent modes for SSH AI Copilot.** Shell commands are classified locally as Read-only, Modify, or High Risk with explanations shown on approval dialogs and inline cards; high-risk commands always require explicit confirmation even during a 1-hour allowance. Terminal Copilot panels now support switching between read-only **Ask** mode (with one-click escalation to Agent mode) and full **Agent** mode.\n- **Atomi",
+      "downloadURL": "https://github.com/zxfccmm4/tamio/releases/download/v0.3.0/TamioMobile-v0.3.0.ipa",
+      "size": 30764431,
       "versions": [
         {
-          "version": "0.4.2",
+          "version": "0.3.0",
           "date": "2026-11-28",
-          "localizedDescription": "### Added\n- **Dedicated MCP tab in the macOS sidebar with official client brand icons, one-click installer, and software management tools.** Added an **MCP** tab (`⌘6`) with equal-height Surge-style cards and official brand vector icons for Claude Code, Codex CLI, Cursor, Claude Desktop, Windsurf, VS Code, and Gemini CLI, one-click config install/update/uninstall, live JSON-RPC handshake verification, Tamio Skill installation, a categorized tool catalog, access controls, and cross-Mac activity logs. Expanded the MCP server with `get_app_status`, `list_groups`, `list_sessions`, `open_terminal`, `open_files`, `open_monitor`, `close_session`, `navigate_app`, and `update_app_settings` so AI clients can manage Tamio itself with user approval.\n- **Native GitHub Releases auto-updater on macOS.** Replaced the unconfigured upstream Sparkle feed with an end-to-end native updater checking `zxfccmm4/tamio` releases on GitHub, verifying SHA-256 digests when present, streaming DMG downloads with progress, stripping quarantine attributes for ad-hoc signed releases, and atomically swapping and relaunching `Tamio.app` across both Debug and Release builds.\n- **Live AI context window meter and in-place rolling compaction.** Added a clickable token-usage pill (`used / budget`) in the macOS Assistant header with quick presets up to `1M`, an **Auto-Compact Long Context** toggle, and on-demand **Compact In-Place** rolling summaries without losing the active conversation.\n- **Synchronized `CoreHaptics` tactile feedback for iOS SSH connection flight animation.** Added multi-phase tactile feedback across whole-earth dive, takeoff, orbital cruise sweep, and emerald touchdown — matching chart reveal haptics, user intensity settings (`Soft` / `Medium` / `Heavy`), and Reduce Motion gating, with a cancellable `UIImpactFeedbackGenerator` fallback and instant stop on tap-to-skip or dismiss.\n\n### Changed\n- **Significantly expanded AI Agent context capacity and operational memory.** Raised default co",
-          "downloadURL": "https://github.com/zxfccmm4/tamio/releases/download/v0.4.2/TamioMobile-v0.4.2.ipa",
-          "size": 34453716
+          "localizedDescription": "### Added\n- **Redesigned FlowDown-inspired AI Assistant & SSH Terminal Copilot across macOS and iOS.** Extracted a shared `Foundation/TamioAssistant` package (`TamioAssistant` core + `TamioAssistantUI` components) powered by `Lakr233/MarkdownView` with streaming fade-in, full GFM tables, syntax highlighting, and native **Insert** / **Run in SSH** / **Save as Snippet** actions inside shell code block headers. Consecutive thoughts and tool calls fold into a single **Activity Summary** row that opens a live-updating **Trace** sheet (with an optional **Inline Activity Steps** mode), every tool call asks the model for a human-readable `reason`, tool approvals morph in place inside the composer card with risk grading and scrollable full commands, and messages now support **Rewrite** presets, **View Raw**, **Redo (Edit)** in composer, **Delete w/ After**, and file/image/terminal-snapshot attachments.\n- **Automatic AI secret redaction.** Private keys, embedded URL passwords, HTTP authorization headers, well-known API/JWT tokens, and secret environment assignments are now scrubbed locally by default before terminal context or command output is sent to AI models or recorded in agent activity logs.\n- **MCP background jobs and per-host access control.** External agents and in-app AI can now run long commands asynchronously with `start_command`, `poll_command` (offset-based incremental output), and `stop_command`. Servers can be set to **Full Access**, **Read-Only** (`observe`), or **Disabled** for AI & MCP in Edit Server and Settings › MCP.\n- **Command risk grading and Ask / Agent modes for SSH AI Copilot.** Shell commands are classified locally as Read-only, Modify, or High Risk with explanations shown on approval dialogs and inline cards; high-risk commands always require explicit confirmation even during a 1-hour allowance. Terminal Copilot panels now support switching between read-only **Ask** mode (with one-click escalation to Agent mode) and full **Agent** mode.\n- **Atomi",
+          "downloadURL": "https://github.com/zxfccmm4/tamio/releases/download/v0.3.0/TamioMobile-v0.3.0.ipa",
+          "size": 30764431
         }
       ]
     },
@@ -139,18 +139,18 @@
       "developerName": "Reukix",
       "subtitle": "虚拟定位与轨迹模拟",
       "localizedDescription": "基于本地回环的 iOS 虚拟定位与轨迹模拟：地图选点、沿真实道路规划轨迹、Apple 快捷指令支持。",
-      "version": "1.0.7",
-      "versionDate": "2026-11-29",
-      "versionDescription": "## Reloc v1.0.7\r\n\r\n### 更新\r\n\r\n- **内部地图方向箭头跟随**：Apple 地图与自绘瓦片地图（OSM / ArcGIS / 卫星）在轨迹模拟、虚拟摇杆及中段起跑预览时自动切换为可旋转方向箭头标点，实时随轨迹前进航向旋转（Apple 地图双指旋转视角时同步保持方向锁定）。\r\n- **手绘轨迹支持续画与分段撤销**：单指画完一节后支持保留绘图态，双指平移或缩放地图后可从蓝色终点磁吸续接下一节（靠近最初绿色起点松手自动闭合绕圈），退出绘图后也提供独立「续画」入口，撤销升级为最多 20 层分段撤销栈。\r\n- **轨迹模拟自由调节配速**：步行与跑步模式下支持按配速（步进 `5s/km`）直接滑动及 `-` / `+` 微调；点击配速或速度胶囊可在模拟前与模拟中途实时打开自由配速面板，支持精确到 1 秒的「分 / 秒」调节、常用配速一键切换及 `km/h` 直接输入。\r\n- **页面内一键切换预设路线**：轨迹卡片新增横向已保存预设快捷栏，一键切换已保存路线及对应配速、循环与停靠目标配置，标题栏右侧新增独立书签按钮快速保存当前路线。\r\n- **拟真卫星遥测与 EGM96 大地水准面**：在 `$GPGGA` / `$GPRMC` 报文中引入随时间自然缓慢波动的卫星数、HDOP、微漂移速度/航向与内置 EGM96 全球大地水准面起伏值，并新增 Stash 防回弹代理规则支持。\r\n- **新增阿拉伯语支持与动态 RTL 排版**：新增完整阿拉伯语（`ar`）界面与系统权限本地化（现共支持 6 种语言），修复阿拉伯语与其他语言动态切换后界面及画中画引导页未及时反转排版方向的问题；同步提供中 / 英 / 日 / 阿四语 README 与完整常见问题说明。\r\n\r\n---\r\n\r\n### What's New\r\n\r\n- **Directional Heading Arrow on Internal Maps**: Both Apple Maps and custom Web Mercator tile maps (OSM / ArcGIS / Satellite) now switch to a smoothly rotating directional arrow puck during trajectory simulation, joystick roaming, and mid-route start previews, staying aligned with movement bearing (including when rotating Apple Maps).\r\n- **Freehand Stroke Continuation & Multi-Segment Undo**: Stay in drawing mode after finishing a stroke to pan/zoom with two fingers and magnetically continue drawing from the blue tail dot (or return to the green start dot to close a loop), plus a dedicated Continue button on the route card and a 20-step segment undo stack.\r\n- **Free Pace & Speed Adjustment**: Walking and running modes now use a pace-native slider (`5s/km` steps) with `-` / `+` fine-step buttons; tap the pace/speed pill before or during live simulation to open the custom pace editor with 1-second minute/second controls, quick pace chips, and direct `km/h` input.\r\n- **In-Page One-Tap Preset Switcher**: Added a horizontal saved-presets strip directly inside the route card to switch saved routes (along with their pace, loop, and goal settings) in one tap, plus a direct bookmark button in the card header.\r\n- **R",
-      "downloadURL": "https://github.com/Reukix/Reloc/releases/download/v1.0.7/Reloc.ipa",
-      "size": 4749498,
+      "version": "1.0.5",
+      "versionDate": "2026-11-28",
+      "versionDescription": "## Reloc v1.0.5\n\n### 更新\n- 新增**轨迹模拟**模式：支持地图选点/搜索沿真实道路规划轨迹（多途经点、步行/跑步/骑行/驾车预设、实时调速、拟真波动、往返/循环及收藏路线）。\n- 新增 **Apple 快捷指令**支持：提供「开始虚拟定位」（选收藏点 → 启动定位 → 跳转系统定位页清缓存）与「关闭虚拟定位」（停止并跳转系统定位页恢复真实 GPS）两项快捷动作。\n- 移除常驻静默音频保活，改用纯原生定位后台模式，降低功耗并避免音频冲突。\n- 优化轨迹锁定与防冻结检测，脱锁时自动原地暂停等待重新锁定。\n- 最低系统支持降至 **iOS / iPadOS 16.0**（真机实测正常），并修复 iOS 16.0 日志页闪退问题。\n- 提示：超过 15 km 的跨城 / 跨国轨迹模拟建议开启飞行模式；远距离定格刷新若未生效，请再次关闭系统「定位服务」并延长等待时间后再重新开启。\n\n---\n\n### What's New\n- **Trajectory Simulation**: Plan road-snapped routes with multiple waypoints, Walk/Run/Cycle/Drive presets, live speed control, natural motion, round-trip/loop modes, and saved routes.\n- **Apple Shortcuts Support**: Two focused native actions — Start Virtual Location (pick favorite → start GPS → jump to Location Services to clear cache) and Stop Virtual Location (stop & jump to Location Services to restore real GPS).\n- **Native Background Mode**: Removed silent audio keep-alive in favor of pure native iOS background location mode for lower power and zero audio conflicts.\n- **Improved Trajectory Locking**: Added dead-reckoning freeze detection and auto-hold on lock loss.\n- **iOS / iPadOS 16.0 Support**: Verified on iOS/iPadOS 16.0+ devices and fixed an iOS 16.0 logs-view crash.\n- **Tips**: Use Airplane Mode for continuous routes >15 km away; for distant fixed locations that don't switch after 7s, turn Location Services off again and wait longer before re-enabling.\n",
+      "downloadURL": "https://github.com/Reukix/Reloc/releases/download/v1.0.5/Reloc.ipa",
+      "size": 3777311,
       "versions": [
         {
-          "version": "1.0.7",
-          "date": "2026-11-29",
-          "localizedDescription": "## Reloc v1.0.7\r\n\r\n### 更新\r\n\r\n- **内部地图方向箭头跟随**：Apple 地图与自绘瓦片地图（OSM / ArcGIS / 卫星）在轨迹模拟、虚拟摇杆及中段起跑预览时自动切换为可旋转方向箭头标点，实时随轨迹前进航向旋转（Apple 地图双指旋转视角时同步保持方向锁定）。\r\n- **手绘轨迹支持续画与分段撤销**：单指画完一节后支持保留绘图态，双指平移或缩放地图后可从蓝色终点磁吸续接下一节（靠近最初绿色起点松手自动闭合绕圈），退出绘图后也提供独立「续画」入口，撤销升级为最多 20 层分段撤销栈。\r\n- **轨迹模拟自由调节配速**：步行与跑步模式下支持按配速（步进 `5s/km`）直接滑动及 `-` / `+` 微调；点击配速或速度胶囊可在模拟前与模拟中途实时打开自由配速面板，支持精确到 1 秒的「分 / 秒」调节、常用配速一键切换及 `km/h` 直接输入。\r\n- **页面内一键切换预设路线**：轨迹卡片新增横向已保存预设快捷栏，一键切换已保存路线及对应配速、循环与停靠目标配置，标题栏右侧新增独立书签按钮快速保存当前路线。\r\n- **拟真卫星遥测与 EGM96 大地水准面**：在 `$GPGGA` / `$GPRMC` 报文中引入随时间自然缓慢波动的卫星数、HDOP、微漂移速度/航向与内置 EGM96 全球大地水准面起伏值，并新增 Stash 防回弹代理规则支持。\r\n- **新增阿拉伯语支持与动态 RTL 排版**：新增完整阿拉伯语（`ar`）界面与系统权限本地化（现共支持 6 种语言），修复阿拉伯语与其他语言动态切换后界面及画中画引导页未及时反转排版方向的问题；同步提供中 / 英 / 日 / 阿四语 README 与完整常见问题说明。\r\n\r\n---\r\n\r\n### What's New\r\n\r\n- **Directional Heading Arrow on Internal Maps**: Both Apple Maps and custom Web Mercator tile maps (OSM / ArcGIS / Satellite) now switch to a smoothly rotating directional arrow puck during trajectory simulation, joystick roaming, and mid-route start previews, staying aligned with movement bearing (including when rotating Apple Maps).\r\n- **Freehand Stroke Continuation & Multi-Segment Undo**: Stay in drawing mode after finishing a stroke to pan/zoom with two fingers and magnetically continue drawing from the blue tail dot (or return to the green start dot to close a loop), plus a dedicated Continue button on the route card and a 20-step segment undo stack.\r\n- **Free Pace & Speed Adjustment**: Walking and running modes now use a pace-native slider (`5s/km` steps) with `-` / `+` fine-step buttons; tap the pace/speed pill before or during live simulation to open the custom pace editor with 1-second minute/second controls, quick pace chips, and direct `km/h` input.\r\n- **In-Page One-Tap Preset Switcher**: Added a horizontal saved-presets strip directly inside the route card to switch saved routes (along with their pace, loop, and goal settings) in one tap, plus a direct bookmark button in the card header.\r\n- **R",
-          "downloadURL": "https://github.com/Reukix/Reloc/releases/download/v1.0.7/Reloc.ipa",
-          "size": 4749498
+          "version": "1.0.5",
+          "date": "2026-11-28",
+          "localizedDescription": "## Reloc v1.0.5\n\n### 更新\n- 新增**轨迹模拟**模式：支持地图选点/搜索沿真实道路规划轨迹（多途经点、步行/跑步/骑行/驾车预设、实时调速、拟真波动、往返/循环及收藏路线）。\n- 新增 **Apple 快捷指令**支持：提供「开始虚拟定位」（选收藏点 → 启动定位 → 跳转系统定位页清缓存）与「关闭虚拟定位」（停止并跳转系统定位页恢复真实 GPS）两项快捷动作。\n- 移除常驻静默音频保活，改用纯原生定位后台模式，降低功耗并避免音频冲突。\n- 优化轨迹锁定与防冻结检测，脱锁时自动原地暂停等待重新锁定。\n- 最低系统支持降至 **iOS / iPadOS 16.0**（真机实测正常），并修复 iOS 16.0 日志页闪退问题。\n- 提示：超过 15 km 的跨城 / 跨国轨迹模拟建议开启飞行模式；远距离定格刷新若未生效，请再次关闭系统「定位服务」并延长等待时间后再重新开启。\n\n---\n\n### What's New\n- **Trajectory Simulation**: Plan road-snapped routes with multiple waypoints, Walk/Run/Cycle/Drive presets, live speed control, natural motion, round-trip/loop modes, and saved routes.\n- **Apple Shortcuts Support**: Two focused native actions — Start Virtual Location (pick favorite → start GPS → jump to Location Services to clear cache) and Stop Virtual Location (stop & jump to Location Services to restore real GPS).\n- **Native Background Mode**: Removed silent audio keep-alive in favor of pure native iOS background location mode for lower power and zero audio conflicts.\n- **Improved Trajectory Locking**: Added dead-reckoning freeze detection and auto-hold on lock loss.\n- **iOS / iPadOS 16.0 Support**: Verified on iOS/iPadOS 16.0+ devices and fixed an iOS 16.0 logs-view crash.\n- **Tips**: Use Airplane Mode for continuous routes >15 km away; for distant fixed locations that don't switch after 7s, turn Location Services off again and wait longer before re-enabling.\n",
+          "downloadURL": "https://github.com/Reukix/Reloc/releases/download/v1.0.5/Reloc.ipa",
+          "size": 3777311
         }
       ]
     },
@@ -164,15 +164,6 @@
       "tintColor": "#1E8FC7",
       "category": "utilities",
       "versions": [
-        {
-          "version": "0.9.31",
-          "buildVersion": "116",
-          "date": "2026-11-28",
-          "size": 2291693,
-          "downloadURL": "https://github.com/kolbicz/WQFiles/releases/download/v0.9.31/WQFiles.ipa",
-          "localizedDescription": "Change a file's or folder's permissions in Get Info, Import as Backup of Apps Manager backups works on iOS 27.2.1, and \"Backup was edited\" names the files that changed.",
-          "minOSVersion": "26.0"
-        },
         {
           "version": "0.9.30",
           "buildVersion": "115",
@@ -703,11 +694,11 @@
       "versions": [
         {
           "version": "0.1.0",
-          "buildVersion": "98",
-          "date": "2026-11-28T11:10:43Z",
+          "buildVersion": "97",
+          "date": "2026-11-28T09:37:46Z",
           "downloadURL": "https://github.com/swipt-automation/swipt/releases/download/nightly/Swipt.ipa",
-          "size": 48265258,
-          "sha256": "946678d29f2f1f0f45cfd92d230fc741c8a69b5d000a8c65a348346d293e4133",
+          "size": 48265237,
+          "sha256": "03cf93481a2e3cf92610bc0709d15d8b1a9e41f3bb8897382dec6980de7616d1",
           "minOSVersion": "16.4"
         }
       ],
@@ -719,6 +710,27 @@
           "NSLocationWhenInUseUsageDescription": "Swipt gets your approximate location only to keep automating this device while you use other apps or the device is locked. It doesn’t keep your location or send it anywhere."
         }
       }
+    },
+    {
+      "name": "WQManager",
+      "bundleIdentifier": "mumu.pduola.WQManager",
+      "developerName": "hseons",
+      "subtitle": "iOS 26+ 应用数据备份与缓存清理",
+      "localizedDescription": "iOS 26+ 应用数据管理：备份应用数据容器为可校验的 .wqbackup 包、安全还原、按应用清理缓存与临时文件，全程本地，无账号无云端。",
+      "version": "0.6.1",
+      "versionDate": "2026-11-29",
+      "versionDescription": "**共享容器列出全部 App Group**\n\n- 列出本机所有 App Group 容器，每个带真实标识符与大小。\n- 任意可读的容器都能清理：别人的容器会先提示可能被共用，文件进回收站，随时还原。\n- 长按单个文件或文件夹可直接移到回收站。\n\n**安装**\n\n扩展与 App 容器数量在第二次启动后出现（首次启动为索引）。签名里保留 App Group 后重新安装即可。\n\n| 文件 | 说明 |\n| --- | --- |\n| `WQManager-0.6.1.ipa` | 0.6.1 (build 7)，ldid 签名，`mumu.pduola.WQManager` |\n| `WQManager-0.6.1.ipa.sha256` | SHA-256 |\n| `WQManager-0.6.1-dSYM.zip` | 调试符号 |\n\n```\n4af68eb34c3a7c268457bf8bc96c71f2f9738252d7eac56943b7ba28c08a186b  WQManager-0.6.1.ipa\n```\n",
+      "downloadURL": "https://github.com/hseons/WQManager/releases/download/v0.6.1/WQManager-0.6.1.ipa",
+      "size": 1057835,
+      "versions": [
+        {
+          "version": "0.6.1",
+          "date": "2026-11-29",
+          "localizedDescription": "**共享容器列出全部 App Group**\n\n- 列出本机所有 App Group 容器，每个带真实标识符与大小。\n- 任意可读的容器都能清理：别人的容器会先提示可能被共用，文件进回收站，随时还原。\n- 长按单个文件或文件夹可直接移到回收站。\n\n**安装**\n\n扩展与 App 容器数量在第二次启动后出现（首次启动为索引）。签名里保留 App Group 后重新安装即可。\n\n| 文件 | 说明 |\n| --- | --- |\n| `WQManager-0.6.1.ipa` | 0.6.1 (build 7)，ldid 签名，`mumu.pduola.WQManager` |\n| `WQManager-0.6.1.ipa.sha256` | SHA-256 |\n| `WQManager-0.6.1-dSYM.zip` | 调试符号 |\n\n```\n4af68eb34c3a7c268457bf8bc96c71f2f9738252d7eac56943b7ba28c08a186b  WQManager-0.6.1.ipa\n```\n",
+          "downloadURL": "https://github.com/hseons/WQManager/releases/download/v0.6.1/WQManager-0.6.1.ipa",
+          "size": 1057835
+        }
+      ]
     }
   ]
 }
