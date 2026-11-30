@@ -54,14 +54,14 @@
       "subtitle": "A full Android, inside one app",
       "localizedDescription": "A full Android system inside one app. No jailbreak, no JIT.",
       "version": "1.2.6",
-      "versionDate": "2026-11-28",
+      "versionDate": "2026-11-30",
       "versionDescription": "",
       "downloadURL": "https://dl.twoyi.ai/twoyi_1.2.6_940.ipa",
       "size": 612990792,
       "versions": [
         {
           "version": "1.2.6",
-          "date": "2026-11-28",
+          "date": "2026-11-30",
           "localizedDescription": "",
           "downloadURL": "https://dl.twoyi.ai/twoyi_1.2.6_940.ipa",
           "size": 612990792,
@@ -76,18 +76,18 @@
       "developerName": "zxfccmm4",
       "subtitle": "Native iOS SSH client with Ghostty terminal",
       "localizedDescription": "Native iOS/iPadOS & macOS SSH client with Ghostty terminal, live telemetry charts, SFTP and iCloud sync.",
-      "version": "0.3.0",
-      "versionDate": "2026-11-28",
-      "versionDescription": "### Added\n- **Redesigned FlowDown-inspired AI Assistant & SSH Terminal Copilot across macOS and iOS.** Extracted a shared `Foundation/TamioAssistant` package (`TamioAssistant` core + `TamioAssistantUI` components) powered by `Lakr233/MarkdownView` with streaming fade-in, full GFM tables, syntax highlighting, and native **Insert** / **Run in SSH** / **Save as Snippet** actions inside shell code block headers. Consecutive thoughts and tool calls fold into a single **Activity Summary** row that opens a live-updating **Trace** sheet (with an optional **Inline Activity Steps** mode), every tool call asks the model for a human-readable `reason`, tool approvals morph in place inside the composer card with risk grading and scrollable full commands, and messages now support **Rewrite** presets, **View Raw**, **Redo (Edit)** in composer, **Delete w/ After**, and file/image/terminal-snapshot attachments.\n- **Automatic AI secret redaction.** Private keys, embedded URL passwords, HTTP authorization headers, well-known API/JWT tokens, and secret environment assignments are now scrubbed locally by default before terminal context or command output is sent to AI models or recorded in agent activity logs.\n- **MCP background jobs and per-host access control.** External agents and in-app AI can now run long commands asynchronously with `start_command`, `poll_command` (offset-based incremental output), and `stop_command`. Servers can be set to **Full Access**, **Read-Only** (`observe`), or **Disabled** for AI & MCP in Edit Server and Settings › MCP.\n- **Command risk grading and Ask / Agent modes for SSH AI Copilot.** Shell commands are classified locally as Read-only, Modify, or High Risk with explanations shown on approval dialogs and inline cards; high-risk commands always require explicit confirmation even during a 1-hour allowance. Terminal Copilot panels now support switching between read-only **Ask** mode (with one-click escalation to Agent mode) and full **Agent** mode.\n- **Atomi",
-      "downloadURL": "https://github.com/zxfccmm4/tamio/releases/download/v0.3.0/TamioMobile-v0.3.0.ipa",
-      "size": 30764431,
+      "version": "0.5.0",
+      "versionDate": "2026-11-30",
+      "versionDescription": "### Added\n- **Live Dynamic Island and Lock Screen activity for running AI Assistant tasks on iOS.** Keeps a live presence in the Dynamic Island and Lock Screen while AI Assistant runs — showing the active phase (`Thinking`, `Running`, `Approval`, `Replying`), live elapsed timer, running SSH command or tool status, target servers, tool step count, multi-run badge, and background SSH session indicator. Alerts when a background tool needs approval, deep-links straight to the active conversation on tap (`tamio://assistant/<id>`), respects server redaction settings, transitions back to active SSH terminals on completion, or displays a brief completion/failure summary before dismissing.\n\n### Changed\n- **Redesigned the macOS AI Assistant workspace, providers manager, and SSH AI Copilot.** Moved Assistant controls into the native macOS Liquid Glass window toolbar (eliminating stacked top bars), upgraded the conversation history rail to an inset frosted-glass drawer with 2-line previews, relative timestamps, and pinned filters, brought official vector AI provider brand badges to macOS (toolbar, popovers, welcome hero, Terminal Copilot, and settings), redesigned the welcome view with live fleet status and one-click Ops Skills chips, refactored AI Providers & Preferences into a two-column Master-Detail sheet with a provider quick-pick grid, upgraded Ops Skills with category filter pills and a collapsible importer, aligned the composer and docked Terminal Copilot with Tamio's frosted-glass surfaces, and added a live running/approval indicator to the sidebar `Assistant` row.\n- **Refined the About pages and macOS About panel across macOS and iOS.** Upgraded macOS Settings › About with an interactive app-icon hero header, one-click version and system-diagnostics copy, a 6-card core capabilities grid, community and feedback links, a native Privacy Policy sheet, live update status indicators, clickable acknowledgement links, and a custom vibrant floating About panel (`Tamio › About ",
+      "downloadURL": "https://github.com/zxfccmm4/tamio/releases/download/v0.5.0/TamioMobile-v0.5.0.ipa",
+      "size": 34733519,
       "versions": [
         {
-          "version": "0.3.0",
-          "date": "2026-11-28",
-          "localizedDescription": "### Added\n- **Redesigned FlowDown-inspired AI Assistant & SSH Terminal Copilot across macOS and iOS.** Extracted a shared `Foundation/TamioAssistant` package (`TamioAssistant` core + `TamioAssistantUI` components) powered by `Lakr233/MarkdownView` with streaming fade-in, full GFM tables, syntax highlighting, and native **Insert** / **Run in SSH** / **Save as Snippet** actions inside shell code block headers. Consecutive thoughts and tool calls fold into a single **Activity Summary** row that opens a live-updating **Trace** sheet (with an optional **Inline Activity Steps** mode), every tool call asks the model for a human-readable `reason`, tool approvals morph in place inside the composer card with risk grading and scrollable full commands, and messages now support **Rewrite** presets, **View Raw**, **Redo (Edit)** in composer, **Delete w/ After**, and file/image/terminal-snapshot attachments.\n- **Automatic AI secret redaction.** Private keys, embedded URL passwords, HTTP authorization headers, well-known API/JWT tokens, and secret environment assignments are now scrubbed locally by default before terminal context or command output is sent to AI models or recorded in agent activity logs.\n- **MCP background jobs and per-host access control.** External agents and in-app AI can now run long commands asynchronously with `start_command`, `poll_command` (offset-based incremental output), and `stop_command`. Servers can be set to **Full Access**, **Read-Only** (`observe`), or **Disabled** for AI & MCP in Edit Server and Settings › MCP.\n- **Command risk grading and Ask / Agent modes for SSH AI Copilot.** Shell commands are classified locally as Read-only, Modify, or High Risk with explanations shown on approval dialogs and inline cards; high-risk commands always require explicit confirmation even during a 1-hour allowance. Terminal Copilot panels now support switching between read-only **Ask** mode (with one-click escalation to Agent mode) and full **Agent** mode.\n- **Atomi",
-          "downloadURL": "https://github.com/zxfccmm4/tamio/releases/download/v0.3.0/TamioMobile-v0.3.0.ipa",
-          "size": 30764431
+          "version": "0.5.0",
+          "date": "2026-11-30",
+          "localizedDescription": "### Added\n- **Live Dynamic Island and Lock Screen activity for running AI Assistant tasks on iOS.** Keeps a live presence in the Dynamic Island and Lock Screen while AI Assistant runs — showing the active phase (`Thinking`, `Running`, `Approval`, `Replying`), live elapsed timer, running SSH command or tool status, target servers, tool step count, multi-run badge, and background SSH session indicator. Alerts when a background tool needs approval, deep-links straight to the active conversation on tap (`tamio://assistant/<id>`), respects server redaction settings, transitions back to active SSH terminals on completion, or displays a brief completion/failure summary before dismissing.\n\n### Changed\n- **Redesigned the macOS AI Assistant workspace, providers manager, and SSH AI Copilot.** Moved Assistant controls into the native macOS Liquid Glass window toolbar (eliminating stacked top bars), upgraded the conversation history rail to an inset frosted-glass drawer with 2-line previews, relative timestamps, and pinned filters, brought official vector AI provider brand badges to macOS (toolbar, popovers, welcome hero, Terminal Copilot, and settings), redesigned the welcome view with live fleet status and one-click Ops Skills chips, refactored AI Providers & Preferences into a two-column Master-Detail sheet with a provider quick-pick grid, upgraded Ops Skills with category filter pills and a collapsible importer, aligned the composer and docked Terminal Copilot with Tamio's frosted-glass surfaces, and added a live running/approval indicator to the sidebar `Assistant` row.\n- **Refined the About pages and macOS About panel across macOS and iOS.** Upgraded macOS Settings › About with an interactive app-icon hero header, one-click version and system-diagnostics copy, a 6-card core capabilities grid, community and feedback links, a native Privacy Policy sheet, live update status indicators, clickable acknowledgement links, and a custom vibrant floating About panel (`Tamio › About ",
+          "downloadURL": "https://github.com/zxfccmm4/tamio/releases/download/v0.5.0/TamioMobile-v0.5.0.ipa",
+          "size": 34733519
         }
       ]
     },
@@ -97,18 +97,18 @@
       "developerName": "suversal",
       "subtitle": "iOS 27+ 本机虚拟定位与步行路线测试工具",
       "localizedDescription": "iOS 27+ 本机虚拟定位与步行路线测试工具。",
-      "version": "1.0.27",
-      "versionDate": "2026-11-26",
-      "versionDescription": "## WrapPin 1.0.27（Build 106）\n\n### 更新内容\n- **支持保存自定义路线**：可在“收藏与历史”中管理、重命名或删除已保存的自定义路线，一键载入路线途经点、坐标模式与速度。\n- **地图最近搜索记录**：在搜索框下方展示近期搜过的地点，点击即可快速复用。\n- **iOS 26+ Liquid Glass 与交互打磨**：适配 Liquid Glass 视觉风格，优化底部面板拖拽物理手感，以及首页地图、路线编辑和精确选点的浮层细节。\n\n### What's New\n- **Saved Custom Routes**: Save custom routes for reuse, rename or delete them in Saved Places, and reload their waypoints, coordinate mode and speed in one tap.\n- **Recent Map Searches**: Show recent searches below the map search bar for quick reuse without retyping.\n- **iOS 26+ Liquid Glass & Interaction Polish**: Refined Liquid Glass styling, smoother bottom-dock drag physics, and cleaner map overlays across the home map, route editors and precision picker.\n\n### 安装包与校验（iOS/iPadOS 18.0+，未签名）\n- **Standard（SideStore 推荐）**：`WrapPin-Standard-1.0.27-build106-unsigned.ipa`\n  - SHA-256: `e4391ec3f1c0bdc04d90551363fd85212e593cb74a0a40a1b4fec27611ecac1a`\n- **Tunnel（内置隧道，需匹配 Packet Tunnel 签名配置）**：`WrapPin-Tunnel-1.0.27-build106-unsigned.ipa`\n  - SHA-256: `4c20b5b1438e4da4aba38bc1cf0ddac716d008715f6d6d1330c51d260e665653`\n",
-      "downloadURL": "https://github.com/suversal/WrapPin/releases/download/v1.0.27/WrapPin-Standard-1.0.27-build106-unsigned.ipa",
-      "size": 7254821,
+      "version": "1.0.28",
+      "versionDate": "2026-11-29",
+      "versionDescription": "## WrapPin 1.0.28（Build 107）\n\n### 更新内容\n\n- 修复 iOS 26+ 返回与关闭按钮失效（#70）：修复自定义线路编辑器返回按钮、选点卡片及线路预览关闭按钮在 Liquid Glass 交互下无法触发的问题，并补齐图标按钮 44×44 点击热区。\n- 适配 iPhone Duo 与横屏双栏（#71）：支持 iPhone Duo 外屏、展开内屏及书本/桌面折痕避让，同时开放 iPhone 横屏双栏侧边栏与自定义线路宽屏分栏编辑。\n- 界面与安全区优化：修复精准选点控件贴入非对称安全区、较矮窗口弹窗截断及短屏底部面板碰撞问题。\n\n### What's New\n\n- Liquid Glass Back & Close Button Fixes (#70): Fixed back and close buttons failing to trigger in the custom route editor, location selection card, and route preview card on iOS 26+, and restored full 44×44 tap targets on icon buttons.\n- iPhone Duo & Landscape Split-Sidebar Adaptation (#71): Adapted layouts and orientations for iPhone Duo (outer display, unfolded inner display, and book/tabletop hinge postures) and enabled landscape sidebar layouts on iPhone, iPad, and custom route editing.\n- Safe-Area & Compact Viewport Polish: Kept precision selection controls clear of asymmetric safe areas, prevented modal card clipping on shorter screens, and avoided bottom-dock collisions on compact viewports.\n\n### 安装包与校验（iOS/iPadOS 18.0+，未签名）\n\n- Standard（SideStore 推荐）：`WrapPin-Standard-1.0.28-build107-unsigned.ipa`\n  - SHA-256: `8921ecb36b825e95c6b406467f1ecbc61e0a601df215c913df2bbf06d7892ee8`\n- Tunnel（内置隧道，需匹配 Packet Tunnel 签名配置）：`WrapPin-Tunnel-1.0.28-build107-unsigned.ipa`\n  - SHA-256: `5b3d3f3ba22a483b9906b02231ce921573c9529ed25b4abd8494c62d0c205423`",
+      "downloadURL": "https://github.com/suversal/WrapPin/releases/download/v1.0.28/WrapPin-Standard-1.0.28-build107-unsigned.ipa",
+      "size": 7290189,
       "versions": [
         {
-          "version": "1.0.27",
-          "date": "2026-11-26",
-          "localizedDescription": "## WrapPin 1.0.27（Build 106）\n\n### 更新内容\n- **支持保存自定义路线**：可在“收藏与历史”中管理、重命名或删除已保存的自定义路线，一键载入路线途经点、坐标模式与速度。\n- **地图最近搜索记录**：在搜索框下方展示近期搜过的地点，点击即可快速复用。\n- **iOS 26+ Liquid Glass 与交互打磨**：适配 Liquid Glass 视觉风格，优化底部面板拖拽物理手感，以及首页地图、路线编辑和精确选点的浮层细节。\n\n### What's New\n- **Saved Custom Routes**: Save custom routes for reuse, rename or delete them in Saved Places, and reload their waypoints, coordinate mode and speed in one tap.\n- **Recent Map Searches**: Show recent searches below the map search bar for quick reuse without retyping.\n- **iOS 26+ Liquid Glass & Interaction Polish**: Refined Liquid Glass styling, smoother bottom-dock drag physics, and cleaner map overlays across the home map, route editors and precision picker.\n\n### 安装包与校验（iOS/iPadOS 18.0+，未签名）\n- **Standard（SideStore 推荐）**：`WrapPin-Standard-1.0.27-build106-unsigned.ipa`\n  - SHA-256: `e4391ec3f1c0bdc04d90551363fd85212e593cb74a0a40a1b4fec27611ecac1a`\n- **Tunnel（内置隧道，需匹配 Packet Tunnel 签名配置）**：`WrapPin-Tunnel-1.0.27-build106-unsigned.ipa`\n  - SHA-256: `4c20b5b1438e4da4aba38bc1cf0ddac716d008715f6d6d1330c51d260e665653`\n",
-          "downloadURL": "https://github.com/suversal/WrapPin/releases/download/v1.0.27/WrapPin-Standard-1.0.27-build106-unsigned.ipa",
-          "size": 7254821
+          "version": "1.0.28",
+          "date": "2026-11-29",
+          "localizedDescription": "## WrapPin 1.0.28（Build 107）\n\n### 更新内容\n\n- 修复 iOS 26+ 返回与关闭按钮失效（#70）：修复自定义线路编辑器返回按钮、选点卡片及线路预览关闭按钮在 Liquid Glass 交互下无法触发的问题，并补齐图标按钮 44×44 点击热区。\n- 适配 iPhone Duo 与横屏双栏（#71）：支持 iPhone Duo 外屏、展开内屏及书本/桌面折痕避让，同时开放 iPhone 横屏双栏侧边栏与自定义线路宽屏分栏编辑。\n- 界面与安全区优化：修复精准选点控件贴入非对称安全区、较矮窗口弹窗截断及短屏底部面板碰撞问题。\n\n### What's New\n\n- Liquid Glass Back & Close Button Fixes (#70): Fixed back and close buttons failing to trigger in the custom route editor, location selection card, and route preview card on iOS 26+, and restored full 44×44 tap targets on icon buttons.\n- iPhone Duo & Landscape Split-Sidebar Adaptation (#71): Adapted layouts and orientations for iPhone Duo (outer display, unfolded inner display, and book/tabletop hinge postures) and enabled landscape sidebar layouts on iPhone, iPad, and custom route editing.\n- Safe-Area & Compact Viewport Polish: Kept precision selection controls clear of asymmetric safe areas, prevented modal card clipping on shorter screens, and avoided bottom-dock collisions on compact viewports.\n\n### 安装包与校验（iOS/iPadOS 18.0+，未签名）\n\n- Standard（SideStore 推荐）：`WrapPin-Standard-1.0.28-build107-unsigned.ipa`\n  - SHA-256: `8921ecb36b825e95c6b406467f1ecbc61e0a601df215c913df2bbf06d7892ee8`\n- Tunnel（内置隧道，需匹配 Packet Tunnel 签名配置）：`WrapPin-Tunnel-1.0.28-build107-unsigned.ipa`\n  - SHA-256: `5b3d3f3ba22a483b9906b02231ce921573c9529ed25b4abd8494c62d0c205423`",
+          "downloadURL": "https://github.com/suversal/WrapPin/releases/download/v1.0.28/WrapPin-Standard-1.0.28-build107-unsigned.ipa",
+          "size": 7290189
         }
       ]
     },
@@ -155,6 +155,27 @@
       ]
     },
     {
+      "name": "WQManager",
+      "bundleIdentifier": "mumu.pduola.WQManager",
+      "developerName": "hseons",
+      "subtitle": "iOS 26+ 应用数据备份与缓存清理",
+      "localizedDescription": "iOS 26+ 应用数据管理：备份应用数据容器为可校验的 .wqbackup 包、安全还原、按应用清理缓存与临时文件，全程本地，无账号无云端。",
+      "version": "0.6.1",
+      "versionDate": "2026-11-29",
+      "versionDescription": "**共享容器列出全部 App Group**\n\n- 列出本机所有 App Group 容器，每个带真实标识符与大小。\n- 任意可读的容器都能清理：别人的容器会先提示可能被共用，文件进回收站，随时还原。\n- 长按单个文件或文件夹可直接移到回收站。\n\n**安装**\n\n扩展与 App 容器数量在第二次启动后出现（首次启动为索引）。签名里保留 App Group 后重新安装即可。\n\n| 文件 | 说明 |\n| --- | --- |\n| `WQManager-0.6.1.ipa` | 0.6.1 (build 7)，ldid 签名，`mumu.pduola.WQManager` |\n| `WQManager-0.6.1.ipa.sha256` | SHA-256 |\n| `WQManager-0.6.1-dSYM.zip` | 调试符号 |\n\n```\n4af68eb34c3a7c268457bf8bc96c71f2f9738252d7eac56943b7ba28c08a186b  WQManager-0.6.1.ipa\n```\n",
+      "downloadURL": "https://github.com/hseons/WQManager/releases/download/v0.6.1/WQManager-0.6.1.ipa",
+      "size": 1057835,
+      "versions": [
+        {
+          "version": "0.6.1",
+          "date": "2026-11-29",
+          "localizedDescription": "**共享容器列出全部 App Group**\n\n- 列出本机所有 App Group 容器，每个带真实标识符与大小。\n- 任意可读的容器都能清理：别人的容器会先提示可能被共用，文件进回收站，随时还原。\n- 长按单个文件或文件夹可直接移到回收站。\n\n**安装**\n\n扩展与 App 容器数量在第二次启动后出现（首次启动为索引）。签名里保留 App Group 后重新安装即可。\n\n| 文件 | 说明 |\n| --- | --- |\n| `WQManager-0.6.1.ipa` | 0.6.1 (build 7)，ldid 签名，`mumu.pduola.WQManager` |\n| `WQManager-0.6.1.ipa.sha256` | SHA-256 |\n| `WQManager-0.6.1-dSYM.zip` | 调试符号 |\n\n```\n4af68eb34c3a7c268457bf8bc96c71f2f9738252d7eac56943b7ba28c08a186b  WQManager-0.6.1.ipa\n```\n",
+          "downloadURL": "https://github.com/hseons/WQManager/releases/download/v0.6.1/WQManager-0.6.1.ipa",
+          "size": 1057835
+        }
+      ]
+    },
+    {
       "name": "WQ Files",
       "bundleIdentifier": "cz.kolbi.wqfiles",
       "developerName": "kolbicz",
@@ -164,6 +185,24 @@
       "tintColor": "#1E8FC7",
       "category": "utilities",
       "versions": [
+        {
+          "version": "0.9.32",
+          "buildVersion": "117",
+          "date": "2026-11-30",
+          "size": 2368670,
+          "downloadURL": "https://github.com/kolbicz/WQFiles/releases/download/v0.9.32/WQFiles.ipa",
+          "localizedDescription": "Back up an app's App Groups (where WhatsApp and others keep most of their data), release notes in the app, file actions that work while searching, and the picked language now applies inside LiveContainer.",
+          "minOSVersion": "26.0"
+        },
+        {
+          "version": "0.9.31",
+          "buildVersion": "116",
+          "date": "2026-11-28",
+          "size": 2291693,
+          "downloadURL": "https://github.com/kolbicz/WQFiles/releases/download/v0.9.31/WQFiles.ipa",
+          "localizedDescription": "Change a file's or folder's permissions in Get Info, Import as Backup of Apps Manager backups works on iOS 27.2.1, and \"Backup was edited\" names the files that changed.",
+          "minOSVersion": "26.0"
+        },
         {
           "version": "0.9.30",
           "buildVersion": "115",
@@ -643,18 +682,18 @@
       "iconURL": "https://raw.githubusercontent.com/FrizzleM/SideInstaller/main/ios-app/Assets.xcassets/AppIcon.appiconset/AppIcon~ios-marketing.png",
       "subtitle": "An an app that installs Sidestore on iOS 27, fully on-device",
       "localizedDescription": "Install SideStore and LiveContainer directly on your iPhone. No PC required.",
-      "version": "2.2.0",
-      "versionDate": "2026-11-24T07:55:43Z",
-      "versionDescription": "# Added\n\n* JIT. Please keep SideInstaller in the background to keep JIT running\n* Sources. Add an AltStore-format source as an https link, an altstore:// or sidestore:// link, or a .json file. Thanks to @TinusTK (#143).\n* Shortcuts actions, such as location spoofing, app installing and app refreshing.\n* Pairing compatibility with ARMSX3\n\n\n# Fixed\n\n* Sign-in reports a current Mac again. 2.1.1 signed in as a Mac on macOS 10.15.7. Apple sometimes answers that Mac with a text-message code it never sends, or with -22410 or -23782. SideInstaller now signs in as the macOS 26.6 Mac it used up to 2.1.0, spelled \\\"Mac OS X\\\", and that Mac gets the code on trusted devices. The first sign-in with a password makes a new anisette identity, so Apple may ask for a code one more time.\n* SideStore gets client info Apple lets through. Since 20 November Apple has answered SideStore's default client info with HTTP 503 (SideStore #1745). After installing SideStore, SideInstaller now sets it to the same Mac, spelled \\\"Mac OS X\\\". If SideStore then fails with -22410, open its Settings › User Customizations, tick \\\"Keep header customizations\\\" and tap Reset adi.pb.",
-      "downloadURL": "https://github.com/FrizzleM/SideInstaller/releases/download/v2.2.0/SideInstaller.ipa",
-      "size": 11642855,
+      "version": "2.3.0",
+      "versionDate": "2026-11-30T08:02:46Z",
+      "versionDescription": "# Added\n\n* Mobile Data Mode (beta). On mobile data without Wi-Fi, SideInstaller can still reach the iPhone through Airplane Mode: it tells you when to turn it on and off, and keeps the connection it opened. Wi-Fi stays the stable way.\n* Release notes in the app, under About and on the update banner (#173).\n* Routes from KML, GeoJSON, JSON, CSV and plain text files, not only GPX.\n* Pairing compatibility with Ksign, StosDebug and Auto Capture\n\n\n# Changed\n\n* From iOS 26.4, the developer disk image goes on as a cryptex, as StikDebug does, so Location spoofing and JIT work on newer iPhones.\n\n\n# Fixed\n\n* Connections on iOS 27.2 no longer cut each other off.\n* A steadier tunnel (jktcp 0.1.8).\n* Sideloaded StikDebug gets the pairing file where it reads it.\n* An install that has to pair no longer waits for Wi-Fi.",
+      "downloadURL": "https://github.com/FrizzleM/SideInstaller/releases/download/v2.3.0/SideInstaller.ipa",
+      "size": 11924303,
       "versions": [
         {
-          "version": "2.2.0",
-          "date": "2026-11-24T07:55:43Z",
-          "downloadURL": "https://github.com/FrizzleM/SideInstaller/releases/download/v2.2.0/SideInstaller.ipa",
-          "localizedDescription": "# Added\n\n* JIT. Please keep SideInstaller in the background to keep JIT running\n* Sources. Add an AltStore-format source as an https link, an altstore:// or sidestore:// link, or a .json file. Thanks to @TinusTK (#143).\n* Shortcuts actions, such as location spoofing, app installing and app refreshing.\n* Pairing compatibility with ARMSX3\n\n\n# Fixed\n\n* Sign-in reports a current Mac again. 2.1.1 signed in as a Mac on macOS 10.15.7. Apple sometimes answers that Mac with a text-message code it never sends, or with -22410 or -23782. SideInstaller now signs in as the macOS 26.6 Mac it used up to 2.1.0, spelled \\\"Mac OS X\\\", and that Mac gets the code on trusted devices. The first sign-in with a password makes a new anisette identity, so Apple may ask for a code one more time.\n* SideStore gets client info Apple lets through. Since 20 November Apple has answered SideStore's default client info with HTTP 503 (SideStore #1745). After installing SideStore, SideInstaller now sets it to the same Mac, spelled \\\"Mac OS X\\\". If SideStore then fails with -22410, open its Settings › User Customizations, tick \\\"Keep header customizations\\\" and tap Reset adi.pb.",
-          "size": 11642855
+          "version": "2.3.0",
+          "date": "2026-11-30T08:02:46Z",
+          "downloadURL": "https://github.com/FrizzleM/SideInstaller/releases/download/v2.3.0/SideInstaller.ipa",
+          "localizedDescription": "# Added\n\n* Mobile Data Mode (beta). On mobile data without Wi-Fi, SideInstaller can still reach the iPhone through Airplane Mode: it tells you when to turn it on and off, and keeps the connection it opened. Wi-Fi stays the stable way.\n* Release notes in the app, under About and on the update banner (#173).\n* Routes from KML, GeoJSON, JSON, CSV and plain text files, not only GPX.\n* Pairing compatibility with Ksign, StosDebug and Auto Capture\n\n\n# Changed\n\n* From iOS 26.4, the developer disk image goes on as a cryptex, as StikDebug does, so Location spoofing and JIT work on newer iPhones.\n\n\n# Fixed\n\n* Connections on iOS 27.2 no longer cut each other off.\n* A steadier tunnel (jktcp 0.1.8).\n* Sideloaded StikDebug gets the pairing file where it reads it.\n* An install that has to pair no longer waits for Wi-Fi.",
+          "size": 11924303
         }
       ]
     },
@@ -694,11 +733,11 @@
       "versions": [
         {
           "version": "0.1.0",
-          "buildVersion": "97",
-          "date": "2026-11-28T09:37:46Z",
+          "buildVersion": "98",
+          "date": "2026-11-28T11:10:43Z",
           "downloadURL": "https://github.com/swipt-automation/swipt/releases/download/nightly/Swipt.ipa",
-          "size": 48265237,
-          "sha256": "03cf93481a2e3cf92610bc0709d15d8b1a9e41f3bb8897382dec6980de7616d1",
+          "size": 48265258,
+          "sha256": "946678d29f2f1f0f45cfd92d230fc741c8a69b5d000a8c65a348346d293e4133",
           "minOSVersion": "16.4"
         }
       ],
@@ -710,27 +749,6 @@
           "NSLocationWhenInUseUsageDescription": "Swipt gets your approximate location only to keep automating this device while you use other apps or the device is locked. It doesn’t keep your location or send it anywhere."
         }
       }
-    },
-    {
-      "name": "WQManager",
-      "bundleIdentifier": "mumu.pduola.WQManager",
-      "developerName": "hseons",
-      "subtitle": "iOS 26+ 应用数据备份与缓存清理",
-      "localizedDescription": "iOS 26+ 应用数据管理：备份应用数据容器为可校验的 .wqbackup 包、安全还原、按应用清理缓存与临时文件，全程本地，无账号无云端。",
-      "version": "0.6.1",
-      "versionDate": "2026-11-29",
-      "versionDescription": "**共享容器列出全部 App Group**\n\n- 列出本机所有 App Group 容器，每个带真实标识符与大小。\n- 任意可读的容器都能清理：别人的容器会先提示可能被共用，文件进回收站，随时还原。\n- 长按单个文件或文件夹可直接移到回收站。\n\n**安装**\n\n扩展与 App 容器数量在第二次启动后出现（首次启动为索引）。签名里保留 App Group 后重新安装即可。\n\n| 文件 | 说明 |\n| --- | --- |\n| `WQManager-0.6.1.ipa` | 0.6.1 (build 7)，ldid 签名，`mumu.pduola.WQManager` |\n| `WQManager-0.6.1.ipa.sha256` | SHA-256 |\n| `WQManager-0.6.1-dSYM.zip` | 调试符号 |\n\n```\n4af68eb34c3a7c268457bf8bc96c71f2f9738252d7eac56943b7ba28c08a186b  WQManager-0.6.1.ipa\n```\n",
-      "downloadURL": "https://github.com/hseons/WQManager/releases/download/v0.6.1/WQManager-0.6.1.ipa",
-      "size": 1057835,
-      "versions": [
-        {
-          "version": "0.6.1",
-          "date": "2026-11-29",
-          "localizedDescription": "**共享容器列出全部 App Group**\n\n- 列出本机所有 App Group 容器，每个带真实标识符与大小。\n- 任意可读的容器都能清理：别人的容器会先提示可能被共用，文件进回收站，随时还原。\n- 长按单个文件或文件夹可直接移到回收站。\n\n**安装**\n\n扩展与 App 容器数量在第二次启动后出现（首次启动为索引）。签名里保留 App Group 后重新安装即可。\n\n| 文件 | 说明 |\n| --- | --- |\n| `WQManager-0.6.1.ipa` | 0.6.1 (build 7)，ldid 签名，`mumu.pduola.WQManager` |\n| `WQManager-0.6.1.ipa.sha256` | SHA-256 |\n| `WQManager-0.6.1-dSYM.zip` | 调试符号 |\n\n```\n4af68eb34c3a7c268457bf8bc96c71f2f9738252d7eac56943b7ba28c08a186b  WQManager-0.6.1.ipa\n```\n",
-          "downloadURL": "https://github.com/hseons/WQManager/releases/download/v0.6.1/WQManager-0.6.1.ipa",
-          "size": 1057835
-        }
-      ]
     }
   ]
 }
