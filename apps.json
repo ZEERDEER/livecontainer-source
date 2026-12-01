@@ -53,22 +53,22 @@
       "developerName": "weishu",
       "subtitle": "A full Android, inside one app",
       "localizedDescription": "A full Android system inside one app. No jailbreak, no JIT.",
-      "version": "1.2.6",
-      "versionDate": "2026-11-30",
+      "version": "1.3.0",
+      "versionDate": "2026-12-01",
       "versionDescription": "",
-      "downloadURL": "https://dl.twoyi.ai/twoyi_1.2.6_940.ipa",
-      "size": 612990792,
+      "downloadURL": "https://dl.twoyi.ai/twoyi_1.3.0_954.ipa",
+      "size": 587841461,
       "versions": [
         {
-          "version": "1.2.6",
-          "date": "2026-11-30",
+          "version": "1.3.0",
+          "date": "2026-12-01",
           "localizedDescription": "",
-          "downloadURL": "https://dl.twoyi.ai/twoyi_1.2.6_940.ipa",
-          "size": 612990792,
-          "buildVersion": "940"
+          "downloadURL": "https://dl.twoyi.ai/twoyi_1.3.0_954.ipa",
+          "size": 587841461,
+          "buildVersion": "954"
         }
       ],
-      "buildVersion": "940"
+      "buildVersion": "954"
     },
     {
       "name": "Tamio",
@@ -76,18 +76,18 @@
       "developerName": "zxfccmm4",
       "subtitle": "Native iOS SSH client with Ghostty terminal",
       "localizedDescription": "Native iOS/iPadOS & macOS SSH client with Ghostty terminal, live telemetry charts, SFTP and iCloud sync.",
-      "version": "0.5.0",
-      "versionDate": "2026-11-30",
-      "versionDescription": "### Added\n- **Live Dynamic Island and Lock Screen activity for running AI Assistant tasks on iOS.** Keeps a live presence in the Dynamic Island and Lock Screen while AI Assistant runs — showing the active phase (`Thinking`, `Running`, `Approval`, `Replying`), live elapsed timer, running SSH command or tool status, target servers, tool step count, multi-run badge, and background SSH session indicator. Alerts when a background tool needs approval, deep-links straight to the active conversation on tap (`tamio://assistant/<id>`), respects server redaction settings, transitions back to active SSH terminals on completion, or displays a brief completion/failure summary before dismissing.\n\n### Changed\n- **Redesigned the macOS AI Assistant workspace, providers manager, and SSH AI Copilot.** Moved Assistant controls into the native macOS Liquid Glass window toolbar (eliminating stacked top bars), upgraded the conversation history rail to an inset frosted-glass drawer with 2-line previews, relative timestamps, and pinned filters, brought official vector AI provider brand badges to macOS (toolbar, popovers, welcome hero, Terminal Copilot, and settings), redesigned the welcome view with live fleet status and one-click Ops Skills chips, refactored AI Providers & Preferences into a two-column Master-Detail sheet with a provider quick-pick grid, upgraded Ops Skills with category filter pills and a collapsible importer, aligned the composer and docked Terminal Copilot with Tamio's frosted-glass surfaces, and added a live running/approval indicator to the sidebar `Assistant` row.\n- **Refined the About pages and macOS About panel across macOS and iOS.** Upgraded macOS Settings › About with an interactive app-icon hero header, one-click version and system-diagnostics copy, a 6-card core capabilities grid, community and feedback links, a native Privacy Policy sheet, live update status indicators, clickable acknowledgement links, and a custom vibrant floating About panel (`Tamio › About ",
-      "downloadURL": "https://github.com/zxfccmm4/tamio/releases/download/v0.5.0/TamioMobile-v0.5.0.ipa",
-      "size": 34733519,
+      "version": "0.6.0-b43",
+      "versionDate": "2026-12-01",
+      "versionDescription": "### Changes\n\n\n---\n### Downloads\n- **iOS / iPadOS**: `TamioMobile-v0.6.0-b43.ipa` (unsigned sideloadable IPA for AltStore, SideStore, Sideloadly, Feather, or TrollStore)\n- **macOS**: `Tamio-v0.6.0-b43-macOS.dmg` (ad-hoc signed DMG; right-click → Open on first launch if Gatekeeper prompts)\n",
+      "downloadURL": "https://github.com/zxfccmm4/tamio/releases/download/v0.6.0-b43/TamioMobile-v0.6.0-b43.ipa",
+      "size": 35001881,
       "versions": [
         {
-          "version": "0.5.0",
-          "date": "2026-11-30",
-          "localizedDescription": "### Added\n- **Live Dynamic Island and Lock Screen activity for running AI Assistant tasks on iOS.** Keeps a live presence in the Dynamic Island and Lock Screen while AI Assistant runs — showing the active phase (`Thinking`, `Running`, `Approval`, `Replying`), live elapsed timer, running SSH command or tool status, target servers, tool step count, multi-run badge, and background SSH session indicator. Alerts when a background tool needs approval, deep-links straight to the active conversation on tap (`tamio://assistant/<id>`), respects server redaction settings, transitions back to active SSH terminals on completion, or displays a brief completion/failure summary before dismissing.\n\n### Changed\n- **Redesigned the macOS AI Assistant workspace, providers manager, and SSH AI Copilot.** Moved Assistant controls into the native macOS Liquid Glass window toolbar (eliminating stacked top bars), upgraded the conversation history rail to an inset frosted-glass drawer with 2-line previews, relative timestamps, and pinned filters, brought official vector AI provider brand badges to macOS (toolbar, popovers, welcome hero, Terminal Copilot, and settings), redesigned the welcome view with live fleet status and one-click Ops Skills chips, refactored AI Providers & Preferences into a two-column Master-Detail sheet with a provider quick-pick grid, upgraded Ops Skills with category filter pills and a collapsible importer, aligned the composer and docked Terminal Copilot with Tamio's frosted-glass surfaces, and added a live running/approval indicator to the sidebar `Assistant` row.\n- **Refined the About pages and macOS About panel across macOS and iOS.** Upgraded macOS Settings › About with an interactive app-icon hero header, one-click version and system-diagnostics copy, a 6-card core capabilities grid, community and feedback links, a native Privacy Policy sheet, live update status indicators, clickable acknowledgement links, and a custom vibrant floating About panel (`Tamio › About ",
-          "downloadURL": "https://github.com/zxfccmm4/tamio/releases/download/v0.5.0/TamioMobile-v0.5.0.ipa",
-          "size": 34733519
+          "version": "0.6.0-b43",
+          "date": "2026-12-01",
+          "localizedDescription": "### Changes\n\n\n---\n### Downloads\n- **iOS / iPadOS**: `TamioMobile-v0.6.0-b43.ipa` (unsigned sideloadable IPA for AltStore, SideStore, Sideloadly, Feather, or TrollStore)\n- **macOS**: `Tamio-v0.6.0-b43-macOS.dmg` (ad-hoc signed DMG; right-click → Open on first launch if Gatekeeper prompts)\n",
+          "downloadURL": "https://github.com/zxfccmm4/tamio/releases/download/v0.6.0-b43/TamioMobile-v0.6.0-b43.ipa",
+          "size": 35001881
         }
       ]
     },
@@ -97,18 +97,18 @@
       "developerName": "suversal",
       "subtitle": "iOS 27+ 本机虚拟定位与步行路线测试工具",
       "localizedDescription": "iOS 27+ 本机虚拟定位与步行路线测试工具。",
-      "version": "1.0.28",
-      "versionDate": "2026-11-29",
-      "versionDescription": "## WrapPin 1.0.28（Build 107）\n\n### 更新内容\n\n- 修复 iOS 26+ 返回与关闭按钮失效（#70）：修复自定义线路编辑器返回按钮、选点卡片及线路预览关闭按钮在 Liquid Glass 交互下无法触发的问题，并补齐图标按钮 44×44 点击热区。\n- 适配 iPhone Duo 与横屏双栏（#71）：支持 iPhone Duo 外屏、展开内屏及书本/桌面折痕避让，同时开放 iPhone 横屏双栏侧边栏与自定义线路宽屏分栏编辑。\n- 界面与安全区优化：修复精准选点控件贴入非对称安全区、较矮窗口弹窗截断及短屏底部面板碰撞问题。\n\n### What's New\n\n- Liquid Glass Back & Close Button Fixes (#70): Fixed back and close buttons failing to trigger in the custom route editor, location selection card, and route preview card on iOS 26+, and restored full 44×44 tap targets on icon buttons.\n- iPhone Duo & Landscape Split-Sidebar Adaptation (#71): Adapted layouts and orientations for iPhone Duo (outer display, unfolded inner display, and book/tabletop hinge postures) and enabled landscape sidebar layouts on iPhone, iPad, and custom route editing.\n- Safe-Area & Compact Viewport Polish: Kept precision selection controls clear of asymmetric safe areas, prevented modal card clipping on shorter screens, and avoided bottom-dock collisions on compact viewports.\n\n### 安装包与校验（iOS/iPadOS 18.0+，未签名）\n\n- Standard（SideStore 推荐）：`WrapPin-Standard-1.0.28-build107-unsigned.ipa`\n  - SHA-256: `8921ecb36b825e95c6b406467f1ecbc61e0a601df215c913df2bbf06d7892ee8`\n- Tunnel（内置隧道，需匹配 Packet Tunnel 签名配置）：`WrapPin-Tunnel-1.0.28-build107-unsigned.ipa`\n  - SHA-256: `5b3d3f3ba22a483b9906b02231ce921573c9529ed25b4abd8494c62d0c205423`",
-      "downloadURL": "https://github.com/suversal/WrapPin/releases/download/v1.0.28/WrapPin-Standard-1.0.28-build107-unsigned.ipa",
-      "size": 7290189,
+      "version": "1.0.29",
+      "versionDate": "2026-11-30",
+      "versionDescription": "## WrapPin 1.0.29（Build 108）\n\n### 更新内容\n\n- 自定义路线支持「直线连接 / 步行 / 驾车」道路规划（#74）：选择起终点时可生成最多 3 条备选道路路线，添加途经点（最多 25 个）时按顺序沿道路规划，收藏与历史会同时保留原始途经点与道路轨迹以便离线秒开与再次编辑。\n- 修复关闭自定义路线预览残留终点选点（#75）：在未开启模拟前关闭自定义路线预览，直接退回未选中状态，不再变成路线终点的单点选点卡片。\n- 优化自定义路线停止模拟体验：停止模拟并恢复真实位置后，自动回到自定义路线编辑页，保留刚才的途经点、规划方式、坐标模式与速度，无需重新选点。\n\n### What's New\n\n- Custom Route Road Planning (#74): Added a Straight line / Walking / Driving routing selector to the custom route editor, with up to 3 alternative routes for 2-point routes, sequential road routing for up to 25 waypoints, and offline-cached saved road routes.\n- Fix Custom Route Preview Close (#75): Closing a custom route preview now clears the temporary destination pin instead of leaving the destination selected on the map.\n- Reopen Custom Route Editor on Stop: Stopping a custom route simulation automatically returns to the custom route editor with your waypoints, routing style, coordinate mode, and speed preserved.\n\n### 安装包与校验（iOS/iPadOS 18.0+，未签名）\n\n- Standard（SideStore 推荐）：`WrapPin-Standard-1.0.29-build108-unsigned.ipa`\n  - SHA-256: `4e50863757114cf4a3bc01fdca99affa11b523ada76c5e62b72fdad896753748`\n- Tunnel（内置隧道，需匹配 Packet Tunnel 签名配置）：`WrapPin-Tunnel-1.0.29-build108-unsigned.ipa`\n  - SHA-256: `2b00230736444015236743df295fbc38e25e0549cca20e8975b2c8042fa5b689`",
+      "downloadURL": "https://github.com/suversal/WrapPin/releases/download/v1.0.29/WrapPin-Standard-1.0.29-build108-unsigned.ipa",
+      "size": 7310602,
       "versions": [
         {
-          "version": "1.0.28",
-          "date": "2026-11-29",
-          "localizedDescription": "## WrapPin 1.0.28（Build 107）\n\n### 更新内容\n\n- 修复 iOS 26+ 返回与关闭按钮失效（#70）：修复自定义线路编辑器返回按钮、选点卡片及线路预览关闭按钮在 Liquid Glass 交互下无法触发的问题，并补齐图标按钮 44×44 点击热区。\n- 适配 iPhone Duo 与横屏双栏（#71）：支持 iPhone Duo 外屏、展开内屏及书本/桌面折痕避让，同时开放 iPhone 横屏双栏侧边栏与自定义线路宽屏分栏编辑。\n- 界面与安全区优化：修复精准选点控件贴入非对称安全区、较矮窗口弹窗截断及短屏底部面板碰撞问题。\n\n### What's New\n\n- Liquid Glass Back & Close Button Fixes (#70): Fixed back and close buttons failing to trigger in the custom route editor, location selection card, and route preview card on iOS 26+, and restored full 44×44 tap targets on icon buttons.\n- iPhone Duo & Landscape Split-Sidebar Adaptation (#71): Adapted layouts and orientations for iPhone Duo (outer display, unfolded inner display, and book/tabletop hinge postures) and enabled landscape sidebar layouts on iPhone, iPad, and custom route editing.\n- Safe-Area & Compact Viewport Polish: Kept precision selection controls clear of asymmetric safe areas, prevented modal card clipping on shorter screens, and avoided bottom-dock collisions on compact viewports.\n\n### 安装包与校验（iOS/iPadOS 18.0+，未签名）\n\n- Standard（SideStore 推荐）：`WrapPin-Standard-1.0.28-build107-unsigned.ipa`\n  - SHA-256: `8921ecb36b825e95c6b406467f1ecbc61e0a601df215c913df2bbf06d7892ee8`\n- Tunnel（内置隧道，需匹配 Packet Tunnel 签名配置）：`WrapPin-Tunnel-1.0.28-build107-unsigned.ipa`\n  - SHA-256: `5b3d3f3ba22a483b9906b02231ce921573c9529ed25b4abd8494c62d0c205423`",
-          "downloadURL": "https://github.com/suversal/WrapPin/releases/download/v1.0.28/WrapPin-Standard-1.0.28-build107-unsigned.ipa",
-          "size": 7290189
+          "version": "1.0.29",
+          "date": "2026-11-30",
+          "localizedDescription": "## WrapPin 1.0.29（Build 108）\n\n### 更新内容\n\n- 自定义路线支持「直线连接 / 步行 / 驾车」道路规划（#74）：选择起终点时可生成最多 3 条备选道路路线，添加途经点（最多 25 个）时按顺序沿道路规划，收藏与历史会同时保留原始途经点与道路轨迹以便离线秒开与再次编辑。\n- 修复关闭自定义路线预览残留终点选点（#75）：在未开启模拟前关闭自定义路线预览，直接退回未选中状态，不再变成路线终点的单点选点卡片。\n- 优化自定义路线停止模拟体验：停止模拟并恢复真实位置后，自动回到自定义路线编辑页，保留刚才的途经点、规划方式、坐标模式与速度，无需重新选点。\n\n### What's New\n\n- Custom Route Road Planning (#74): Added a Straight line / Walking / Driving routing selector to the custom route editor, with up to 3 alternative routes for 2-point routes, sequential road routing for up to 25 waypoints, and offline-cached saved road routes.\n- Fix Custom Route Preview Close (#75): Closing a custom route preview now clears the temporary destination pin instead of leaving the destination selected on the map.\n- Reopen Custom Route Editor on Stop: Stopping a custom route simulation automatically returns to the custom route editor with your waypoints, routing style, coordinate mode, and speed preserved.\n\n### 安装包与校验（iOS/iPadOS 18.0+，未签名）\n\n- Standard（SideStore 推荐）：`WrapPin-Standard-1.0.29-build108-unsigned.ipa`\n  - SHA-256: `4e50863757114cf4a3bc01fdca99affa11b523ada76c5e62b72fdad896753748`\n- Tunnel（内置隧道，需匹配 Packet Tunnel 签名配置）：`WrapPin-Tunnel-1.0.29-build108-unsigned.ipa`\n  - SHA-256: `2b00230736444015236743df295fbc38e25e0549cca20e8975b2c8042fa5b689`",
+          "downloadURL": "https://github.com/suversal/WrapPin/releases/download/v1.0.29/WrapPin-Standard-1.0.29-build108-unsigned.ipa",
+          "size": 7310602
         }
       ]
     },
@@ -118,18 +118,18 @@
       "developerName": "atomsprout",
       "subtitle": "Android 17 running inside an iOS app, without JIT",
       "localizedDescription": "Android 17 running inside an iOS app, without JIT.",
-      "version": "1.25",
-      "versionDate": "2026-11-28",
-      "versionDescription": "Android 17 inside an iPhone or iPad app, with no JIT and no jailbreak. Version 1.25 uses 0.45 GB less memory, starts faster, and keeps every app in the background where 1.24 ended a few: it no longer copies what it can share.\n\n**Nestvane is still for developers only.** The only way to run it is to sign the IPA with a paid Apple Developer Program membership (US$99 a year) and sideload it.\n\n## New in 1.25\n\n- **0.45 GB less memory.** When Android asked for memory to use later, a thread's stack or a region for its allocator, Nestvane wrote zeros through all of it first; and when Android mapped a file, Nestvane often copied the file's bytes where it could have shared the pages it already had. Both are gone: memory is given when it is first used, and the last page of a file, an app's own libraries and the code of every program that is started are shared, each process getting its own copy of a page only when it writes there. On an iPhone 14, 25 seconds after the start, the app uses 2.48 GB where 1.24 used 2.93 GB.\n- **A faster start.** Not writing those zeros also takes about 0.3 s off the start: 7.2 s to the Android home screen on an iPhone 14, where 1.24 took 7.5 s.\n- **Apps in the background stay.** Seven apps opened in turn for three rounds, with Settings pages in between: no app in the background was ended to make room, in three runs of the test. 1.24 ended two to five each run.\n- **Signal opens every time.** It opened about one time in seven: its libraries have to lie close to Android's own code, and that part of the address space was nearly filled by what Android reserves around each thread's stack, which never needed to be there. It now opens in about 6 seconds, five times of five. Other apps with many threads and libraries of their own will have met the same.\n- **Mihon opens**, to its welcome screen; it stopped as it started when last tried, on 1.13. Opera now reaches its start screen and stays there.\n\n## Start time\n\n**The boot check passed.** On an iPhone 14, the",
-      "downloadURL": "https://github.com/atomsprout/nestvane/releases/download/v1.25/Nestvane-1.25.ipa",
-      "size": 1283670546,
+      "version": "1.29",
+      "versionDate": "2026-12-01",
+      "versionDescription": "Android 17 inside an iPhone or iPad app, with no JIT and no jailbreak. Version 1.29 fixes a slower start on the iPhone 14 that came with the app stores in 1.27 and 1.28.\n\n**Nestvane is still for developers only.** The only way to run it is to sign the IPA with a paid Apple Developer Program membership (US$99 a year) and sideload it.\n\n## New in 1.29\n\n- **F-Droid is an ordinary app now.** In 1.27 and 1.28 it was part of the system, which Android sets up at every start: on an iPhone 14 that made the start 6 to 15% slower. Now it is installed once, after Android's first start, as an app like any other; until you open it, it does nothing at a start. You can uninstall it, and it will not come back. On a device updated from 1.27 or 1.28 the system's copy goes and the ordinary one is installed in its place, at the first start; F-Droid then fetches its catalogue again.\n- Everything else is as in 1.28, Termux included.\n\n## Start time\n\n**The boot check passed on both test devices.** On an iPhone 14, the median of five starts to the Android home screen is **7.5 s** (7530 ms; the five were 7809, 7439, 7530, 9215 and 7522), against the 7218 ms baseline: 4.3% slower, within the 5% that one build varies by, so it counts as level. 1.28 had measured 7663 and 8330 ms on that phone. On an iPad Air (M3), **6.1 s** (6087 ms), 6.4% faster than 1.28's 6504 ms, recorded as the new baseline.\n\n## Known problems\n\n- **What Termux runs is slow.** None of it is translated, so every instruction is interpreted: a one-line Python sum to a million takes about 15 seconds, and installing Python took about 35 minutes. Ctrl-Z (stopping a program) does nothing.\n- **Signing in to a Google account through the bundled microG was not tried in this version**; with microG installed by hand on 1.26 it worked on an iPhone 17 Pro. How much memory Google services take when on was not measured again (about 0.17 GB on 1.26).\n- **With many large apps open, those in the background are still ended sooner than on a phone",
+      "downloadURL": "https://github.com/atomsprout/nestvane/releases/download/v1.29/Nestvane-1.29.ipa",
+      "size": 1421403775,
       "versions": [
         {
-          "version": "1.25",
-          "date": "2026-11-28",
-          "localizedDescription": "Android 17 inside an iPhone or iPad app, with no JIT and no jailbreak. Version 1.25 uses 0.45 GB less memory, starts faster, and keeps every app in the background where 1.24 ended a few: it no longer copies what it can share.\n\n**Nestvane is still for developers only.** The only way to run it is to sign the IPA with a paid Apple Developer Program membership (US$99 a year) and sideload it.\n\n## New in 1.25\n\n- **0.45 GB less memory.** When Android asked for memory to use later, a thread's stack or a region for its allocator, Nestvane wrote zeros through all of it first; and when Android mapped a file, Nestvane often copied the file's bytes where it could have shared the pages it already had. Both are gone: memory is given when it is first used, and the last page of a file, an app's own libraries and the code of every program that is started are shared, each process getting its own copy of a page only when it writes there. On an iPhone 14, 25 seconds after the start, the app uses 2.48 GB where 1.24 used 2.93 GB.\n- **A faster start.** Not writing those zeros also takes about 0.3 s off the start: 7.2 s to the Android home screen on an iPhone 14, where 1.24 took 7.5 s.\n- **Apps in the background stay.** Seven apps opened in turn for three rounds, with Settings pages in between: no app in the background was ended to make room, in three runs of the test. 1.24 ended two to five each run.\n- **Signal opens every time.** It opened about one time in seven: its libraries have to lie close to Android's own code, and that part of the address space was nearly filled by what Android reserves around each thread's stack, which never needed to be there. It now opens in about 6 seconds, five times of five. Other apps with many threads and libraries of their own will have met the same.\n- **Mihon opens**, to its welcome screen; it stopped as it started when last tried, on 1.13. Opera now reaches its start screen and stays there.\n\n## Start time\n\n**The boot check passed.** On an iPhone 14, the",
-          "downloadURL": "https://github.com/atomsprout/nestvane/releases/download/v1.25/Nestvane-1.25.ipa",
-          "size": 1283670546
+          "version": "1.29",
+          "date": "2026-12-01",
+          "localizedDescription": "Android 17 inside an iPhone or iPad app, with no JIT and no jailbreak. Version 1.29 fixes a slower start on the iPhone 14 that came with the app stores in 1.27 and 1.28.\n\n**Nestvane is still for developers only.** The only way to run it is to sign the IPA with a paid Apple Developer Program membership (US$99 a year) and sideload it.\n\n## New in 1.29\n\n- **F-Droid is an ordinary app now.** In 1.27 and 1.28 it was part of the system, which Android sets up at every start: on an iPhone 14 that made the start 6 to 15% slower. Now it is installed once, after Android's first start, as an app like any other; until you open it, it does nothing at a start. You can uninstall it, and it will not come back. On a device updated from 1.27 or 1.28 the system's copy goes and the ordinary one is installed in its place, at the first start; F-Droid then fetches its catalogue again.\n- Everything else is as in 1.28, Termux included.\n\n## Start time\n\n**The boot check passed on both test devices.** On an iPhone 14, the median of five starts to the Android home screen is **7.5 s** (7530 ms; the five were 7809, 7439, 7530, 9215 and 7522), against the 7218 ms baseline: 4.3% slower, within the 5% that one build varies by, so it counts as level. 1.28 had measured 7663 and 8330 ms on that phone. On an iPad Air (M3), **6.1 s** (6087 ms), 6.4% faster than 1.28's 6504 ms, recorded as the new baseline.\n\n## Known problems\n\n- **What Termux runs is slow.** None of it is translated, so every instruction is interpreted: a one-line Python sum to a million takes about 15 seconds, and installing Python took about 35 minutes. Ctrl-Z (stopping a program) does nothing.\n- **Signing in to a Google account through the bundled microG was not tried in this version**; with microG installed by hand on 1.26 it worked on an iPhone 17 Pro. How much memory Google services take when on was not measured again (about 0.17 GB on 1.26).\n- **With many large apps open, those in the background are still ended sooner than on a phone",
+          "downloadURL": "https://github.com/atomsprout/nestvane/releases/download/v1.29/Nestvane-1.29.ipa",
+          "size": 1421403775
         }
       ]
     },
@@ -160,18 +160,18 @@
       "developerName": "hseons",
       "subtitle": "iOS 26+ 应用数据备份与缓存清理",
       "localizedDescription": "iOS 26+ 应用数据管理：备份应用数据容器为可校验的 .wqbackup 包、安全还原、按应用清理缓存与临时文件，全程本地，无账号无云端。",
-      "version": "0.6.1",
-      "versionDate": "2026-11-29",
-      "versionDescription": "**共享容器列出全部 App Group**\n\n- 列出本机所有 App Group 容器，每个带真实标识符与大小。\n- 任意可读的容器都能清理：别人的容器会先提示可能被共用，文件进回收站，随时还原。\n- 长按单个文件或文件夹可直接移到回收站。\n\n**安装**\n\n扩展与 App 容器数量在第二次启动后出现（首次启动为索引）。签名里保留 App Group 后重新安装即可。\n\n| 文件 | 说明 |\n| --- | --- |\n| `WQManager-0.6.1.ipa` | 0.6.1 (build 7)，ldid 签名，`mumu.pduola.WQManager` |\n| `WQManager-0.6.1.ipa.sha256` | SHA-256 |\n| `WQManager-0.6.1-dSYM.zip` | 调试符号 |\n\n```\n4af68eb34c3a7c268457bf8bc96c71f2f9738252d7eac56943b7ba28c08a186b  WQManager-0.6.1.ipa\n```\n",
-      "downloadURL": "https://github.com/hseons/WQManager/releases/download/v0.6.1/WQManager-0.6.1.ipa",
-      "size": 1057835,
+      "version": "0.6.2",
+      "versionDate": "2026-12-01",
+      "versionDescription": "**恢复工作台、Wi‑Fi 分享与换机迁移**\n\n- 恢复工作台：应用 → 某个 App → 恢复工作台，按时间倒序列出它的备份。先校验备份，再逐目录列出恢复后会新增、替换、清空的内容。备份页也能进入，那份看不到与当前数据的差异。\n- Wi‑Fi 分享：找回文件 → 选一个文件版本 → Wi‑Fi 分享，同网段设备用浏览器下载。15 分钟到期，离开页面就停。\n- Wi‑Fi 迁移：备份 → Wi‑Fi 迁移，整份备份打包成迁移包并给出迁移码。新机扫码、从照片识别或粘贴，核对 SHA‑256 后进恢复预检。\n- 接收页新增「从照片识别迁移码」：选截图或照片就能读，只认二维码，只接受通过校验的迁移码。\n- 修复检查更新把 0.6.1 判成有新版（WQMReleaseVersion 停在 0.5.0）。\n\n**安装**\n\nldid 签名，需重签并保留 App Group `group.mumu.wqmanager`（App 与分享扩展都要）。构建号 8，高于 0.6.1 的 7，覆盖安装是升级。\n\n| 文件 | 说明 |\n| --- | --- |\n| `WQManager-0.6.2.ipa` | 0.6.2 (build 8)，ldid 签名，`mumu.pduola.WQManager` |\n| `WQManager-0.6.2.ipa.sha256` | SHA-256 |\n| `WQManager-0.6.2-dSYM.zip` | 调试符号 |\n\n```\n170a804d86cb8d79328a4c8bc131f4e70725365b60ad3adef27bafff328bf5c6  WQManager-0.6.2.ipa\n```\n",
+      "downloadURL": "https://github.com/hseons/WQManager/releases/download/v0.6.2/WQManager-0.6.2.ipa",
+      "size": 1137838,
       "versions": [
         {
-          "version": "0.6.1",
-          "date": "2026-11-29",
-          "localizedDescription": "**共享容器列出全部 App Group**\n\n- 列出本机所有 App Group 容器，每个带真实标识符与大小。\n- 任意可读的容器都能清理：别人的容器会先提示可能被共用，文件进回收站，随时还原。\n- 长按单个文件或文件夹可直接移到回收站。\n\n**安装**\n\n扩展与 App 容器数量在第二次启动后出现（首次启动为索引）。签名里保留 App Group 后重新安装即可。\n\n| 文件 | 说明 |\n| --- | --- |\n| `WQManager-0.6.1.ipa` | 0.6.1 (build 7)，ldid 签名，`mumu.pduola.WQManager` |\n| `WQManager-0.6.1.ipa.sha256` | SHA-256 |\n| `WQManager-0.6.1-dSYM.zip` | 调试符号 |\n\n```\n4af68eb34c3a7c268457bf8bc96c71f2f9738252d7eac56943b7ba28c08a186b  WQManager-0.6.1.ipa\n```\n",
-          "downloadURL": "https://github.com/hseons/WQManager/releases/download/v0.6.1/WQManager-0.6.1.ipa",
-          "size": 1057835
+          "version": "0.6.2",
+          "date": "2026-12-01",
+          "localizedDescription": "**恢复工作台、Wi‑Fi 分享与换机迁移**\n\n- 恢复工作台：应用 → 某个 App → 恢复工作台，按时间倒序列出它的备份。先校验备份，再逐目录列出恢复后会新增、替换、清空的内容。备份页也能进入，那份看不到与当前数据的差异。\n- Wi‑Fi 分享：找回文件 → 选一个文件版本 → Wi‑Fi 分享，同网段设备用浏览器下载。15 分钟到期，离开页面就停。\n- Wi‑Fi 迁移：备份 → Wi‑Fi 迁移，整份备份打包成迁移包并给出迁移码。新机扫码、从照片识别或粘贴，核对 SHA‑256 后进恢复预检。\n- 接收页新增「从照片识别迁移码」：选截图或照片就能读，只认二维码，只接受通过校验的迁移码。\n- 修复检查更新把 0.6.1 判成有新版（WQMReleaseVersion 停在 0.5.0）。\n\n**安装**\n\nldid 签名，需重签并保留 App Group `group.mumu.wqmanager`（App 与分享扩展都要）。构建号 8，高于 0.6.1 的 7，覆盖安装是升级。\n\n| 文件 | 说明 |\n| --- | --- |\n| `WQManager-0.6.2.ipa` | 0.6.2 (build 8)，ldid 签名，`mumu.pduola.WQManager` |\n| `WQManager-0.6.2.ipa.sha256` | SHA-256 |\n| `WQManager-0.6.2-dSYM.zip` | 调试符号 |\n\n```\n170a804d86cb8d79328a4c8bc131f4e70725365b60ad3adef27bafff328bf5c6  WQManager-0.6.2.ipa\n```\n",
+          "downloadURL": "https://github.com/hseons/WQManager/releases/download/v0.6.2/WQManager-0.6.2.ipa",
+          "size": 1137838
         }
       ]
     },
@@ -665,6 +665,15 @@
       "iconURL": "https://raw.githubusercontent.com/imxieyi/Kernarium/main/sideload/andarium.png",
       "versions": [
         {
+          "version": "1.2",
+          "buildVersion": "19",
+          "date": "2026-12-01",
+          "localizedDescription": "New: Android fills the whole screen by default, with a Screen area choice on Home. Music and podcasts keep playing after you leave Andarium, and Picture in Picture keeps Android in a small window. JIT turns on by itself when StikDebug attaches, with a Turn on JIT control on Home. Send feedback by email from the Info menu. Side keys that fade when idle, safe mode and a Magisk app reinstall with root on, ADB over network from a terminal app on the device, and a warning when the installation lacks the Increased Memory Limit capability.\n\nFixed: Android failing to start on some devices with iOS 26, some 32-bit apps closing as soon as they open, Android losing the location while the device stays still. Android also starts faster.",
+          "downloadURL": "https://github.com/imxieyi/Kernarium/releases/download/andarium-1.2/Andarium-1.2-19.ipa",
+          "size": 1269242800,
+          "minOSVersion": "26.0"
+        },
+        {
           "version": "1.1",
           "buildVersion": "16",
           "date": "2026-11-23",
@@ -682,18 +691,18 @@
       "iconURL": "https://raw.githubusercontent.com/FrizzleM/SideInstaller/main/ios-app/Assets.xcassets/AppIcon.appiconset/AppIcon~ios-marketing.png",
       "subtitle": "An an app that installs Sidestore on iOS 27, fully on-device",
       "localizedDescription": "Install SideStore and LiveContainer directly on your iPhone. No PC required.",
-      "version": "2.3.0",
-      "versionDate": "2026-11-30T08:02:46Z",
-      "versionDescription": "# Added\n\n* Mobile Data Mode (beta). On mobile data without Wi-Fi, SideInstaller can still reach the iPhone through Airplane Mode: it tells you when to turn it on and off, and keeps the connection it opened. Wi-Fi stays the stable way.\n* Release notes in the app, under About and on the update banner (#173).\n* Routes from KML, GeoJSON, JSON, CSV and plain text files, not only GPX.\n* Pairing compatibility with Ksign, StosDebug and Auto Capture\n\n\n# Changed\n\n* From iOS 26.4, the developer disk image goes on as a cryptex, as StikDebug does, so Location spoofing and JIT work on newer iPhones.\n\n\n# Fixed\n\n* Connections on iOS 27.2 no longer cut each other off.\n* A steadier tunnel (jktcp 0.1.8).\n* Sideloaded StikDebug gets the pairing file where it reads it.\n* An install that has to pair no longer waits for Wi-Fi.",
-      "downloadURL": "https://github.com/FrizzleM/SideInstaller/releases/download/v2.3.0/SideInstaller.ipa",
-      "size": 11924303,
+      "version": "2.4.0",
+      "versionDate": "2026-11-30T22:11:26Z",
+      "versionDescription": "## Brand new siboot\r\n\r\nSiboot now has a SideInstaller-like UI and has almost any feature sideinstaller has. This includes being able to install any app (Sidestore, Livecontainer, Altstore, Madeira or custom .ipas) and use any tool (JIT, Pairing, Certificates, etc.)\r\n\r\n## Siboot now uses rootshell\r\n\r\nSince Open Minis has been taken down from the App Store, the app has now migrated to rootshell. Hopefully Apple won’t be as mean as they were last time\r\n\r\n## v2.4.0 changes\r\n\r\n- New “My Apps” tab, where users can view the apps they have side loaded with their account’s free dev cert and refresh them at any time (as long as they were installed by Sideinstaller). This was already available in the tools but adding a tab for it makes it easier for users to be aware of.",
+      "downloadURL": "https://github.com/FrizzleM/SideInstaller/releases/download/v2.4.0/SideInstaller.ipa",
+      "size": 11989802,
       "versions": [
         {
-          "version": "2.3.0",
-          "date": "2026-11-30T08:02:46Z",
-          "downloadURL": "https://github.com/FrizzleM/SideInstaller/releases/download/v2.3.0/SideInstaller.ipa",
-          "localizedDescription": "# Added\n\n* Mobile Data Mode (beta). On mobile data without Wi-Fi, SideInstaller can still reach the iPhone through Airplane Mode: it tells you when to turn it on and off, and keeps the connection it opened. Wi-Fi stays the stable way.\n* Release notes in the app, under About and on the update banner (#173).\n* Routes from KML, GeoJSON, JSON, CSV and plain text files, not only GPX.\n* Pairing compatibility with Ksign, StosDebug and Auto Capture\n\n\n# Changed\n\n* From iOS 26.4, the developer disk image goes on as a cryptex, as StikDebug does, so Location spoofing and JIT work on newer iPhones.\n\n\n# Fixed\n\n* Connections on iOS 27.2 no longer cut each other off.\n* A steadier tunnel (jktcp 0.1.8).\n* Sideloaded StikDebug gets the pairing file where it reads it.\n* An install that has to pair no longer waits for Wi-Fi.",
-          "size": 11924303
+          "version": "2.4.0",
+          "date": "2026-11-30T22:11:26Z",
+          "downloadURL": "https://github.com/FrizzleM/SideInstaller/releases/download/v2.4.0/SideInstaller.ipa",
+          "localizedDescription": "## Brand new siboot\r\n\r\nSiboot now has a SideInstaller-like UI and has almost any feature sideinstaller has. This includes being able to install any app (Sidestore, Livecontainer, Altstore, Madeira or custom .ipas) and use any tool (JIT, Pairing, Certificates, etc.)\r\n\r\n## Siboot now uses rootshell\r\n\r\nSince Open Minis has been taken down from the App Store, the app has now migrated to rootshell. Hopefully Apple won’t be as mean as they were last time\r\n\r\n## v2.4.0 changes\r\n\r\n- New “My Apps” tab, where users can view the apps they have side loaded with their account’s free dev cert and refresh them at any time (as long as they were installed by Sideinstaller). This was already available in the tools but adding a tab for it makes it easier for users to be aware of.",
+          "size": 11989802
         }
       ]
     },
@@ -733,11 +742,11 @@
       "versions": [
         {
           "version": "0.1.0",
-          "buildVersion": "98",
-          "date": "2026-11-28T11:10:43Z",
+          "buildVersion": "99",
+          "date": "2026-12-01T13:56:48Z",
           "downloadURL": "https://github.com/swipt-automation/swipt/releases/download/nightly/Swipt.ipa",
-          "size": 48265258,
-          "sha256": "946678d29f2f1f0f45cfd92d230fc741c8a69b5d000a8c65a348346d293e4133",
+          "size": 48264251,
+          "sha256": "d98e1d87bd5bce4bfe799660f41cdd2140a81c440d166790558cc02468d8bc85",
           "minOSVersion": "16.4"
         }
       ],
