@@ -53,22 +53,22 @@
       "developerName": "weishu",
       "subtitle": "A full Android, inside one app",
       "localizedDescription": "A full Android system inside one app. No jailbreak, no JIT.",
-      "version": "1.3.0",
-      "versionDate": "2026-12-01",
+      "version": "1.4.0",
+      "versionDate": "2026-12-03",
       "versionDescription": "",
-      "downloadURL": "https://dl.twoyi.ai/twoyi_1.3.0_954.ipa",
-      "size": 587841461,
+      "downloadURL": "https://dl.twoyi.ai/twoyi_1.4.0_958.ipa",
+      "size": 588993608,
       "versions": [
         {
-          "version": "1.3.0",
-          "date": "2026-12-01",
+          "version": "1.4.0",
+          "date": "2026-12-03",
           "localizedDescription": "",
-          "downloadURL": "https://dl.twoyi.ai/twoyi_1.3.0_954.ipa",
-          "size": 587841461,
-          "buildVersion": "954"
+          "downloadURL": "https://dl.twoyi.ai/twoyi_1.4.0_958.ipa",
+          "size": 588993608,
+          "buildVersion": "958"
         }
       ],
-      "buildVersion": "954"
+      "buildVersion": "958"
     },
     {
       "name": "Tamio",
@@ -76,18 +76,18 @@
       "developerName": "zxfccmm4",
       "subtitle": "Native iOS SSH client with Ghostty terminal",
       "localizedDescription": "Native iOS/iPadOS & macOS SSH client with Ghostty terminal, live telemetry charts, SFTP and iCloud sync.",
-      "version": "0.6.0-b43",
-      "versionDate": "2026-12-01",
-      "versionDescription": "### Changes\n\n\n---\n### Downloads\n- **iOS / iPadOS**: `TamioMobile-v0.6.0-b43.ipa` (unsigned sideloadable IPA for AltStore, SideStore, Sideloadly, Feather, or TrollStore)\n- **macOS**: `Tamio-v0.6.0-b43-macOS.dmg` (ad-hoc signed DMG; right-click → Open on first launch if Gatekeeper prompts)\n",
-      "downloadURL": "https://github.com/zxfccmm4/tamio/releases/download/v0.6.0-b43/TamioMobile-v0.6.0-b43.ipa",
-      "size": 35001881,
+      "version": "0.7.1-b51",
+      "versionDate": "2026-12-02",
+      "versionDescription": "### Changes\n\n\n---\n### Downloads\n- **iOS / iPadOS**: `TamioMobile-v0.7.1-b51.ipa` (unsigned sideloadable IPA for AltStore, SideStore, Sideloadly, Feather, or TrollStore)\n- **macOS**: `Tamio-v0.7.1-b51-macOS.dmg` (ad-hoc signed DMG; right-click → Open on first launch if Gatekeeper prompts)\n",
+      "downloadURL": "https://github.com/zxfccmm4/tamio/releases/download/v0.7.1-b51/TamioMobile-v0.7.1-b51.ipa",
+      "size": 35962383,
       "versions": [
         {
-          "version": "0.6.0-b43",
-          "date": "2026-12-01",
-          "localizedDescription": "### Changes\n\n\n---\n### Downloads\n- **iOS / iPadOS**: `TamioMobile-v0.6.0-b43.ipa` (unsigned sideloadable IPA for AltStore, SideStore, Sideloadly, Feather, or TrollStore)\n- **macOS**: `Tamio-v0.6.0-b43-macOS.dmg` (ad-hoc signed DMG; right-click → Open on first launch if Gatekeeper prompts)\n",
-          "downloadURL": "https://github.com/zxfccmm4/tamio/releases/download/v0.6.0-b43/TamioMobile-v0.6.0-b43.ipa",
-          "size": 35001881
+          "version": "0.7.1-b51",
+          "date": "2026-12-02",
+          "localizedDescription": "### Changes\n\n\n---\n### Downloads\n- **iOS / iPadOS**: `TamioMobile-v0.7.1-b51.ipa` (unsigned sideloadable IPA for AltStore, SideStore, Sideloadly, Feather, or TrollStore)\n- **macOS**: `Tamio-v0.7.1-b51-macOS.dmg` (ad-hoc signed DMG; right-click → Open on first launch if Gatekeeper prompts)\n",
+          "downloadURL": "https://github.com/zxfccmm4/tamio/releases/download/v0.7.1-b51/TamioMobile-v0.7.1-b51.ipa",
+          "size": 35962383
         }
       ]
     },
@@ -118,18 +118,18 @@
       "developerName": "atomsprout",
       "subtitle": "Android 17 running inside an iOS app, without JIT",
       "localizedDescription": "Android 17 running inside an iOS app, without JIT.",
-      "version": "1.29",
-      "versionDate": "2026-12-01",
-      "versionDescription": "Android 17 inside an iPhone or iPad app, with no JIT and no jailbreak. Version 1.29 fixes a slower start on the iPhone 14 that came with the app stores in 1.27 and 1.28.\n\n**Nestvane is still for developers only.** The only way to run it is to sign the IPA with a paid Apple Developer Program membership (US$99 a year) and sideload it.\n\n## New in 1.29\n\n- **F-Droid is an ordinary app now.** In 1.27 and 1.28 it was part of the system, which Android sets up at every start: on an iPhone 14 that made the start 6 to 15% slower. Now it is installed once, after Android's first start, as an app like any other; until you open it, it does nothing at a start. You can uninstall it, and it will not come back. On a device updated from 1.27 or 1.28 the system's copy goes and the ordinary one is installed in its place, at the first start; F-Droid then fetches its catalogue again.\n- Everything else is as in 1.28, Termux included.\n\n## Start time\n\n**The boot check passed on both test devices.** On an iPhone 14, the median of five starts to the Android home screen is **7.5 s** (7530 ms; the five were 7809, 7439, 7530, 9215 and 7522), against the 7218 ms baseline: 4.3% slower, within the 5% that one build varies by, so it counts as level. 1.28 had measured 7663 and 8330 ms on that phone. On an iPad Air (M3), **6.1 s** (6087 ms), 6.4% faster than 1.28's 6504 ms, recorded as the new baseline.\n\n## Known problems\n\n- **What Termux runs is slow.** None of it is translated, so every instruction is interpreted: a one-line Python sum to a million takes about 15 seconds, and installing Python took about 35 minutes. Ctrl-Z (stopping a program) does nothing.\n- **Signing in to a Google account through the bundled microG was not tried in this version**; with microG installed by hand on 1.26 it worked on an iPhone 17 Pro. How much memory Google services take when on was not measured again (about 0.17 GB on 1.26).\n- **With many large apps open, those in the background are still ended sooner than on a phone",
-      "downloadURL": "https://github.com/atomsprout/nestvane/releases/download/v1.29/Nestvane-1.29.ipa",
-      "size": 1421403775,
+      "version": "2.0",
+      "versionDate": "2026-12-03",
+      "versionDescription": "Android 17 inside an iPhone or iPad app, with no jailbreak. Version 2.0 adds an optional JIT: with a debugger attached as Nestvane starts, apps' own native code is translated on the device and runs many times faster. It is off unless you turn it on, and so far it helps only on devices with 8 GB of memory or more.\n\n**Nestvane is still for developers only.** The only way to run it is to sign the IPA with a paid Apple Developer Program membership (US$99 a year) and sideload it.\n\n## New in 2.0: an optional JIT\n\nApps' own native code (games, Flutter and React Native apps, browsers' engines) has been interpreted, 70 to 90 times slower than the rest of Android, because iOS does not let an app make code. It may when a debugger has attached to it since it started. **More → Settings → Speed → JIT (needs a debugger)** uses that: Nestvane then translates such code on the device, a piece of 8 KB at a time when it is first run.\n\n- **How much faster.** On an iPad Air (iOS 27), in a copy of Android's own crypto and compression libraries that Nestvane had not translated ahead of time: SHA-256 of 8 MB in 0.44 s instead of 3.0 to 6.0 s, gzip of 11 MB in 0.87 s instead of 18 s. These include starting each process, making room for it and translating. Results were the same as with the translated system libraries in all 24 checks.\n- **What it needs.** A debugger has to attach each time Nestvane starts: on iOS 17.0 to 17.3 Xcode or lldb (attach and detach again); on iOS 26 and later one that also answers Nestvane's request to make its JIT memory executable, as StikDebug's scripts do, which was tried from a Mac with `tools/jit-attach.sh`, not yet with StikDebug on a device. Without a debugger Nestvane starts as before. It uses 64 MB more memory.\n- **Where it helps.** Each Android process that uses it needs its own view of Nestvane's code table, about 10 GB of contiguous address space; at most six at a time, the app in front first. An iPad Air (8 GB) has room for that; an iPhone 14 (6 GB) do",
+      "downloadURL": "https://github.com/atomsprout/nestvane/releases/download/v2.0/Nestvane-2.0.ipa",
+      "size": 1424473595,
       "versions": [
         {
-          "version": "1.29",
-          "date": "2026-12-01",
-          "localizedDescription": "Android 17 inside an iPhone or iPad app, with no JIT and no jailbreak. Version 1.29 fixes a slower start on the iPhone 14 that came with the app stores in 1.27 and 1.28.\n\n**Nestvane is still for developers only.** The only way to run it is to sign the IPA with a paid Apple Developer Program membership (US$99 a year) and sideload it.\n\n## New in 1.29\n\n- **F-Droid is an ordinary app now.** In 1.27 and 1.28 it was part of the system, which Android sets up at every start: on an iPhone 14 that made the start 6 to 15% slower. Now it is installed once, after Android's first start, as an app like any other; until you open it, it does nothing at a start. You can uninstall it, and it will not come back. On a device updated from 1.27 or 1.28 the system's copy goes and the ordinary one is installed in its place, at the first start; F-Droid then fetches its catalogue again.\n- Everything else is as in 1.28, Termux included.\n\n## Start time\n\n**The boot check passed on both test devices.** On an iPhone 14, the median of five starts to the Android home screen is **7.5 s** (7530 ms; the five were 7809, 7439, 7530, 9215 and 7522), against the 7218 ms baseline: 4.3% slower, within the 5% that one build varies by, so it counts as level. 1.28 had measured 7663 and 8330 ms on that phone. On an iPad Air (M3), **6.1 s** (6087 ms), 6.4% faster than 1.28's 6504 ms, recorded as the new baseline.\n\n## Known problems\n\n- **What Termux runs is slow.** None of it is translated, so every instruction is interpreted: a one-line Python sum to a million takes about 15 seconds, and installing Python took about 35 minutes. Ctrl-Z (stopping a program) does nothing.\n- **Signing in to a Google account through the bundled microG was not tried in this version**; with microG installed by hand on 1.26 it worked on an iPhone 17 Pro. How much memory Google services take when on was not measured again (about 0.17 GB on 1.26).\n- **With many large apps open, those in the background are still ended sooner than on a phone",
-          "downloadURL": "https://github.com/atomsprout/nestvane/releases/download/v1.29/Nestvane-1.29.ipa",
-          "size": 1421403775
+          "version": "2.0",
+          "date": "2026-12-03",
+          "localizedDescription": "Android 17 inside an iPhone or iPad app, with no jailbreak. Version 2.0 adds an optional JIT: with a debugger attached as Nestvane starts, apps' own native code is translated on the device and runs many times faster. It is off unless you turn it on, and so far it helps only on devices with 8 GB of memory or more.\n\n**Nestvane is still for developers only.** The only way to run it is to sign the IPA with a paid Apple Developer Program membership (US$99 a year) and sideload it.\n\n## New in 2.0: an optional JIT\n\nApps' own native code (games, Flutter and React Native apps, browsers' engines) has been interpreted, 70 to 90 times slower than the rest of Android, because iOS does not let an app make code. It may when a debugger has attached to it since it started. **More → Settings → Speed → JIT (needs a debugger)** uses that: Nestvane then translates such code on the device, a piece of 8 KB at a time when it is first run.\n\n- **How much faster.** On an iPad Air (iOS 27), in a copy of Android's own crypto and compression libraries that Nestvane had not translated ahead of time: SHA-256 of 8 MB in 0.44 s instead of 3.0 to 6.0 s, gzip of 11 MB in 0.87 s instead of 18 s. These include starting each process, making room for it and translating. Results were the same as with the translated system libraries in all 24 checks.\n- **What it needs.** A debugger has to attach each time Nestvane starts: on iOS 17.0 to 17.3 Xcode or lldb (attach and detach again); on iOS 26 and later one that also answers Nestvane's request to make its JIT memory executable, as StikDebug's scripts do, which was tried from a Mac with `tools/jit-attach.sh`, not yet with StikDebug on a device. Without a debugger Nestvane starts as before. It uses 64 MB more memory.\n- **Where it helps.** Each Android process that uses it needs its own view of Nestvane's code table, about 10 GB of contiguous address space; at most six at a time, the app in front first. An iPad Air (8 GB) has room for that; an iPhone 14 (6 GB) do",
+          "downloadURL": "https://github.com/atomsprout/nestvane/releases/download/v2.0/Nestvane-2.0.ipa",
+          "size": 1424473595
         }
       ]
     },
@@ -693,7 +693,7 @@
       "localizedDescription": "Install SideStore and LiveContainer directly on your iPhone. No PC required.",
       "version": "2.4.0",
       "versionDate": "2026-11-30T22:11:26Z",
-      "versionDescription": "## Brand new siboot\r\n\r\nSiboot now has a SideInstaller-like UI and has almost any feature sideinstaller has. This includes being able to install any app (Sidestore, Livecontainer, Altstore, Madeira or custom .ipas) and use any tool (JIT, Pairing, Certificates, etc.)\r\n\r\n## Siboot now uses rootshell\r\n\r\nSince Open Minis has been taken down from the App Store, the app has now migrated to rootshell. Hopefully Apple won’t be as mean as they were last time\r\n\r\n## v2.4.0 changes\r\n\r\n- New “My Apps” tab, where users can view the apps they have side loaded with their account’s free dev cert and refresh them at any time (as long as they were installed by Sideinstaller). This was already available in the tools but adding a tab for it makes it easier for users to be aware of.",
+      "versionDescription": "## Brand new siboot\r\n\r\nSiboot now has a SideInstaller-like UI and has almost any feature sideinstaller has. This includes being able to install any app (Sidestore, Livecontainer, Altstore, Madeira or custom .ipas) and use any tool (JIT, Pairing, Certificates, etc.)\r\n\r\n## v2.4.0 changes\r\n\r\n- New “My Apps” tab, where users can view the apps they have side loaded with their account’s free dev cert and refresh them at any time (as long as they were installed by Sideinstaller). This was already available in the tools but adding a tab for it makes it easier for users to be aware of.",
       "downloadURL": "https://github.com/FrizzleM/SideInstaller/releases/download/v2.4.0/SideInstaller.ipa",
       "size": 11989802,
       "versions": [
@@ -701,7 +701,7 @@
           "version": "2.4.0",
           "date": "2026-11-30T22:11:26Z",
           "downloadURL": "https://github.com/FrizzleM/SideInstaller/releases/download/v2.4.0/SideInstaller.ipa",
-          "localizedDescription": "## Brand new siboot\r\n\r\nSiboot now has a SideInstaller-like UI and has almost any feature sideinstaller has. This includes being able to install any app (Sidestore, Livecontainer, Altstore, Madeira or custom .ipas) and use any tool (JIT, Pairing, Certificates, etc.)\r\n\r\n## Siboot now uses rootshell\r\n\r\nSince Open Minis has been taken down from the App Store, the app has now migrated to rootshell. Hopefully Apple won’t be as mean as they were last time\r\n\r\n## v2.4.0 changes\r\n\r\n- New “My Apps” tab, where users can view the apps they have side loaded with their account’s free dev cert and refresh them at any time (as long as they were installed by Sideinstaller). This was already available in the tools but adding a tab for it makes it easier for users to be aware of.",
+          "localizedDescription": "## Brand new siboot\r\n\r\nSiboot now has a SideInstaller-like UI and has almost any feature sideinstaller has. This includes being able to install any app (Sidestore, Livecontainer, Altstore, Madeira or custom .ipas) and use any tool (JIT, Pairing, Certificates, etc.)\r\n\r\n## v2.4.0 changes\r\n\r\n- New “My Apps” tab, where users can view the apps they have side loaded with their account’s free dev cert and refresh them at any time (as long as they were installed by Sideinstaller). This was already available in the tools but adding a tab for it makes it easier for users to be aware of.",
           "size": 11989802
         }
       ]
