@@ -54,14 +54,14 @@
       "subtitle": "A full Android, inside one app",
       "localizedDescription": "A full Android system inside one app. No jailbreak, no JIT.",
       "version": "1.4.0",
-      "versionDate": "2026-12-03",
+      "versionDate": "2026-12-04",
       "versionDescription": "",
       "downloadURL": "https://dl.twoyi.ai/twoyi_1.4.0_958.ipa",
       "size": 588993608,
       "versions": [
         {
           "version": "1.4.0",
-          "date": "2026-12-03",
+          "date": "2026-12-04",
           "localizedDescription": "",
           "downloadURL": "https://dl.twoyi.ai/twoyi_1.4.0_958.ipa",
           "size": 588993608,
@@ -76,18 +76,18 @@
       "developerName": "zxfccmm4",
       "subtitle": "Native iOS SSH client with Ghostty terminal",
       "localizedDescription": "Native iOS/iPadOS & macOS SSH client with Ghostty terminal, live telemetry charts, SFTP and iCloud sync.",
-      "version": "0.7.1-b51",
-      "versionDate": "2026-12-02",
-      "versionDescription": "### Changes\n\n\n---\n### Downloads\n- **iOS / iPadOS**: `TamioMobile-v0.7.1-b51.ipa` (unsigned sideloadable IPA for AltStore, SideStore, Sideloadly, Feather, or TrollStore)\n- **macOS**: `Tamio-v0.7.1-b51-macOS.dmg` (ad-hoc signed DMG; right-click → Open on first launch if Gatekeeper prompts)\n",
-      "downloadURL": "https://github.com/zxfccmm4/tamio/releases/download/v0.7.1-b51/TamioMobile-v0.7.1-b51.ipa",
-      "size": 35962383,
+      "version": "0.7.2",
+      "versionDate": "2026-12-03",
+      "versionDescription": "### Changed\n- **Refactored Diagnostic Logs on iOS and macOS with a unified capture engine and high-density inspection UI.** Added a shared `DiagnosticLogCapture` tee-pipe and structured parser in `TamioModule` (preserving live Xcode/Terminal output, adding timestamps, retaining previous-run crash logs, fixing post-clear log attachment, and supporting in-process `OSLog` inspection); redesigned iOS `LogView` with a large title, composable `+ Add Filter` capsule menu and removable filter chips, edge-to-edge three-line rows (framed subsystem icon, colored status dot with inline metadata, unwrapped headline, bottom tag and `#line HH:mm:ss`), and a structured Detail view; added macOS Diagnostic Logs under Settings › Diagnostics (plus About shortcut and `⇧⌘L`) with a split-pane Detail Inspector, export panel, Reveal in Finder, and full 5-language localization.\n\n### Fixed\n- **Eliminated long-running Home lag and thermal throttling on iOS & iPadOS.** Switched the iOS 3D Globe to strictly on-demand Metal SceneKit rendering (0 FPS while idle, animating only during gestures/focus transitions, with cached region badges, Fresnel atmosphere, and automatic memory-warning/theme-switch texture cache eviction), replaced per-session Combine dashboard subscriptions with a visibility- and tab-gated 5-second sampler capped at 61 chart snapshots (defaulting fleets above 20 servers to the flat map), removed continuous 1-second heartbeat timers and infinite pulse/shimmer animations from Home cards and KPI tiles, introduced value-typed card snapshots, conditional drag modifiers, and visible-card refresh prioritization on iOS, preserved recent background polling baselines across short-lived shells to skip redundant `/bin/sleep 1` and static probes, kept active iOS sessions alive at a slower pace across transient `.inactive` transitions, and fixed `TSEventLoop` cross-thread timer and run-loop teardown so disconnected SSH worker threads always exit cleanly.\n- **Fixed macOS Private Cloud Compute ",
+      "downloadURL": "https://github.com/zxfccmm4/tamio/releases/download/v0.7.2/TamioMobile-v0.7.2.ipa",
+      "size": 36108682,
       "versions": [
         {
-          "version": "0.7.1-b51",
-          "date": "2026-12-02",
-          "localizedDescription": "### Changes\n\n\n---\n### Downloads\n- **iOS / iPadOS**: `TamioMobile-v0.7.1-b51.ipa` (unsigned sideloadable IPA for AltStore, SideStore, Sideloadly, Feather, or TrollStore)\n- **macOS**: `Tamio-v0.7.1-b51-macOS.dmg` (ad-hoc signed DMG; right-click → Open on first launch if Gatekeeper prompts)\n",
-          "downloadURL": "https://github.com/zxfccmm4/tamio/releases/download/v0.7.1-b51/TamioMobile-v0.7.1-b51.ipa",
-          "size": 35962383
+          "version": "0.7.2",
+          "date": "2026-12-03",
+          "localizedDescription": "### Changed\n- **Refactored Diagnostic Logs on iOS and macOS with a unified capture engine and high-density inspection UI.** Added a shared `DiagnosticLogCapture` tee-pipe and structured parser in `TamioModule` (preserving live Xcode/Terminal output, adding timestamps, retaining previous-run crash logs, fixing post-clear log attachment, and supporting in-process `OSLog` inspection); redesigned iOS `LogView` with a large title, composable `+ Add Filter` capsule menu and removable filter chips, edge-to-edge three-line rows (framed subsystem icon, colored status dot with inline metadata, unwrapped headline, bottom tag and `#line HH:mm:ss`), and a structured Detail view; added macOS Diagnostic Logs under Settings › Diagnostics (plus About shortcut and `⇧⌘L`) with a split-pane Detail Inspector, export panel, Reveal in Finder, and full 5-language localization.\n\n### Fixed\n- **Eliminated long-running Home lag and thermal throttling on iOS & iPadOS.** Switched the iOS 3D Globe to strictly on-demand Metal SceneKit rendering (0 FPS while idle, animating only during gestures/focus transitions, with cached region badges, Fresnel atmosphere, and automatic memory-warning/theme-switch texture cache eviction), replaced per-session Combine dashboard subscriptions with a visibility- and tab-gated 5-second sampler capped at 61 chart snapshots (defaulting fleets above 20 servers to the flat map), removed continuous 1-second heartbeat timers and infinite pulse/shimmer animations from Home cards and KPI tiles, introduced value-typed card snapshots, conditional drag modifiers, and visible-card refresh prioritization on iOS, preserved recent background polling baselines across short-lived shells to skip redundant `/bin/sleep 1` and static probes, kept active iOS sessions alive at a slower pace across transient `.inactive` transitions, and fixed `TSEventLoop` cross-thread timer and run-loop teardown so disconnected SSH worker threads always exit cleanly.\n- **Fixed macOS Private Cloud Compute ",
+          "downloadURL": "https://github.com/zxfccmm4/tamio/releases/download/v0.7.2/TamioMobile-v0.7.2.ipa",
+          "size": 36108682
         }
       ]
     },
@@ -118,18 +118,18 @@
       "developerName": "atomsprout",
       "subtitle": "Android 17 running inside an iOS app, without JIT",
       "localizedDescription": "Android 17 running inside an iOS app, without JIT.",
-      "version": "2.0",
-      "versionDate": "2026-12-03",
-      "versionDescription": "Android 17 inside an iPhone or iPad app, with no jailbreak. Version 2.0 adds an optional JIT: with a debugger attached as Nestvane starts, apps' own native code is translated on the device and runs many times faster. It is off unless you turn it on, and so far it helps only on devices with 8 GB of memory or more.\n\n**Nestvane is still for developers only.** The only way to run it is to sign the IPA with a paid Apple Developer Program membership (US$99 a year) and sideload it.\n\n## New in 2.0: an optional JIT\n\nApps' own native code (games, Flutter and React Native apps, browsers' engines) has been interpreted, 70 to 90 times slower than the rest of Android, because iOS does not let an app make code. It may when a debugger has attached to it since it started. **More → Settings → Speed → JIT (needs a debugger)** uses that: Nestvane then translates such code on the device, a piece of 8 KB at a time when it is first run.\n\n- **How much faster.** On an iPad Air (iOS 27), in a copy of Android's own crypto and compression libraries that Nestvane had not translated ahead of time: SHA-256 of 8 MB in 0.44 s instead of 3.0 to 6.0 s, gzip of 11 MB in 0.87 s instead of 18 s. These include starting each process, making room for it and translating. Results were the same as with the translated system libraries in all 24 checks.\n- **What it needs.** A debugger has to attach each time Nestvane starts: on iOS 17.0 to 17.3 Xcode or lldb (attach and detach again); on iOS 26 and later one that also answers Nestvane's request to make its JIT memory executable, as StikDebug's scripts do, which was tried from a Mac with `tools/jit-attach.sh`, not yet with StikDebug on a device. Without a debugger Nestvane starts as before. It uses 64 MB more memory.\n- **Where it helps.** Each Android process that uses it needs its own view of Nestvane's code table, about 10 GB of contiguous address space; at most six at a time, the app in front first. An iPad Air (8 GB) has room for that; an iPhone 14 (6 GB) do",
-      "downloadURL": "https://github.com/atomsprout/nestvane/releases/download/v2.0/Nestvane-2.0.ipa",
-      "size": 1424473595,
+      "version": "2.2",
+      "versionDate": "2026-12-04",
+      "versionDescription": "Android 17 inside an iPhone or iPad app, with no jailbreak. Version 2.2 is the interpreter and the apps that did not open: code that has to be interpreted runs about four times as fast as in 2.1, and seven large apps that stopped at their start now reach their first screens.\n\n**Nestvane is still for developers only.** The only way to run it is to sign the IPA with a paid Apple Developer Program membership (US$99 a year) and sideload it.\n\n## New in 2.2\n\n**The interpreter**\n\nCode Nestvane cannot translate ahead of time (an app's own native libraries, everything in Termux) is interpreted. In 2.2 a stretch of such code up to its branch is made into a row of handlers once, each with its instruction already taken apart, and the rows go on to one another without coming back to a loop; a compare and the branch after it are one step; loads and stores go straight to the page, whose protection the host enforces.\n\n| On an iPad Air (M3), a program interpreted as a whole | 2.1's way | 2.2 | |\n| --- | --- | --- | --- |\n| the benchmark (`bench 500`) | 1.45 s | 0.39 s | 3.7 times |\n| a loop of additions, 20 million rounds | 1.39 s | 0.33 s | 4.2 times |\n| a loop of mixed integer work, 20 million rounds | 3.5 s | 0.65 s | 5.4 times |\n\n- The same benchmark translated ahead of time takes 0.033 s: translated code is still twelve times faster than interpreted code, and what can be translated should be.\n- By the figures [Kernarium](https://github.com/imxieyi/Kernarium) publishes for its interpreter (an addition loop at about 15% of native speed, about 4 host cycles for an instruction of ordinary integer code), this one is level or ahead: about 24% and about 4.3 cycles on the iPad Air, 41 to 46% and 3.4 to 3.7 cycles on a Mac. **That is a comparison with its published figures, not a measurement of both on one device**, which was not made.\n- How much faster an app is was not measured. Only its own libraries are interpreted, so it gains less than these programs do.\n- A defect found on the wa",
+      "downloadURL": "https://github.com/atomsprout/nestvane/releases/download/v2.2/Nestvane-2.2.ipa",
+      "size": 1421722168,
       "versions": [
         {
-          "version": "2.0",
-          "date": "2026-12-03",
-          "localizedDescription": "Android 17 inside an iPhone or iPad app, with no jailbreak. Version 2.0 adds an optional JIT: with a debugger attached as Nestvane starts, apps' own native code is translated on the device and runs many times faster. It is off unless you turn it on, and so far it helps only on devices with 8 GB of memory or more.\n\n**Nestvane is still for developers only.** The only way to run it is to sign the IPA with a paid Apple Developer Program membership (US$99 a year) and sideload it.\n\n## New in 2.0: an optional JIT\n\nApps' own native code (games, Flutter and React Native apps, browsers' engines) has been interpreted, 70 to 90 times slower than the rest of Android, because iOS does not let an app make code. It may when a debugger has attached to it since it started. **More → Settings → Speed → JIT (needs a debugger)** uses that: Nestvane then translates such code on the device, a piece of 8 KB at a time when it is first run.\n\n- **How much faster.** On an iPad Air (iOS 27), in a copy of Android's own crypto and compression libraries that Nestvane had not translated ahead of time: SHA-256 of 8 MB in 0.44 s instead of 3.0 to 6.0 s, gzip of 11 MB in 0.87 s instead of 18 s. These include starting each process, making room for it and translating. Results were the same as with the translated system libraries in all 24 checks.\n- **What it needs.** A debugger has to attach each time Nestvane starts: on iOS 17.0 to 17.3 Xcode or lldb (attach and detach again); on iOS 26 and later one that also answers Nestvane's request to make its JIT memory executable, as StikDebug's scripts do, which was tried from a Mac with `tools/jit-attach.sh`, not yet with StikDebug on a device. Without a debugger Nestvane starts as before. It uses 64 MB more memory.\n- **Where it helps.** Each Android process that uses it needs its own view of Nestvane's code table, about 10 GB of contiguous address space; at most six at a time, the app in front first. An iPad Air (8 GB) has room for that; an iPhone 14 (6 GB) do",
-          "downloadURL": "https://github.com/atomsprout/nestvane/releases/download/v2.0/Nestvane-2.0.ipa",
-          "size": 1424473595
+          "version": "2.2",
+          "date": "2026-12-04",
+          "localizedDescription": "Android 17 inside an iPhone or iPad app, with no jailbreak. Version 2.2 is the interpreter and the apps that did not open: code that has to be interpreted runs about four times as fast as in 2.1, and seven large apps that stopped at their start now reach their first screens.\n\n**Nestvane is still for developers only.** The only way to run it is to sign the IPA with a paid Apple Developer Program membership (US$99 a year) and sideload it.\n\n## New in 2.2\n\n**The interpreter**\n\nCode Nestvane cannot translate ahead of time (an app's own native libraries, everything in Termux) is interpreted. In 2.2 a stretch of such code up to its branch is made into a row of handlers once, each with its instruction already taken apart, and the rows go on to one another without coming back to a loop; a compare and the branch after it are one step; loads and stores go straight to the page, whose protection the host enforces.\n\n| On an iPad Air (M3), a program interpreted as a whole | 2.1's way | 2.2 | |\n| --- | --- | --- | --- |\n| the benchmark (`bench 500`) | 1.45 s | 0.39 s | 3.7 times |\n| a loop of additions, 20 million rounds | 1.39 s | 0.33 s | 4.2 times |\n| a loop of mixed integer work, 20 million rounds | 3.5 s | 0.65 s | 5.4 times |\n\n- The same benchmark translated ahead of time takes 0.033 s: translated code is still twelve times faster than interpreted code, and what can be translated should be.\n- By the figures [Kernarium](https://github.com/imxieyi/Kernarium) publishes for its interpreter (an addition loop at about 15% of native speed, about 4 host cycles for an instruction of ordinary integer code), this one is level or ahead: about 24% and about 4.3 cycles on the iPad Air, 41 to 46% and 3.4 to 3.7 cycles on a Mac. **That is a comparison with its published figures, not a measurement of both on one device**, which was not made.\n- How much faster an app is was not measured. Only its own libraries are interpreted, so it gains less than these programs do.\n- A defect found on the wa",
+          "downloadURL": "https://github.com/atomsprout/nestvane/releases/download/v2.2/Nestvane-2.2.ipa",
+          "size": 1421722168
         }
       ]
     },
@@ -742,11 +742,11 @@
       "versions": [
         {
           "version": "0.1.0",
-          "buildVersion": "99",
-          "date": "2026-12-01T13:56:48Z",
+          "buildVersion": "103",
+          "date": "2026-12-03T10:25:11Z",
           "downloadURL": "https://github.com/swipt-automation/swipt/releases/download/nightly/Swipt.ipa",
-          "size": 48264251,
-          "sha256": "d98e1d87bd5bce4bfe799660f41cdd2140a81c440d166790558cc02468d8bc85",
+          "size": 65347901,
+          "sha256": "f51f7a907490069e749c4078fc3a4be44e98982170ccce578984096d6eee47f8",
           "minOSVersion": "16.4"
         }
       ],
