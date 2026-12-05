@@ -53,22 +53,22 @@
       "developerName": "weishu",
       "subtitle": "A full Android, inside one app",
       "localizedDescription": "A full Android system inside one app. No jailbreak, no JIT.",
-      "version": "1.4.0",
-      "versionDate": "2026-12-04",
+      "version": "1.5.0",
+      "versionDate": "2026-12-05",
       "versionDescription": "",
-      "downloadURL": "https://dl.twoyi.ai/twoyi_1.4.0_958.ipa",
-      "size": 588993608,
+      "downloadURL": "https://dl.twoyi.ai/twoyi_1.5.0_968.ipa",
+      "size": 590282483,
       "versions": [
         {
-          "version": "1.4.0",
-          "date": "2026-12-04",
+          "version": "1.5.0",
+          "date": "2026-12-05",
           "localizedDescription": "",
-          "downloadURL": "https://dl.twoyi.ai/twoyi_1.4.0_958.ipa",
-          "size": 588993608,
-          "buildVersion": "958"
+          "downloadURL": "https://dl.twoyi.ai/twoyi_1.5.0_968.ipa",
+          "size": 590282483,
+          "buildVersion": "968"
         }
       ],
-      "buildVersion": "958"
+      "buildVersion": "968"
     },
     {
       "name": "Tamio",
@@ -118,18 +118,18 @@
       "developerName": "atomsprout",
       "subtitle": "Android 17 running inside an iOS app, without JIT",
       "localizedDescription": "Android 17 running inside an iOS app, without JIT.",
-      "version": "2.2",
+      "version": "2.2.1",
       "versionDate": "2026-12-04",
-      "versionDescription": "Android 17 inside an iPhone or iPad app, with no jailbreak. Version 2.2 is the interpreter and the apps that did not open: code that has to be interpreted runs about four times as fast as in 2.1, and seven large apps that stopped at their start now reach their first screens.\n\n**Nestvane is still for developers only.** The only way to run it is to sign the IPA with a paid Apple Developer Program membership (US$99 a year) and sideload it.\n\n## New in 2.2\n\n**The interpreter**\n\nCode Nestvane cannot translate ahead of time (an app's own native libraries, everything in Termux) is interpreted. In 2.2 a stretch of such code up to its branch is made into a row of handlers once, each with its instruction already taken apart, and the rows go on to one another without coming back to a loop; a compare and the branch after it are one step; loads and stores go straight to the page, whose protection the host enforces.\n\n| On an iPad Air (M3), a program interpreted as a whole | 2.1's way | 2.2 | |\n| --- | --- | --- | --- |\n| the benchmark (`bench 500`) | 1.45 s | 0.39 s | 3.7 times |\n| a loop of additions, 20 million rounds | 1.39 s | 0.33 s | 4.2 times |\n| a loop of mixed integer work, 20 million rounds | 3.5 s | 0.65 s | 5.4 times |\n\n- The same benchmark translated ahead of time takes 0.033 s: translated code is still twelve times faster than interpreted code, and what can be translated should be.\n- By the figures [Kernarium](https://github.com/imxieyi/Kernarium) publishes for its interpreter (an addition loop at about 15% of native speed, about 4 host cycles for an instruction of ordinary integer code), this one is level or ahead: about 24% and about 4.3 cycles on the iPad Air, 41 to 46% and 3.4 to 3.7 cycles on a Mac. **That is a comparison with its published figures, not a measurement of both on one device**, which was not made.\n- How much faster an app is was not measured. Only its own libraries are interpreted, so it gains less than these programs do.\n- A defect found on the wa",
-      "downloadURL": "https://github.com/atomsprout/nestvane/releases/download/v2.2/Nestvane-2.2.ipa",
-      "size": 1421722168,
+      "versionDescription": "Android 17 inside an iPhone or iPad app, with no jailbreak. Version 2.2.1 is a small one after 2.2: Android no longer stands still each time an app saves its data.\n\n**Nestvane is still for developers only.** The only way to run it is to sign the IPA with a paid Apple Developer Program membership (US$99 a year) and sideload it.\n\n## New in 2.2.1\n\n**Saving**\n\nWhen an app calls `fsync`, Nestvane commits Android's data volume to its store on the device, at most once every two seconds. Until now every commit handed the store the bytes of every file to compare (187 MB with ten apps installed), and Android stood still until it was done: about 180 ms each time, more than a second the first time after a start.\n\n- **A commit takes only the files that changed.** Writes, changes of size and writable shared mappings mark a file; the others are only noted as still there.\n- **The store is written on a thread of its own.** The main loop takes a snapshot (3 to 14 ms) and goes on; this is the first work of Nestvane's Linux layer that does not run on the main loop.\n\n| On an iPad Air (M3), the 75 s in which WeChat Read is opened | 2.2 | 2.2.1 |\n| --- | --- | --- |\n| commits of the data volume | 30 or 31 | 31 |\n| time the main loop spent on them | 5.5 to 6.3 s | 0.2 s |\n| the longest | 1.0 to 1.5 s | 14 ms |\n\n- What an app notices of this was not measured; no opening time was compared.\n- An `fsync` now returns when its commit has begun, not when it is on disk, and is not told if the write fails. (A second `fsync` within two seconds already returned at once.) Stopped at a bad moment, Android loses about the last two seconds of writing, as before; the store always holds one whole earlier state. `sync`, the end of an app's installation and the commit when Android is stopped from the app still wait until the store is written.\n\n**Binder**\n\nAn object that a process sends again after its last reference went is announced to the sending thread before the call is reported as sent, as Linux does. I",
+      "downloadURL": "https://github.com/atomsprout/nestvane/releases/download/v2.2.1/Nestvane-2.2.1.ipa",
+      "size": 1421735243,
       "versions": [
         {
-          "version": "2.2",
+          "version": "2.2.1",
           "date": "2026-12-04",
-          "localizedDescription": "Android 17 inside an iPhone or iPad app, with no jailbreak. Version 2.2 is the interpreter and the apps that did not open: code that has to be interpreted runs about four times as fast as in 2.1, and seven large apps that stopped at their start now reach their first screens.\n\n**Nestvane is still for developers only.** The only way to run it is to sign the IPA with a paid Apple Developer Program membership (US$99 a year) and sideload it.\n\n## New in 2.2\n\n**The interpreter**\n\nCode Nestvane cannot translate ahead of time (an app's own native libraries, everything in Termux) is interpreted. In 2.2 a stretch of such code up to its branch is made into a row of handlers once, each with its instruction already taken apart, and the rows go on to one another without coming back to a loop; a compare and the branch after it are one step; loads and stores go straight to the page, whose protection the host enforces.\n\n| On an iPad Air (M3), a program interpreted as a whole | 2.1's way | 2.2 | |\n| --- | --- | --- | --- |\n| the benchmark (`bench 500`) | 1.45 s | 0.39 s | 3.7 times |\n| a loop of additions, 20 million rounds | 1.39 s | 0.33 s | 4.2 times |\n| a loop of mixed integer work, 20 million rounds | 3.5 s | 0.65 s | 5.4 times |\n\n- The same benchmark translated ahead of time takes 0.033 s: translated code is still twelve times faster than interpreted code, and what can be translated should be.\n- By the figures [Kernarium](https://github.com/imxieyi/Kernarium) publishes for its interpreter (an addition loop at about 15% of native speed, about 4 host cycles for an instruction of ordinary integer code), this one is level or ahead: about 24% and about 4.3 cycles on the iPad Air, 41 to 46% and 3.4 to 3.7 cycles on a Mac. **That is a comparison with its published figures, not a measurement of both on one device**, which was not made.\n- How much faster an app is was not measured. Only its own libraries are interpreted, so it gains less than these programs do.\n- A defect found on the wa",
-          "downloadURL": "https://github.com/atomsprout/nestvane/releases/download/v2.2/Nestvane-2.2.ipa",
-          "size": 1421722168
+          "localizedDescription": "Android 17 inside an iPhone or iPad app, with no jailbreak. Version 2.2.1 is a small one after 2.2: Android no longer stands still each time an app saves its data.\n\n**Nestvane is still for developers only.** The only way to run it is to sign the IPA with a paid Apple Developer Program membership (US$99 a year) and sideload it.\n\n## New in 2.2.1\n\n**Saving**\n\nWhen an app calls `fsync`, Nestvane commits Android's data volume to its store on the device, at most once every two seconds. Until now every commit handed the store the bytes of every file to compare (187 MB with ten apps installed), and Android stood still until it was done: about 180 ms each time, more than a second the first time after a start.\n\n- **A commit takes only the files that changed.** Writes, changes of size and writable shared mappings mark a file; the others are only noted as still there.\n- **The store is written on a thread of its own.** The main loop takes a snapshot (3 to 14 ms) and goes on; this is the first work of Nestvane's Linux layer that does not run on the main loop.\n\n| On an iPad Air (M3), the 75 s in which WeChat Read is opened | 2.2 | 2.2.1 |\n| --- | --- | --- |\n| commits of the data volume | 30 or 31 | 31 |\n| time the main loop spent on them | 5.5 to 6.3 s | 0.2 s |\n| the longest | 1.0 to 1.5 s | 14 ms |\n\n- What an app notices of this was not measured; no opening time was compared.\n- An `fsync` now returns when its commit has begun, not when it is on disk, and is not told if the write fails. (A second `fsync` within two seconds already returned at once.) Stopped at a bad moment, Android loses about the last two seconds of writing, as before; the store always holds one whole earlier state. `sync`, the end of an app's installation and the commit when Android is stopped from the app still wait until the store is written.\n\n**Binder**\n\nAn object that a process sends again after its last reference went is announced to the sending thread before the call is reported as sent, as Linux does. I",
+          "downloadURL": "https://github.com/atomsprout/nestvane/releases/download/v2.2.1/Nestvane-2.2.1.ipa",
+          "size": 1421735243
         }
       ]
     },
@@ -180,11 +180,20 @@
       "bundleIdentifier": "cz.kolbi.wqfiles",
       "developerName": "kolbicz",
       "subtitle": "File manager for iOS 26 and 27 (worse_query)",
-      "localizedDescription": "File browser, app data manager and cache cleaner for iOS 26 and 27, built on the worse_query sandbox technique. No jailbreak and no kernel exploit.\n\n• Browse every app's data container, app groups, extension and daemon containers\n• Plist editor and hex viewer/editor; edits are backed up first\n• Select, move across apps, compress and extract ZIPs; import files and whole folders\n• Syntax highlighting, SQLite viewer and media player\n• Back up, restore and clear app data; AirDrop backups as ZIP\n• Cache cleaner\n• Shortcuts actions for files, cache cleaning and app backups\n\niOS 26 and 27 (tested on 26.7.1, 27.0.1 and 27.2.1; on iOS 26, System Data and System Groups are not available). Needs a signer that keeps the App Group entitlement (AltStore, SideStore or Impactor; not Sideloadly).",
+      "localizedDescription": "File browser, app data manager and cache cleaner for iOS 26 and 27, built on the worse_query sandbox technique. No jailbreak and no kernel exploit.\n\n• Browse every app's data container, app groups, extension and daemon containers\n• Plist editor and hex viewer/editor; edits are backed up first\n• Select, move across apps, compress and extract ZIPs; import files and whole folders\n• Syntax highlighting, SQLite viewer and media player\n• Back up, restore and clear app data; AirDrop backups as ZIP\n• Cache cleaner\n• Shortcuts actions for files, cache cleaning and app backups\n\niOS 26 and 27 (tested on 26.7.1, 27.0.1 and 27.2.1; on iOS 26, System Data and System Groups are not available). Needs a signer that keeps the App Group entitlement (AltStore, SideStore, Impactor, or Sideloadly with a paid developer account).",
       "iconURL": "https://raw.githubusercontent.com/kolbicz/WQFiles/main/icons/AppIcon1024.png",
       "tintColor": "#1E8FC7",
       "category": "utilities",
       "versions": [
+        {
+          "version": "0.9.40",
+          "buildVersion": "122",
+          "date": "2026-12-04",
+          "size": 2411848,
+          "downloadURL": "https://github.com/kolbicz/WQFiles/releases/download/v0.9.40/WQFiles.ipa",
+          "localizedDescription": "See what a restore would change before you run it, restores that ask instead of failing when the app keeps writing, App Group backups that move between devices, three more Shortcuts actions, a crash report in the Log, and faster size measuring.",
+          "minOSVersion": "26.0"
+        },
         {
           "version": "0.9.32",
           "buildVersion": "117",
@@ -691,18 +700,18 @@
       "iconURL": "https://raw.githubusercontent.com/FrizzleM/SideInstaller/main/ios-app/Assets.xcassets/AppIcon.appiconset/AppIcon~ios-marketing.png",
       "subtitle": "An an app that installs Sidestore on iOS 27, fully on-device",
       "localizedDescription": "Install SideStore and LiveContainer directly on your iPhone. No PC required.",
-      "version": "2.4.0",
-      "versionDate": "2026-11-30T22:11:26Z",
-      "versionDescription": "## Brand new siboot\r\n\r\nSiboot now has a SideInstaller-like UI and has almost any feature sideinstaller has. This includes being able to install any app (Sidestore, Livecontainer, Altstore, Madeira or custom .ipas) and use any tool (JIT, Pairing, Certificates, etc.)\r\n\r\n## v2.4.0 changes\r\n\r\n- New “My Apps” tab, where users can view the apps they have side loaded with their account’s free dev cert and refresh them at any time (as long as they were installed by Sideinstaller). This was already available in the tools but adding a tab for it makes it easier for users to be aware of.",
-      "downloadURL": "https://github.com/FrizzleM/SideInstaller/releases/download/v2.4.0/SideInstaller.ipa",
-      "size": 11989802,
+      "version": "2.4.1",
+      "versionDate": "2026-12-04T08:36:13Z",
+      "versionDescription": "## v2.4.1 fixes\n\n- Signing in works with an Apple ID typed with a capital letter (Name@icloud.com used to fail as a wrong password).\n- Every custom IPA is kept, one per app, so My apps and Shortcuts can refresh all your custom apps, not only the last one imported (#192, #194). Settings › Downloaded IPAs lists them.\n- SideInstaller shows in My apps after it installs itself (#194).\n- Apps that carry an Apple Watch app install without deleting its folder by hand, and so do IPAs zipped on a Mac (`._` files).\n- The Device IP set under Settings › Advanced is kept between launches, for example a reflector's over Tailscale (#198).\n\n## siboot 2.1.0\n\n- `siboot refresh` refreshes the apps siboot installed, so a Shortcut can keep them going ([how](https://github.com/FrizzleM/siboot/tree/main/ashell#refreshing-from-shortcuts)).\n- Pairing recovers after the Picture in Picture was closed, and the pairing popup lists what to check when \"Pair with siboot\" doesn't show.\n- Apps that carry an Apple Watch app install, as in SideInstaller.",
+      "downloadURL": "https://github.com/FrizzleM/SideInstaller/releases/download/v2.4.1/SideInstaller.ipa",
+      "size": 11996821,
       "versions": [
         {
-          "version": "2.4.0",
-          "date": "2026-11-30T22:11:26Z",
-          "downloadURL": "https://github.com/FrizzleM/SideInstaller/releases/download/v2.4.0/SideInstaller.ipa",
-          "localizedDescription": "## Brand new siboot\r\n\r\nSiboot now has a SideInstaller-like UI and has almost any feature sideinstaller has. This includes being able to install any app (Sidestore, Livecontainer, Altstore, Madeira or custom .ipas) and use any tool (JIT, Pairing, Certificates, etc.)\r\n\r\n## v2.4.0 changes\r\n\r\n- New “My Apps” tab, where users can view the apps they have side loaded with their account’s free dev cert and refresh them at any time (as long as they were installed by Sideinstaller). This was already available in the tools but adding a tab for it makes it easier for users to be aware of.",
-          "size": 11989802
+          "version": "2.4.1",
+          "date": "2026-12-04T08:36:13Z",
+          "downloadURL": "https://github.com/FrizzleM/SideInstaller/releases/download/v2.4.1/SideInstaller.ipa",
+          "localizedDescription": "## v2.4.1 fixes\n\n- Signing in works with an Apple ID typed with a capital letter (Name@icloud.com used to fail as a wrong password).\n- Every custom IPA is kept, one per app, so My apps and Shortcuts can refresh all your custom apps, not only the last one imported (#192, #194). Settings › Downloaded IPAs lists them.\n- SideInstaller shows in My apps after it installs itself (#194).\n- Apps that carry an Apple Watch app install without deleting its folder by hand, and so do IPAs zipped on a Mac (`._` files).\n- The Device IP set under Settings › Advanced is kept between launches, for example a reflector's over Tailscale (#198).\n\n## siboot 2.1.0\n\n- `siboot refresh` refreshes the apps siboot installed, so a Shortcut can keep them going ([how](https://github.com/FrizzleM/siboot/tree/main/ashell#refreshing-from-shortcuts)).\n- Pairing recovers after the Picture in Picture was closed, and the pairing popup lists what to check when \"Pair with siboot\" doesn't show.\n- Apps that carry an Apple Watch app install, as in SideInstaller.",
+          "size": 11996821
         }
       ]
     },
@@ -742,11 +751,11 @@
       "versions": [
         {
           "version": "0.1.0",
-          "buildVersion": "103",
-          "date": "2026-12-03T10:25:11Z",
+          "buildVersion": "106",
+          "date": "2026-12-05T06:19:02Z",
           "downloadURL": "https://github.com/swipt-automation/swipt/releases/download/nightly/Swipt.ipa",
-          "size": 65347901,
-          "sha256": "f51f7a907490069e749c4078fc3a4be44e98982170ccce578984096d6eee47f8",
+          "size": 65547249,
+          "sha256": "2f9e02d3b3a62b3aecb4e9d9367d26dc5235edc3782708efce32b02dcc8ffb50",
           "minOSVersion": "16.4"
         }
       ],
