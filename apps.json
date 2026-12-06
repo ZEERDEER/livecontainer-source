@@ -54,14 +54,14 @@
       "subtitle": "A full Android, inside one app",
       "localizedDescription": "A full Android system inside one app. No jailbreak, no JIT.",
       "version": "1.5.0",
-      "versionDate": "2026-12-05",
+      "versionDate": "2026-12-06",
       "versionDescription": "",
       "downloadURL": "https://dl.twoyi.ai/twoyi_1.5.0_968.ipa",
       "size": 590282483,
       "versions": [
         {
           "version": "1.5.0",
-          "date": "2026-12-05",
+          "date": "2026-12-06",
           "localizedDescription": "",
           "downloadURL": "https://dl.twoyi.ai/twoyi_1.5.0_968.ipa",
           "size": 590282483,
@@ -118,18 +118,18 @@
       "developerName": "atomsprout",
       "subtitle": "Android 17 running inside an iOS app, without JIT",
       "localizedDescription": "Android 17 running inside an iOS app, without JIT.",
-      "version": "2.2.1",
-      "versionDate": "2026-12-04",
-      "versionDescription": "Android 17 inside an iPhone or iPad app, with no jailbreak. Version 2.2.1 is a small one after 2.2: Android no longer stands still each time an app saves its data.\n\n**Nestvane is still for developers only.** The only way to run it is to sign the IPA with a paid Apple Developer Program membership (US$99 a year) and sideload it.\n\n## New in 2.2.1\n\n**Saving**\n\nWhen an app calls `fsync`, Nestvane commits Android's data volume to its store on the device, at most once every two seconds. Until now every commit handed the store the bytes of every file to compare (187 MB with ten apps installed), and Android stood still until it was done: about 180 ms each time, more than a second the first time after a start.\n\n- **A commit takes only the files that changed.** Writes, changes of size and writable shared mappings mark a file; the others are only noted as still there.\n- **The store is written on a thread of its own.** The main loop takes a snapshot (3 to 14 ms) and goes on; this is the first work of Nestvane's Linux layer that does not run on the main loop.\n\n| On an iPad Air (M3), the 75 s in which WeChat Read is opened | 2.2 | 2.2.1 |\n| --- | --- | --- |\n| commits of the data volume | 30 or 31 | 31 |\n| time the main loop spent on them | 5.5 to 6.3 s | 0.2 s |\n| the longest | 1.0 to 1.5 s | 14 ms |\n\n- What an app notices of this was not measured; no opening time was compared.\n- An `fsync` now returns when its commit has begun, not when it is on disk, and is not told if the write fails. (A second `fsync` within two seconds already returned at once.) Stopped at a bad moment, Android loses about the last two seconds of writing, as before; the store always holds one whole earlier state. `sync`, the end of an app's installation and the commit when Android is stopped from the app still wait until the store is written.\n\n**Binder**\n\nAn object that a process sends again after its last reference went is announced to the sending thread before the call is reported as sent, as Linux does. I",
-      "downloadURL": "https://github.com/atomsprout/nestvane/releases/download/v2.2.1/Nestvane-2.2.1.ipa",
-      "size": 1421735243,
+      "version": "2.5",
+      "versionDate": "2026-12-05",
+      "versionDescription": "Android 17 inside an iPhone or iPad app, with no jailbreak. Version 2.5 finishes two things the 2.4 build of Android prepared: the libraries inside the system's APKs run translated, and VP9 video goes to iOS's decoder where there is one.\n\n**Nestvane is still for developers only.** The only way to run it is to sign the IPA with a paid Apple Developer Program membership (US$99 a year) and sideload it.\n\nAndroid itself is the build of 2.4, unchanged; this version changes Nestvane's runtime and what it translates.\n\n## New in 2.5\n\n**Libraries inside the system's APKs**\n\nAndroid loads some apps' native libraries straight out of the APK, where they are stored without compression. Nestvane's translated code is found by the address a library is loaded at, and the linker took such addresses by file only, so these libraries were interpreted in place. The linker of 2.4 also takes them by file and offset; Nestvane now hands it those, and translates the libraries.\n\n- Twenty libraries, in the apps that come with Android: ExtServices, MediaProvider, Tethering, NetworkStack, Aurora Store, F-Droid and WebView's trampoline.\n- On an iPhone 14, none of them was interpreted any more at a start of Android and in Settings.\n- **What it saves was not measured.**\n- **The libraries of apps you install are not translated by this**: they are interpreted as before.\n\n**VP9 video**\n\nA VP9 stream goes to the system's decoder, as H.264 and HEVC do, where iOS has one that an app may ask for: iOS and iPadOS 26.2 and later.\n\n- On an iPad Air (M3, iPadOS 27.0.1) a 1280×720 VP9 clip in MP4 played at its own speed through Android's `MediaPlayer`, with the colours right.\n- **Tried with that one clip only**, 8-bit 4:2:0. 10-bit video, a stream that changes its size, WebM and video in a browser were not tried.\n- **On earlier iOS VP9 is decoded in software as before**: an iPhone 14 with iOS 17.3.1 is such a device.\n- VP8 and AV1 are still decoded in software.\n\n**Left as it is**\n\nEverything else is as in 2.4, th",
+      "downloadURL": "https://github.com/atomsprout/nestvane/releases/download/v2.5/Nestvane-2.5.ipa",
+      "size": 1453067658,
       "versions": [
         {
-          "version": "2.2.1",
-          "date": "2026-12-04",
-          "localizedDescription": "Android 17 inside an iPhone or iPad app, with no jailbreak. Version 2.2.1 is a small one after 2.2: Android no longer stands still each time an app saves its data.\n\n**Nestvane is still for developers only.** The only way to run it is to sign the IPA with a paid Apple Developer Program membership (US$99 a year) and sideload it.\n\n## New in 2.2.1\n\n**Saving**\n\nWhen an app calls `fsync`, Nestvane commits Android's data volume to its store on the device, at most once every two seconds. Until now every commit handed the store the bytes of every file to compare (187 MB with ten apps installed), and Android stood still until it was done: about 180 ms each time, more than a second the first time after a start.\n\n- **A commit takes only the files that changed.** Writes, changes of size and writable shared mappings mark a file; the others are only noted as still there.\n- **The store is written on a thread of its own.** The main loop takes a snapshot (3 to 14 ms) and goes on; this is the first work of Nestvane's Linux layer that does not run on the main loop.\n\n| On an iPad Air (M3), the 75 s in which WeChat Read is opened | 2.2 | 2.2.1 |\n| --- | --- | --- |\n| commits of the data volume | 30 or 31 | 31 |\n| time the main loop spent on them | 5.5 to 6.3 s | 0.2 s |\n| the longest | 1.0 to 1.5 s | 14 ms |\n\n- What an app notices of this was not measured; no opening time was compared.\n- An `fsync` now returns when its commit has begun, not when it is on disk, and is not told if the write fails. (A second `fsync` within two seconds already returned at once.) Stopped at a bad moment, Android loses about the last two seconds of writing, as before; the store always holds one whole earlier state. `sync`, the end of an app's installation and the commit when Android is stopped from the app still wait until the store is written.\n\n**Binder**\n\nAn object that a process sends again after its last reference went is announced to the sending thread before the call is reported as sent, as Linux does. I",
-          "downloadURL": "https://github.com/atomsprout/nestvane/releases/download/v2.2.1/Nestvane-2.2.1.ipa",
-          "size": 1421735243
+          "version": "2.5",
+          "date": "2026-12-05",
+          "localizedDescription": "Android 17 inside an iPhone or iPad app, with no jailbreak. Version 2.5 finishes two things the 2.4 build of Android prepared: the libraries inside the system's APKs run translated, and VP9 video goes to iOS's decoder where there is one.\n\n**Nestvane is still for developers only.** The only way to run it is to sign the IPA with a paid Apple Developer Program membership (US$99 a year) and sideload it.\n\nAndroid itself is the build of 2.4, unchanged; this version changes Nestvane's runtime and what it translates.\n\n## New in 2.5\n\n**Libraries inside the system's APKs**\n\nAndroid loads some apps' native libraries straight out of the APK, where they are stored without compression. Nestvane's translated code is found by the address a library is loaded at, and the linker took such addresses by file only, so these libraries were interpreted in place. The linker of 2.4 also takes them by file and offset; Nestvane now hands it those, and translates the libraries.\n\n- Twenty libraries, in the apps that come with Android: ExtServices, MediaProvider, Tethering, NetworkStack, Aurora Store, F-Droid and WebView's trampoline.\n- On an iPhone 14, none of them was interpreted any more at a start of Android and in Settings.\n- **What it saves was not measured.**\n- **The libraries of apps you install are not translated by this**: they are interpreted as before.\n\n**VP9 video**\n\nA VP9 stream goes to the system's decoder, as H.264 and HEVC do, where iOS has one that an app may ask for: iOS and iPadOS 26.2 and later.\n\n- On an iPad Air (M3, iPadOS 27.0.1) a 1280×720 VP9 clip in MP4 played at its own speed through Android's `MediaPlayer`, with the colours right.\n- **Tried with that one clip only**, 8-bit 4:2:0. 10-bit video, a stream that changes its size, WebM and video in a browser were not tried.\n- **On earlier iOS VP9 is decoded in software as before**: an iPhone 14 with iOS 17.3.1 is such a device.\n- VP8 and AV1 are still decoded in software.\n\n**Left as it is**\n\nEverything else is as in 2.4, th",
+          "downloadURL": "https://github.com/atomsprout/nestvane/releases/download/v2.5/Nestvane-2.5.ipa",
+          "size": 1453067658
         }
       ]
     },
@@ -751,11 +751,11 @@
       "versions": [
         {
           "version": "0.1.0",
-          "buildVersion": "106",
-          "date": "2026-12-05T06:19:02Z",
+          "buildVersion": "108",
+          "date": "2026-12-06T06:04:35Z",
           "downloadURL": "https://github.com/swipt-automation/swipt/releases/download/nightly/Swipt.ipa",
-          "size": 65547249,
-          "sha256": "2f9e02d3b3a62b3aecb4e9d9367d26dc5235edc3782708efce32b02dcc8ffb50",
+          "size": 65676016,
+          "sha256": "9f0b0dc3bf6102dbe72c71ca551b673c02dcc5871b862b28d1bef716e43e718d",
           "minOSVersion": "16.4"
         }
       ],
