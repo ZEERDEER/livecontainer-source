@@ -54,14 +54,14 @@
       "subtitle": "A full Android, inside one app",
       "localizedDescription": "A full Android system inside one app. No jailbreak, no JIT.",
       "version": "1.5.1",
-      "versionDate": "2026-12-07",
+      "versionDate": "2026-12-08",
       "versionDescription": "",
       "downloadURL": "https://dl.twoyi.ai/twoyi_1.5.1_977.ipa",
       "size": 590357695,
       "versions": [
         {
           "version": "1.5.1",
-          "date": "2026-12-07",
+          "date": "2026-12-08",
           "localizedDescription": "",
           "downloadURL": "https://dl.twoyi.ai/twoyi_1.5.1_977.ipa",
           "size": 590357695,
@@ -76,18 +76,18 @@
       "developerName": "zxfccmm4",
       "subtitle": "Native iOS SSH client with Ghostty terminal",
       "localizedDescription": "Native iOS/iPadOS & macOS SSH client with Ghostty terminal, live telemetry charts, SFTP and iCloud sync.",
-      "version": "0.7.2",
-      "versionDate": "2026-12-03",
-      "versionDescription": "### Changed\n- **Refactored Diagnostic Logs on iOS and macOS with a unified capture engine and high-density inspection UI.** Added a shared `DiagnosticLogCapture` tee-pipe and structured parser in `TamioModule` (preserving live Xcode/Terminal output, adding timestamps, retaining previous-run crash logs, fixing post-clear log attachment, and supporting in-process `OSLog` inspection); redesigned iOS `LogView` with a large title, composable `+ Add Filter` capsule menu and removable filter chips, edge-to-edge three-line rows (framed subsystem icon, colored status dot with inline metadata, unwrapped headline, bottom tag and `#line HH:mm:ss`), and a structured Detail view; added macOS Diagnostic Logs under Settings › Diagnostics (plus About shortcut and `⇧⌘L`) with a split-pane Detail Inspector, export panel, Reveal in Finder, and full 5-language localization.\n\n### Fixed\n- **Eliminated long-running Home lag and thermal throttling on iOS & iPadOS.** Switched the iOS 3D Globe to strictly on-demand Metal SceneKit rendering (0 FPS while idle, animating only during gestures/focus transitions, with cached region badges, Fresnel atmosphere, and automatic memory-warning/theme-switch texture cache eviction), replaced per-session Combine dashboard subscriptions with a visibility- and tab-gated 5-second sampler capped at 61 chart snapshots (defaulting fleets above 20 servers to the flat map), removed continuous 1-second heartbeat timers and infinite pulse/shimmer animations from Home cards and KPI tiles, introduced value-typed card snapshots, conditional drag modifiers, and visible-card refresh prioritization on iOS, preserved recent background polling baselines across short-lived shells to skip redundant `/bin/sleep 1` and static probes, kept active iOS sessions alive at a slower pace across transient `.inactive` transitions, and fixed `TSEventLoop` cross-thread timer and run-loop teardown so disconnected SSH worker threads always exit cleanly.\n- **Fixed macOS Private Cloud Compute ",
-      "downloadURL": "https://github.com/zxfccmm4/tamio/releases/download/v0.7.2/TamioMobile-v0.7.2.ipa",
-      "size": 36108682,
+      "version": "0.8.0",
+      "versionDate": "2026-12-08",
+      "versionDescription": "### Changed\n- **Updated `Packages/AssistantKit` to v0.2.0 and brought its composer, attachment, template, export, and MCP upgrades to macOS and iOS.** Replaces the macOS SwiftUI composer field with a native AppKit `NSTextView` editor supporting CJK IME-safe Return handling, configurable `Return` vs `⌘ + Return` send shortcuts, `⌘/⇧/⌥/⌃ + Return` newline insertion, clipboard image/file paste, and auto-attaching large pasted text; adds ImageIO attachment normalization and EXIF/GPS scrubbing, PDF import (text extraction or rendered page images), iOS `PhotosPicker`, per-conversation `draftAttachments` preserved across switches, model vision/tool/reasoning capability detection with a non-vision image warning guard, 15-minute streaming timeouts with optional per-provider `temperature` and `maxOutputTokens`, Prompt Caching and custom system prompt preferences, built-in Chat Templates (`Code Reviewer`, `Technical Writer`, `Translator`), a zero-dependency HTTP/SSE MCP client card in macOS preferences, **Copy as Image** and macOS **Save Image…** conversation/reply snapshot export, macOS workspace shortcuts (`⌘N`, `⌘K`, `⌘.`, `⌘⇧C`), and updated 5-language localizations while preserving Tamio's bounded multi-line command scroll containers (`AssistantBoundedScrollView`).\n\n### Fixed\n- **Fixed composer draft text lingering after sending and premature partial submits during CJK IME composition.** Observed draft buffers in `AssistantManager`, flushed drafts on send and conversation switches across macOS and iOS (including the iOS tab-bar accessory composer), and explicitly cleared `NSTextView` content and active IME marked text before sending.\n\n---\n### Downloads\n- **iOS / iPadOS**: `TamioMobile-v0.8.0.ipa` (unsigned sideloadable IPA for AltStore, SideStore, Sideloadly, Feather, or TrollStore)\n- **macOS**: `Tamio-v0.8.0-macOS.dmg` (ad-hoc signed DMG; right-click → Open on first launch if Gatekeeper prompts)\n",
+      "downloadURL": "https://github.com/zxfccmm4/tamio/releases/download/v0.8.0/TamioMobile-v0.8.0.ipa",
+      "size": 36311416,
       "versions": [
         {
-          "version": "0.7.2",
-          "date": "2026-12-03",
-          "localizedDescription": "### Changed\n- **Refactored Diagnostic Logs on iOS and macOS with a unified capture engine and high-density inspection UI.** Added a shared `DiagnosticLogCapture` tee-pipe and structured parser in `TamioModule` (preserving live Xcode/Terminal output, adding timestamps, retaining previous-run crash logs, fixing post-clear log attachment, and supporting in-process `OSLog` inspection); redesigned iOS `LogView` with a large title, composable `+ Add Filter` capsule menu and removable filter chips, edge-to-edge three-line rows (framed subsystem icon, colored status dot with inline metadata, unwrapped headline, bottom tag and `#line HH:mm:ss`), and a structured Detail view; added macOS Diagnostic Logs under Settings › Diagnostics (plus About shortcut and `⇧⌘L`) with a split-pane Detail Inspector, export panel, Reveal in Finder, and full 5-language localization.\n\n### Fixed\n- **Eliminated long-running Home lag and thermal throttling on iOS & iPadOS.** Switched the iOS 3D Globe to strictly on-demand Metal SceneKit rendering (0 FPS while idle, animating only during gestures/focus transitions, with cached region badges, Fresnel atmosphere, and automatic memory-warning/theme-switch texture cache eviction), replaced per-session Combine dashboard subscriptions with a visibility- and tab-gated 5-second sampler capped at 61 chart snapshots (defaulting fleets above 20 servers to the flat map), removed continuous 1-second heartbeat timers and infinite pulse/shimmer animations from Home cards and KPI tiles, introduced value-typed card snapshots, conditional drag modifiers, and visible-card refresh prioritization on iOS, preserved recent background polling baselines across short-lived shells to skip redundant `/bin/sleep 1` and static probes, kept active iOS sessions alive at a slower pace across transient `.inactive` transitions, and fixed `TSEventLoop` cross-thread timer and run-loop teardown so disconnected SSH worker threads always exit cleanly.\n- **Fixed macOS Private Cloud Compute ",
-          "downloadURL": "https://github.com/zxfccmm4/tamio/releases/download/v0.7.2/TamioMobile-v0.7.2.ipa",
-          "size": 36108682
+          "version": "0.8.0",
+          "date": "2026-12-08",
+          "localizedDescription": "### Changed\n- **Updated `Packages/AssistantKit` to v0.2.0 and brought its composer, attachment, template, export, and MCP upgrades to macOS and iOS.** Replaces the macOS SwiftUI composer field with a native AppKit `NSTextView` editor supporting CJK IME-safe Return handling, configurable `Return` vs `⌘ + Return` send shortcuts, `⌘/⇧/⌥/⌃ + Return` newline insertion, clipboard image/file paste, and auto-attaching large pasted text; adds ImageIO attachment normalization and EXIF/GPS scrubbing, PDF import (text extraction or rendered page images), iOS `PhotosPicker`, per-conversation `draftAttachments` preserved across switches, model vision/tool/reasoning capability detection with a non-vision image warning guard, 15-minute streaming timeouts with optional per-provider `temperature` and `maxOutputTokens`, Prompt Caching and custom system prompt preferences, built-in Chat Templates (`Code Reviewer`, `Technical Writer`, `Translator`), a zero-dependency HTTP/SSE MCP client card in macOS preferences, **Copy as Image** and macOS **Save Image…** conversation/reply snapshot export, macOS workspace shortcuts (`⌘N`, `⌘K`, `⌘.`, `⌘⇧C`), and updated 5-language localizations while preserving Tamio's bounded multi-line command scroll containers (`AssistantBoundedScrollView`).\n\n### Fixed\n- **Fixed composer draft text lingering after sending and premature partial submits during CJK IME composition.** Observed draft buffers in `AssistantManager`, flushed drafts on send and conversation switches across macOS and iOS (including the iOS tab-bar accessory composer), and explicitly cleared `NSTextView` content and active IME marked text before sending.\n\n---\n### Downloads\n- **iOS / iPadOS**: `TamioMobile-v0.8.0.ipa` (unsigned sideloadable IPA for AltStore, SideStore, Sideloadly, Feather, or TrollStore)\n- **macOS**: `Tamio-v0.8.0-macOS.dmg` (ad-hoc signed DMG; right-click → Open on first launch if Gatekeeper prompts)\n",
+          "downloadURL": "https://github.com/zxfccmm4/tamio/releases/download/v0.8.0/TamioMobile-v0.8.0.ipa",
+          "size": 36311416
         }
       ]
     },
@@ -160,18 +160,18 @@
       "developerName": "hseons",
       "subtitle": "iOS 26+ 应用数据备份与缓存清理",
       "localizedDescription": "iOS 26+ 应用数据管理：备份应用数据容器为可校验的 .wqbackup 包、安全还原、按应用清理缓存与临时文件，全程本地，无账号无云端。",
-      "version": "0.6.2",
-      "versionDate": "2026-12-01",
-      "versionDescription": "**恢复工作台、Wi‑Fi 分享与换机迁移**\n\n- 恢复工作台：应用 → 某个 App → 恢复工作台，按时间倒序列出它的备份。先校验备份，再逐目录列出恢复后会新增、替换、清空的内容。备份页也能进入，那份看不到与当前数据的差异。\n- Wi‑Fi 分享：找回文件 → 选一个文件版本 → Wi‑Fi 分享，同网段设备用浏览器下载。15 分钟到期，离开页面就停。\n- Wi‑Fi 迁移：备份 → Wi‑Fi 迁移，整份备份打包成迁移包并给出迁移码。新机扫码、从照片识别或粘贴，核对 SHA‑256 后进恢复预检。\n- 接收页新增「从照片识别迁移码」：选截图或照片就能读，只认二维码，只接受通过校验的迁移码。\n- 修复检查更新把 0.6.1 判成有新版（WQMReleaseVersion 停在 0.5.0）。\n\n**安装**\n\nldid 签名，需重签并保留 App Group `group.mumu.wqmanager`（App 与分享扩展都要）。构建号 8，高于 0.6.1 的 7，覆盖安装是升级。\n\n| 文件 | 说明 |\n| --- | --- |\n| `WQManager-0.6.2.ipa` | 0.6.2 (build 8)，ldid 签名，`mumu.pduola.WQManager` |\n| `WQManager-0.6.2.ipa.sha256` | SHA-256 |\n| `WQManager-0.6.2-dSYM.zip` | 调试符号 |\n\n```\n170a804d86cb8d79328a4c8bc131f4e70725365b60ad3adef27bafff328bf5c6  WQManager-0.6.2.ipa\n```\n",
-      "downloadURL": "https://github.com/hseons/WQManager/releases/download/v0.6.2/WQManager-0.6.2.ipa",
-      "size": 1137838,
+      "version": "0.7.0",
+      "versionDate": "2026-12-08",
+      "versionDescription": "**全新 UI，备份与记录体验升级**\n\n- 界面焕新：重做应用、备份、清理、记录和设置等页面，优化深浅色显示与操作体验。\n- 流程完善：接通备份与恢复，记录支持查看详情、左滑拷贝和删除。\n- 问题修复：提升备份可靠性，优化系统兼容性，修复多处交互问题。\n\n感谢伙伴 @JoiHouse（钟意小屋）对本次界面重做、问题修复与日常维护的贡献！\n\n**安装**\n\n0.7.0（构建 9），ldid 签名。重签安装时，请为主 App 和分享扩展保留 App Group `group.mumu.wqmanager`。\n\n| 文件 | 说明 |\n| --- | --- |\n| `WQManager-0.7.0.ipa` | 0.7.0 (build 9)，ldid 签名，`mumu.pduola.WQManager` |\n| `WQManager-0.7.0.ipa.sha256` | SHA-256 |\n| `WQManager-0.7.0-dSYM.zip` | 调试符号 |\n\n```\n909287999577f72d6e778e62c7435db394396141bfb446a17b7d22a17a5401a1  WQManager-0.7.0.ipa\n```\n",
+      "downloadURL": "https://github.com/hseons/WQManager/releases/download/v0.7.0/WQManager-0.7.0.ipa",
+      "size": 1343436,
       "versions": [
         {
-          "version": "0.6.2",
-          "date": "2026-12-01",
-          "localizedDescription": "**恢复工作台、Wi‑Fi 分享与换机迁移**\n\n- 恢复工作台：应用 → 某个 App → 恢复工作台，按时间倒序列出它的备份。先校验备份，再逐目录列出恢复后会新增、替换、清空的内容。备份页也能进入，那份看不到与当前数据的差异。\n- Wi‑Fi 分享：找回文件 → 选一个文件版本 → Wi‑Fi 分享，同网段设备用浏览器下载。15 分钟到期，离开页面就停。\n- Wi‑Fi 迁移：备份 → Wi‑Fi 迁移，整份备份打包成迁移包并给出迁移码。新机扫码、从照片识别或粘贴，核对 SHA‑256 后进恢复预检。\n- 接收页新增「从照片识别迁移码」：选截图或照片就能读，只认二维码，只接受通过校验的迁移码。\n- 修复检查更新把 0.6.1 判成有新版（WQMReleaseVersion 停在 0.5.0）。\n\n**安装**\n\nldid 签名，需重签并保留 App Group `group.mumu.wqmanager`（App 与分享扩展都要）。构建号 8，高于 0.6.1 的 7，覆盖安装是升级。\n\n| 文件 | 说明 |\n| --- | --- |\n| `WQManager-0.6.2.ipa` | 0.6.2 (build 8)，ldid 签名，`mumu.pduola.WQManager` |\n| `WQManager-0.6.2.ipa.sha256` | SHA-256 |\n| `WQManager-0.6.2-dSYM.zip` | 调试符号 |\n\n```\n170a804d86cb8d79328a4c8bc131f4e70725365b60ad3adef27bafff328bf5c6  WQManager-0.6.2.ipa\n```\n",
-          "downloadURL": "https://github.com/hseons/WQManager/releases/download/v0.6.2/WQManager-0.6.2.ipa",
-          "size": 1137838
+          "version": "0.7.0",
+          "date": "2026-12-08",
+          "localizedDescription": "**全新 UI，备份与记录体验升级**\n\n- 界面焕新：重做应用、备份、清理、记录和设置等页面，优化深浅色显示与操作体验。\n- 流程完善：接通备份与恢复，记录支持查看详情、左滑拷贝和删除。\n- 问题修复：提升备份可靠性，优化系统兼容性，修复多处交互问题。\n\n感谢伙伴 @JoiHouse（钟意小屋）对本次界面重做、问题修复与日常维护的贡献！\n\n**安装**\n\n0.7.0（构建 9），ldid 签名。重签安装时，请为主 App 和分享扩展保留 App Group `group.mumu.wqmanager`。\n\n| 文件 | 说明 |\n| --- | --- |\n| `WQManager-0.7.0.ipa` | 0.7.0 (build 9)，ldid 签名，`mumu.pduola.WQManager` |\n| `WQManager-0.7.0.ipa.sha256` | SHA-256 |\n| `WQManager-0.7.0-dSYM.zip` | 调试符号 |\n\n```\n909287999577f72d6e778e62c7435db394396141bfb446a17b7d22a17a5401a1  WQManager-0.7.0.ipa\n```\n",
+          "downloadURL": "https://github.com/hseons/WQManager/releases/download/v0.7.0/WQManager-0.7.0.ipa",
+          "size": 1343436
         }
       ]
     },
@@ -185,6 +185,15 @@
       "tintColor": "#1E8FC7",
       "category": "utilities",
       "versions": [
+        {
+          "version": "0.9.50",
+          "buildVersion": "124",
+          "date": "2026-12-07",
+          "size": 3618141,
+          "downloadURL": "https://github.com/kolbicz/WQFiles/releases/download/v0.9.50/WQFiles.ipa",
+          "localizedDescription": "Folder sizes are back where 0.9.40 showed \"size unavailable\", 30 new languages, a separate switch for Shortcuts that read files (shortcuts that list folders or get files need it turned on), and restores that go through when you chose Restore Anyway.",
+          "minOSVersion": "26.0"
+        },
         {
           "version": "0.9.40",
           "buildVersion": "122",
