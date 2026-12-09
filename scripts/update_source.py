@@ -5,6 +5,7 @@ Sources:
 - GestaltX: huami1314/GestaltX GitHub releases
 - Roam Control: seanhowarthdev/Roam-Control GitHub releases
 - twoyi: scrape https://twoyi.app/ios/ for the current IPA link
+- iPadn: mengangs/ipadn GitHub releases (standard build)
 
 If a fetch fails, the previous entry is kept so a transient error
 never wipes an app from the source.
@@ -93,6 +94,17 @@ APPS = [
         "localizedDescription": "iOS 26+ 应用数据管理：备份应用数据容器为可校验的 .wqbackup 包、安全还原、按应用清理缓存与临时文件，全程本地，无账号无云端。",
         "kind": "github",
         "repo": "hseons/WQManager",
+    },
+    {
+        "name": "iPadn",
+        "bundleIdentifier": "app.local.iPadn",
+        "developerName": "mengangs",
+        "subtitle": "App Store IPA 下载与历史版本安装工具",
+        "localizedDescription": "在 iPhone 和 iPad 上搜索、下载、安装你拥有的 App：历史版本、已下架应用、多地区比价、TestFlight 下载与原生安装。",
+        "kind": "github",
+        "repo": "mengangs/ipadn",
+        # 标准版文件名写死：公开仓库已归档停在 v2.3.5，API 返回的 .ipa 顺序是精简版在前，不加筛选会错拿 lite 版
+        "asset_match": "iPadn-2.3.5-unsigned.ipa",
     },
 ]
 
