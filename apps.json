@@ -54,14 +54,14 @@
       "subtitle": "A full Android, inside one app",
       "localizedDescription": "A full Android system inside one app. No jailbreak, no JIT.",
       "version": "1.5.1",
-      "versionDate": "2026-12-09",
+      "versionDate": "2026-12-10",
       "versionDescription": "",
       "downloadURL": "https://dl.twoyi.ai/twoyi_1.5.1_977.ipa",
       "size": 590357695,
       "versions": [
         {
           "version": "1.5.1",
-          "date": "2026-12-09",
+          "date": "2026-12-10",
           "localizedDescription": "",
           "downloadURL": "https://dl.twoyi.ai/twoyi_1.5.1_977.ipa",
           "size": 590357695,
@@ -76,18 +76,18 @@
       "developerName": "zxfccmm4",
       "subtitle": "Native iOS SSH client with Ghostty terminal",
       "localizedDescription": "Native iOS/iPadOS & macOS SSH client with Ghostty terminal, live telemetry charts, SFTP and iCloud sync.",
-      "version": "0.8.0",
-      "versionDate": "2026-12-08",
-      "versionDescription": "### Changed\n- **Updated `Packages/AssistantKit` to v0.2.0 and brought its composer, attachment, template, export, and MCP upgrades to macOS and iOS.** Replaces the macOS SwiftUI composer field with a native AppKit `NSTextView` editor supporting CJK IME-safe Return handling, configurable `Return` vs `⌘ + Return` send shortcuts, `⌘/⇧/⌥/⌃ + Return` newline insertion, clipboard image/file paste, and auto-attaching large pasted text; adds ImageIO attachment normalization and EXIF/GPS scrubbing, PDF import (text extraction or rendered page images), iOS `PhotosPicker`, per-conversation `draftAttachments` preserved across switches, model vision/tool/reasoning capability detection with a non-vision image warning guard, 15-minute streaming timeouts with optional per-provider `temperature` and `maxOutputTokens`, Prompt Caching and custom system prompt preferences, built-in Chat Templates (`Code Reviewer`, `Technical Writer`, `Translator`), a zero-dependency HTTP/SSE MCP client card in macOS preferences, **Copy as Image** and macOS **Save Image…** conversation/reply snapshot export, macOS workspace shortcuts (`⌘N`, `⌘K`, `⌘.`, `⌘⇧C`), and updated 5-language localizations while preserving Tamio's bounded multi-line command scroll containers (`AssistantBoundedScrollView`).\n\n### Fixed\n- **Fixed composer draft text lingering after sending and premature partial submits during CJK IME composition.** Observed draft buffers in `AssistantManager`, flushed drafts on send and conversation switches across macOS and iOS (including the iOS tab-bar accessory composer), and explicitly cleared `NSTextView` content and active IME marked text before sending.\n\n---\n### Downloads\n- **iOS / iPadOS**: `TamioMobile-v0.8.0.ipa` (unsigned sideloadable IPA for AltStore, SideStore, Sideloadly, Feather, or TrollStore)\n- **macOS**: `Tamio-v0.8.0-macOS.dmg` (ad-hoc signed DMG; right-click → Open on first launch if Gatekeeper prompts)\n",
-      "downloadURL": "https://github.com/zxfccmm4/tamio/releases/download/v0.8.0/TamioMobile-v0.8.0.ipa",
-      "size": 36311416,
+      "version": "0.8.1",
+      "versionDate": "2026-12-10",
+      "versionDescription": "### Changed\n- **Updated Ghostty, Sparkle, and website Wrangler dependencies.** Upgraded `libghostty-spm` to `2.2.2026120701` (with `font-thicken` defaulting to off for cleaner Latin and CJK strokes), `Sparkle` to `2.10.1`, and `wrangler` to `4.172.1`.\n\n### Fixed\n- **Server status no longer holds on to every reading it took.** Finished SSH command channels in `NSRemoteShell` are now released immediately in the event loop instead of accumulating until the connection closes.\n- **Tamio no longer leaks session memory over days on quiet links.** `NSRemoteShell` now shuts down the underlying socket before `libssh2_session_free` after sending disconnect, preventing `EAGAIN` timeouts from stranding closed sessions and channels in memory.\n- **Opening Servers on macOS 15 no longer crashes** when AppKit lays out custom Lucide toolbar menu icons, by pinning `RXIcon.appKitImage` to `.medium` symbol scale.\n- **Fixed a debug-only `CFString` retain leak in `AES.swift`** by taking a retained value from `IORegistryEntryCreateCFProperty`.\n- **iOS iCloud KVS sync now refreshes before reading and recognizes App Store builds.** Added `SyncTransport.refresh()` before `CloudSync.sync()` reads and handled `SC_Info` bundles without `embedded.mobileprovision`.\n- **Username-less SSH identities no longer show \"Unknown Error\" in `RDIdentity.shortDescription()`** and instead format their auth description and comment.\n- **Returning to Tamio on iOS no longer reconnects every server from scratch.** Entering the background pauses `LiveStatusCenter` and `MonitorCenter` polling without tearing down active `MonitorSession` connections or discarding cached readings.\n\n---\n### Downloads\n- **iOS / iPadOS**: `TamioMobile-v0.8.1.ipa` (unsigned sideloadable IPA for AltStore, SideStore, Sideloadly, Feather, or TrollStore)\n- **macOS**: `Tamio-v0.8.1-macOS.dmg` (ad-hoc signed DMG; right-click → Open on first launch if Gatekeeper prompts)\n",
+      "downloadURL": "https://github.com/zxfccmm4/tamio/releases/download/v0.8.1/TamioMobile-v0.8.1.ipa",
+      "size": 36397996,
       "versions": [
         {
-          "version": "0.8.0",
-          "date": "2026-12-08",
-          "localizedDescription": "### Changed\n- **Updated `Packages/AssistantKit` to v0.2.0 and brought its composer, attachment, template, export, and MCP upgrades to macOS and iOS.** Replaces the macOS SwiftUI composer field with a native AppKit `NSTextView` editor supporting CJK IME-safe Return handling, configurable `Return` vs `⌘ + Return` send shortcuts, `⌘/⇧/⌥/⌃ + Return` newline insertion, clipboard image/file paste, and auto-attaching large pasted text; adds ImageIO attachment normalization and EXIF/GPS scrubbing, PDF import (text extraction or rendered page images), iOS `PhotosPicker`, per-conversation `draftAttachments` preserved across switches, model vision/tool/reasoning capability detection with a non-vision image warning guard, 15-minute streaming timeouts with optional per-provider `temperature` and `maxOutputTokens`, Prompt Caching and custom system prompt preferences, built-in Chat Templates (`Code Reviewer`, `Technical Writer`, `Translator`), a zero-dependency HTTP/SSE MCP client card in macOS preferences, **Copy as Image** and macOS **Save Image…** conversation/reply snapshot export, macOS workspace shortcuts (`⌘N`, `⌘K`, `⌘.`, `⌘⇧C`), and updated 5-language localizations while preserving Tamio's bounded multi-line command scroll containers (`AssistantBoundedScrollView`).\n\n### Fixed\n- **Fixed composer draft text lingering after sending and premature partial submits during CJK IME composition.** Observed draft buffers in `AssistantManager`, flushed drafts on send and conversation switches across macOS and iOS (including the iOS tab-bar accessory composer), and explicitly cleared `NSTextView` content and active IME marked text before sending.\n\n---\n### Downloads\n- **iOS / iPadOS**: `TamioMobile-v0.8.0.ipa` (unsigned sideloadable IPA for AltStore, SideStore, Sideloadly, Feather, or TrollStore)\n- **macOS**: `Tamio-v0.8.0-macOS.dmg` (ad-hoc signed DMG; right-click → Open on first launch if Gatekeeper prompts)\n",
-          "downloadURL": "https://github.com/zxfccmm4/tamio/releases/download/v0.8.0/TamioMobile-v0.8.0.ipa",
-          "size": 36311416
+          "version": "0.8.1",
+          "date": "2026-12-10",
+          "localizedDescription": "### Changed\n- **Updated Ghostty, Sparkle, and website Wrangler dependencies.** Upgraded `libghostty-spm` to `2.2.2026120701` (with `font-thicken` defaulting to off for cleaner Latin and CJK strokes), `Sparkle` to `2.10.1`, and `wrangler` to `4.172.1`.\n\n### Fixed\n- **Server status no longer holds on to every reading it took.** Finished SSH command channels in `NSRemoteShell` are now released immediately in the event loop instead of accumulating until the connection closes.\n- **Tamio no longer leaks session memory over days on quiet links.** `NSRemoteShell` now shuts down the underlying socket before `libssh2_session_free` after sending disconnect, preventing `EAGAIN` timeouts from stranding closed sessions and channels in memory.\n- **Opening Servers on macOS 15 no longer crashes** when AppKit lays out custom Lucide toolbar menu icons, by pinning `RXIcon.appKitImage` to `.medium` symbol scale.\n- **Fixed a debug-only `CFString` retain leak in `AES.swift`** by taking a retained value from `IORegistryEntryCreateCFProperty`.\n- **iOS iCloud KVS sync now refreshes before reading and recognizes App Store builds.** Added `SyncTransport.refresh()` before `CloudSync.sync()` reads and handled `SC_Info` bundles without `embedded.mobileprovision`.\n- **Username-less SSH identities no longer show \"Unknown Error\" in `RDIdentity.shortDescription()`** and instead format their auth description and comment.\n- **Returning to Tamio on iOS no longer reconnects every server from scratch.** Entering the background pauses `LiveStatusCenter` and `MonitorCenter` polling without tearing down active `MonitorSession` connections or discarding cached readings.\n\n---\n### Downloads\n- **iOS / iPadOS**: `TamioMobile-v0.8.1.ipa` (unsigned sideloadable IPA for AltStore, SideStore, Sideloadly, Feather, or TrollStore)\n- **macOS**: `Tamio-v0.8.1-macOS.dmg` (ad-hoc signed DMG; right-click → Open on first launch if Gatekeeper prompts)\n",
+          "downloadURL": "https://github.com/zxfccmm4/tamio/releases/download/v0.8.1/TamioMobile-v0.8.1.ipa",
+          "size": 36397996
         }
       ]
     },
@@ -118,18 +118,18 @@
       "developerName": "atomsprout",
       "subtitle": "Android 17 running inside an iOS app, without JIT",
       "localizedDescription": "Android 17 running inside an iOS app, without JIT.",
-      "version": "2.5",
-      "versionDate": "2026-12-05",
-      "versionDescription": "Android 17 inside an iPhone or iPad app, with no jailbreak. Version 2.5 finishes two things the 2.4 build of Android prepared: the libraries inside the system's APKs run translated, and VP9 video goes to iOS's decoder where there is one.\n\n**Nestvane is still for developers only.** The only way to run it is to sign the IPA with a paid Apple Developer Program membership (US$99 a year) and sideload it.\n\nAndroid itself is the build of 2.4, unchanged; this version changes Nestvane's runtime and what it translates.\n\n## New in 2.5\n\n**Libraries inside the system's APKs**\n\nAndroid loads some apps' native libraries straight out of the APK, where they are stored without compression. Nestvane's translated code is found by the address a library is loaded at, and the linker took such addresses by file only, so these libraries were interpreted in place. The linker of 2.4 also takes them by file and offset; Nestvane now hands it those, and translates the libraries.\n\n- Twenty libraries, in the apps that come with Android: ExtServices, MediaProvider, Tethering, NetworkStack, Aurora Store, F-Droid and WebView's trampoline.\n- On an iPhone 14, none of them was interpreted any more at a start of Android and in Settings.\n- **What it saves was not measured.**\n- **The libraries of apps you install are not translated by this**: they are interpreted as before.\n\n**VP9 video**\n\nA VP9 stream goes to the system's decoder, as H.264 and HEVC do, where iOS has one that an app may ask for: iOS and iPadOS 26.2 and later.\n\n- On an iPad Air (M3, iPadOS 27.0.1) a 1280×720 VP9 clip in MP4 played at its own speed through Android's `MediaPlayer`, with the colours right.\n- **Tried with that one clip only**, 8-bit 4:2:0. 10-bit video, a stream that changes its size, WebM and video in a browser were not tried.\n- **On earlier iOS VP9 is decoded in software as before**: an iPhone 14 with iOS 17.3.1 is such a device.\n- VP8 and AV1 are still decoded in software.\n\n**Left as it is**\n\nEverything else is as in 2.4, th",
-      "downloadURL": "https://github.com/atomsprout/nestvane/releases/download/v2.5/Nestvane-2.5.ipa",
-      "size": 1453067658,
+      "version": "2.5.1",
+      "versionDate": "2026-12-10",
+      "versionDescription": "Android 17 inside an iPhone or iPad app, with no jailbreak. Version 2.5.1 is a small update to 2.5: the optional JIT turns on by itself when Nestvane is opened from StikDebug.\n\n**Nestvane is still for developers only.** The only way to run it is to sign the IPA with a paid Apple Developer Program membership (US$99 a year) and sideload it.\n\nAndroid itself and the code translated ahead of time are those of 2.5; only Nestvane's runtime and app changed.\n\n## New in 2.5.1\n\n**The JIT when opened from StikDebug**\n\nApps' own native code that has no translation (games, Flutter apps, browser engines) is normally interpreted. When Nestvane is started with a debugger attached, its JIT translates such code on the device instead.\n\n- **No switch to turn on first, and no wait.** StikDebug starts an app suspended and attaches before it runs, so Nestvane knows at once whether it has a debugger. Opened as usual, Nestvane starts as before, without the 5 s it used to wait for one.\n- **More → Settings → Speed → Open with StikDebug** opens StikDebug with the link that starts Nestvane under its debugger and its universal script. StikDebug asks once (**Enable and Run Script**) each time. The **JIT** switch there is on at first; turned off, the JIT is never used.\n- **The memory StikDebug prepares is checked before StikDebug lets go.** On an iPhone 17 Pro with iOS 27.2.1, memory StikDebug 3.2.2 had prepared at some addresses did not run, and Nestvane fell back to interpreting. Now Nestvane tries the memory while the debugger is still attached and asks for another region if it does not run. **This was seen working once, on a region that ran at the first try; the case where another region is needed was not met again in testing.**\n- A device with less than 7 GB of memory, such as an iPhone 14, leaves the JIT off: it has no room for the JIT's view of Nestvane's code table.\n- While the JIT is in use, what it translated is written to `jit-statistics.txt` in Nestvane's documents every 15 s.\n\nWhat it ",
+      "downloadURL": "https://github.com/atomsprout/nestvane/releases/download/v2.5.1/Nestvane-2.5.1.ipa",
+      "size": 1455921482,
       "versions": [
         {
-          "version": "2.5",
-          "date": "2026-12-05",
-          "localizedDescription": "Android 17 inside an iPhone or iPad app, with no jailbreak. Version 2.5 finishes two things the 2.4 build of Android prepared: the libraries inside the system's APKs run translated, and VP9 video goes to iOS's decoder where there is one.\n\n**Nestvane is still for developers only.** The only way to run it is to sign the IPA with a paid Apple Developer Program membership (US$99 a year) and sideload it.\n\nAndroid itself is the build of 2.4, unchanged; this version changes Nestvane's runtime and what it translates.\n\n## New in 2.5\n\n**Libraries inside the system's APKs**\n\nAndroid loads some apps' native libraries straight out of the APK, where they are stored without compression. Nestvane's translated code is found by the address a library is loaded at, and the linker took such addresses by file only, so these libraries were interpreted in place. The linker of 2.4 also takes them by file and offset; Nestvane now hands it those, and translates the libraries.\n\n- Twenty libraries, in the apps that come with Android: ExtServices, MediaProvider, Tethering, NetworkStack, Aurora Store, F-Droid and WebView's trampoline.\n- On an iPhone 14, none of them was interpreted any more at a start of Android and in Settings.\n- **What it saves was not measured.**\n- **The libraries of apps you install are not translated by this**: they are interpreted as before.\n\n**VP9 video**\n\nA VP9 stream goes to the system's decoder, as H.264 and HEVC do, where iOS has one that an app may ask for: iOS and iPadOS 26.2 and later.\n\n- On an iPad Air (M3, iPadOS 27.0.1) a 1280×720 VP9 clip in MP4 played at its own speed through Android's `MediaPlayer`, with the colours right.\n- **Tried with that one clip only**, 8-bit 4:2:0. 10-bit video, a stream that changes its size, WebM and video in a browser were not tried.\n- **On earlier iOS VP9 is decoded in software as before**: an iPhone 14 with iOS 17.3.1 is such a device.\n- VP8 and AV1 are still decoded in software.\n\n**Left as it is**\n\nEverything else is as in 2.4, th",
-          "downloadURL": "https://github.com/atomsprout/nestvane/releases/download/v2.5/Nestvane-2.5.ipa",
-          "size": 1453067658
+          "version": "2.5.1",
+          "date": "2026-12-10",
+          "localizedDescription": "Android 17 inside an iPhone or iPad app, with no jailbreak. Version 2.5.1 is a small update to 2.5: the optional JIT turns on by itself when Nestvane is opened from StikDebug.\n\n**Nestvane is still for developers only.** The only way to run it is to sign the IPA with a paid Apple Developer Program membership (US$99 a year) and sideload it.\n\nAndroid itself and the code translated ahead of time are those of 2.5; only Nestvane's runtime and app changed.\n\n## New in 2.5.1\n\n**The JIT when opened from StikDebug**\n\nApps' own native code that has no translation (games, Flutter apps, browser engines) is normally interpreted. When Nestvane is started with a debugger attached, its JIT translates such code on the device instead.\n\n- **No switch to turn on first, and no wait.** StikDebug starts an app suspended and attaches before it runs, so Nestvane knows at once whether it has a debugger. Opened as usual, Nestvane starts as before, without the 5 s it used to wait for one.\n- **More → Settings → Speed → Open with StikDebug** opens StikDebug with the link that starts Nestvane under its debugger and its universal script. StikDebug asks once (**Enable and Run Script**) each time. The **JIT** switch there is on at first; turned off, the JIT is never used.\n- **The memory StikDebug prepares is checked before StikDebug lets go.** On an iPhone 17 Pro with iOS 27.2.1, memory StikDebug 3.2.2 had prepared at some addresses did not run, and Nestvane fell back to interpreting. Now Nestvane tries the memory while the debugger is still attached and asks for another region if it does not run. **This was seen working once, on a region that ran at the first try; the case where another region is needed was not met again in testing.**\n- A device with less than 7 GB of memory, such as an iPhone 14, leaves the JIT off: it has no room for the JIT's view of Nestvane's code table.\n- While the JIT is in use, what it translated is written to `jit-statistics.txt` in Nestvane's documents every 15 s.\n\nWhat it ",
+          "downloadURL": "https://github.com/atomsprout/nestvane/releases/download/v2.5.1/Nestvane-2.5.1.ipa",
+          "size": 1455921482
         }
       ]
     },
@@ -160,18 +160,18 @@
       "developerName": "hseons",
       "subtitle": "iOS 26+ 应用数据备份与缓存清理",
       "localizedDescription": "iOS 26+ 应用数据管理：备份应用数据容器为可校验的 .wqbackup 包、安全还原、按应用清理缓存与临时文件，全程本地，无账号无云端。",
-      "version": "0.7.0",
-      "versionDate": "2026-12-08",
-      "versionDescription": "**全新 UI，备份与记录体验升级**\n\n- 界面焕新：重做应用、备份、清理、记录和设置等页面，优化深浅色显示与操作体验。\n- 流程完善：接通备份与恢复，记录支持查看详情、左滑拷贝和删除。\n- 问题修复：提升备份可靠性，优化系统兼容性，修复多处交互问题。\n\n感谢伙伴 @JoiHouse（钟意小屋）对本次界面重做、问题修复与日常维护的贡献！\n\n**安装**\n\n0.7.0（构建 9），ldid 签名。重签安装时，请为主 App 和分享扩展保留 App Group `group.mumu.wqmanager`。\n\n| 文件 | 说明 |\n| --- | --- |\n| `WQManager-0.7.0.ipa` | 0.7.0 (build 9)，ldid 签名，`mumu.pduola.WQManager` |\n| `WQManager-0.7.0.ipa.sha256` | SHA-256 |\n| `WQManager-0.7.0-dSYM.zip` | 调试符号 |\n\n```\n909287999577f72d6e778e62c7435db394396141bfb446a17b7d22a17a5401a1  WQManager-0.7.0.ipa\n```\n",
-      "downloadURL": "https://github.com/hseons/WQManager/releases/download/v0.7.0/WQManager-0.7.0.ipa",
-      "size": 1343436,
+      "version": "0.7.1",
+      "versionDate": "2026-12-10",
+      "versionDescription": "**备份加密，扫描提速，界面体验升级**\n\n- 备份默认加密，支持恢复密码、带密码导出和加密 Wi-Fi 迁移。\n- 优化应用扫描、大文件浏览与文件搜索速度。\n- 设置页重新分组，更新备份时间线、详情页及备份恢复进度界面，修复多处问题。\n\n感谢伙伴 @JoiHouse（钟意小屋）对本次功能开发、界面优化与问题修复的贡献！\n\n**升级提示**\n\n升级后请勿降回 0.7.0；Wi-Fi 迁移需要两台设备均为 0.7.1 或更高版本。请妥善保存恢复密码和导出密码，删除 App 会同时删除本机备份。\n\n**安装**\n\n0.7.1（构建 10），ldid 签名。重签安装时，请为主 App 和分享扩展保留 App Group `group.mumu.wqmanager`。\n\n| 文件 | 说明 |\n| --- | --- |\n| `WQManager-0.7.1.ipa` | 0.7.1 (build 10)，ldid 签名，`mumu.pduola.WQManager` |\n| `WQManager-0.7.1.ipa.sha256` | SHA-256 |\n| `WQManager-0.7.1-dSYM.zip` | 调试符号 |\n\n```\n30d7df06d6ed6f0270fd9fda59fc52395df2d73ecaa62aa88926066d9b374e63  WQManager-0.7.1.ipa\n```\n",
+      "downloadURL": "https://github.com/hseons/WQManager/releases/download/v0.7.1/WQManager-0.7.1.ipa",
+      "size": 1725248,
       "versions": [
         {
-          "version": "0.7.0",
-          "date": "2026-12-08",
-          "localizedDescription": "**全新 UI，备份与记录体验升级**\n\n- 界面焕新：重做应用、备份、清理、记录和设置等页面，优化深浅色显示与操作体验。\n- 流程完善：接通备份与恢复，记录支持查看详情、左滑拷贝和删除。\n- 问题修复：提升备份可靠性，优化系统兼容性，修复多处交互问题。\n\n感谢伙伴 @JoiHouse（钟意小屋）对本次界面重做、问题修复与日常维护的贡献！\n\n**安装**\n\n0.7.0（构建 9），ldid 签名。重签安装时，请为主 App 和分享扩展保留 App Group `group.mumu.wqmanager`。\n\n| 文件 | 说明 |\n| --- | --- |\n| `WQManager-0.7.0.ipa` | 0.7.0 (build 9)，ldid 签名，`mumu.pduola.WQManager` |\n| `WQManager-0.7.0.ipa.sha256` | SHA-256 |\n| `WQManager-0.7.0-dSYM.zip` | 调试符号 |\n\n```\n909287999577f72d6e778e62c7435db394396141bfb446a17b7d22a17a5401a1  WQManager-0.7.0.ipa\n```\n",
-          "downloadURL": "https://github.com/hseons/WQManager/releases/download/v0.7.0/WQManager-0.7.0.ipa",
-          "size": 1343436
+          "version": "0.7.1",
+          "date": "2026-12-10",
+          "localizedDescription": "**备份加密，扫描提速，界面体验升级**\n\n- 备份默认加密，支持恢复密码、带密码导出和加密 Wi-Fi 迁移。\n- 优化应用扫描、大文件浏览与文件搜索速度。\n- 设置页重新分组，更新备份时间线、详情页及备份恢复进度界面，修复多处问题。\n\n感谢伙伴 @JoiHouse（钟意小屋）对本次功能开发、界面优化与问题修复的贡献！\n\n**升级提示**\n\n升级后请勿降回 0.7.0；Wi-Fi 迁移需要两台设备均为 0.7.1 或更高版本。请妥善保存恢复密码和导出密码，删除 App 会同时删除本机备份。\n\n**安装**\n\n0.7.1（构建 10），ldid 签名。重签安装时，请为主 App 和分享扩展保留 App Group `group.mumu.wqmanager`。\n\n| 文件 | 说明 |\n| --- | --- |\n| `WQManager-0.7.1.ipa` | 0.7.1 (build 10)，ldid 签名，`mumu.pduola.WQManager` |\n| `WQManager-0.7.1.ipa.sha256` | SHA-256 |\n| `WQManager-0.7.1-dSYM.zip` | 调试符号 |\n\n```\n30d7df06d6ed6f0270fd9fda59fc52395df2d73ecaa62aa88926066d9b374e63  WQManager-0.7.1.ipa\n```\n",
+          "downloadURL": "https://github.com/hseons/WQManager/releases/download/v0.7.1/WQManager-0.7.1.ipa",
+          "size": 1725248
         }
       ]
     },
@@ -531,6 +531,15 @@
       "category": "entertainment",
       "versions": [
         {
+          "version": "1.3.2",
+          "buildVersion": "7",
+          "date": "2026-12-10T00:49:29Z",
+          "localizedDescription": "• 连不上时的提示更清楚了：「安全连接失败（证书）」现在会说明是哪种原因、该怎么办，比如手机系统里的证书名单太旧、需要更新 iOS，或者是代理 / 抓包工具在解密。提示末尾带一个诊断码（形如 -1202），截图发给作者就能看出是哪种\n• 修复：手机系统的证书名单太旧时，原来会误弹「检测到抓包」，让人去关脚本，其实关了也没用；现在不再弹，改成告诉你更新 iOS\n• 其余功能同 1.3.1 (6)",
+          "downloadURL": "https://github.com/ios151/Insav-releases/releases/download/v1.3.2-7/Insav-unsigned.ipa",
+          "size": 1641977,
+          "minOSVersion": "16.0"
+        },
+        {
           "version": "1.3.1",
           "buildVersion": "6",
           "date": "2026-11-13T05:33:07Z",
@@ -730,18 +739,18 @@
       "iconURL": "https://raw.githubusercontent.com/FrizzleM/SideInstaller/main/ios-app/Assets.xcassets/AppIcon.appiconset/AppIcon~ios-marketing.png",
       "subtitle": "An an app that installs Sidestore on iOS 27, fully on-device",
       "localizedDescription": "Install SideStore and LiveContainer directly on your iPhone. No PC required.",
-      "version": "2.4.2",
-      "versionDate": "2026-12-07T09:15:00Z",
-      "versionDescription": "## v2.4.2 fixes\n\n- SideStore's certificate imports again when SideStore sends it with the wrong password (\"MAC tag mismatch\", #130).\n- Tools › Pairing has an **Import pairing file** button, next to generating and exporting one (#126).\n- When Apple asks which certificate to revoke, the one SideInstaller itself is signed with is marked and listed last, since revoking it stops SideInstaller from opening (#133). Tools › Certificates marks it too.\n- JIT and Location spoofing download the developer disk image from raw.githubusercontent.com or jsDelivr when github.com doesn't answer (#179).\n- IPAs whose files carry setuid or setgid bits no longer stop at \"Sign the app\" with \"Operation not permitted\" (#119).",
-      "downloadURL": "https://github.com/FrizzleM/SideInstaller/releases/download/v2.4.2/SideInstaller.ipa",
-      "size": 12014652,
+      "version": "2.5.0",
+      "versionDate": "2026-12-10T11:15:15Z",
+      "versionDescription": "## v2.5.0: Loopback in WireGuard\n\nLocalDevVPN was taken down from the App Store, so SideInstaller now works through **WireGuard**, free on the App Store.\n\n- **Turn on Loopback** shows how wherever it's off: get WireGuard, tap **Share Loopback.conf** and pick WireGuard, then turn Loopback on. Settings › Loopback has the same steps and shows which app carries it. Loopback.conf is also at [sideinstaller.net/loopback](https://sideinstaller.net/loopback).\n- SideInstaller answers WireGuard itself, as SideStore's em_proxy does, so Loopback works while SideInstaller is open. Loopback.conf is SideStore.conf's tunnel: SideStore's **EMProxy (WireGuard) Server** answers it too.\n- If SideStore or siboot is answering WireGuard, SideInstaller says to close it.\n- WireGuard stops in Airplane Mode, so **Mobile Data Mode** isn't offered through it: join Wi-Fi.\n- LocalDevVPN keeps working where it's still installed, Mobile Data Mode included.\n- The Shortcuts action Is LocalDevVPN Connected is now **Is Loopback On**.",
+      "downloadURL": "https://github.com/FrizzleM/SideInstaller/releases/download/v2.5.0/SideInstaller.ipa",
+      "size": 12088921,
       "versions": [
         {
-          "version": "2.4.2",
-          "date": "2026-12-07T09:15:00Z",
-          "downloadURL": "https://github.com/FrizzleM/SideInstaller/releases/download/v2.4.2/SideInstaller.ipa",
-          "localizedDescription": "## v2.4.2 fixes\n\n- SideStore's certificate imports again when SideStore sends it with the wrong password (\"MAC tag mismatch\", #130).\n- Tools › Pairing has an **Import pairing file** button, next to generating and exporting one (#126).\n- When Apple asks which certificate to revoke, the one SideInstaller itself is signed with is marked and listed last, since revoking it stops SideInstaller from opening (#133). Tools › Certificates marks it too.\n- JIT and Location spoofing download the developer disk image from raw.githubusercontent.com or jsDelivr when github.com doesn't answer (#179).\n- IPAs whose files carry setuid or setgid bits no longer stop at \"Sign the app\" with \"Operation not permitted\" (#119).",
-          "size": 12014652
+          "version": "2.5.0",
+          "date": "2026-12-10T11:15:15Z",
+          "downloadURL": "https://github.com/FrizzleM/SideInstaller/releases/download/v2.5.0/SideInstaller.ipa",
+          "localizedDescription": "## v2.5.0: Loopback in WireGuard\n\nLocalDevVPN was taken down from the App Store, so SideInstaller now works through **WireGuard**, free on the App Store.\n\n- **Turn on Loopback** shows how wherever it's off: get WireGuard, tap **Share Loopback.conf** and pick WireGuard, then turn Loopback on. Settings › Loopback has the same steps and shows which app carries it. Loopback.conf is also at [sideinstaller.net/loopback](https://sideinstaller.net/loopback).\n- SideInstaller answers WireGuard itself, as SideStore's em_proxy does, so Loopback works while SideInstaller is open. Loopback.conf is SideStore.conf's tunnel: SideStore's **EMProxy (WireGuard) Server** answers it too.\n- If SideStore or siboot is answering WireGuard, SideInstaller says to close it.\n- WireGuard stops in Airplane Mode, so **Mobile Data Mode** isn't offered through it: join Wi-Fi.\n- LocalDevVPN keeps working where it's still installed, Mobile Data Mode included.\n- The Shortcuts action Is LocalDevVPN Connected is now **Is Loopback On**.",
+          "size": 12088921
         }
       ]
     },
@@ -781,11 +790,11 @@
       "versions": [
         {
           "version": "0.1.0",
-          "buildVersion": "111",
-          "date": "2026-12-07T10:51:17Z",
+          "buildVersion": "112",
+          "date": "2026-12-09T23:21:43Z",
           "downloadURL": "https://github.com/swipt-automation/swipt/releases/download/nightly/Swipt.ipa",
-          "size": 65661138,
-          "sha256": "0a5a3e8f15fd68bbaf5ccb299cb64de0b0b172ef4c5a014a897e2bbc57caa4a5",
+          "size": 65667311,
+          "sha256": "7f50a132375e1469f55c87a6d8a4c1ea0005adb415be2c626c55260a7ccfda28",
           "minOSVersion": "16.4"
         }
       ],
