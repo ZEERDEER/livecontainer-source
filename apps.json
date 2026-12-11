@@ -54,14 +54,14 @@
       "subtitle": "A full Android, inside one app",
       "localizedDescription": "A full Android system inside one app. No jailbreak, no JIT.",
       "version": "1.5.1",
-      "versionDate": "2026-12-10",
+      "versionDate": "2026-12-11",
       "versionDescription": "",
       "downloadURL": "https://dl.twoyi.ai/twoyi_1.5.1_977.ipa",
       "size": 590357695,
       "versions": [
         {
           "version": "1.5.1",
-          "date": "2026-12-10",
+          "date": "2026-12-11",
           "localizedDescription": "",
           "downloadURL": "https://dl.twoyi.ai/twoyi_1.5.1_977.ipa",
           "size": 590357695,
@@ -118,18 +118,18 @@
       "developerName": "atomsprout",
       "subtitle": "Android 17 running inside an iOS app, without JIT",
       "localizedDescription": "Android 17 running inside an iOS app, without JIT.",
-      "version": "2.5.1",
-      "versionDate": "2026-12-10",
-      "versionDescription": "Android 17 inside an iPhone or iPad app, with no jailbreak. Version 2.5.1 is a small update to 2.5: the optional JIT turns on by itself when Nestvane is opened from StikDebug.\n\n**Nestvane is still for developers only.** The only way to run it is to sign the IPA with a paid Apple Developer Program membership (US$99 a year) and sideload it.\n\nAndroid itself and the code translated ahead of time are those of 2.5; only Nestvane's runtime and app changed.\n\n## New in 2.5.1\n\n**The JIT when opened from StikDebug**\n\nApps' own native code that has no translation (games, Flutter apps, browser engines) is normally interpreted. When Nestvane is started with a debugger attached, its JIT translates such code on the device instead.\n\n- **No switch to turn on first, and no wait.** StikDebug starts an app suspended and attaches before it runs, so Nestvane knows at once whether it has a debugger. Opened as usual, Nestvane starts as before, without the 5 s it used to wait for one.\n- **More → Settings → Speed → Open with StikDebug** opens StikDebug with the link that starts Nestvane under its debugger and its universal script. StikDebug asks once (**Enable and Run Script**) each time. The **JIT** switch there is on at first; turned off, the JIT is never used.\n- **The memory StikDebug prepares is checked before StikDebug lets go.** On an iPhone 17 Pro with iOS 27.2.1, memory StikDebug 3.2.2 had prepared at some addresses did not run, and Nestvane fell back to interpreting. Now Nestvane tries the memory while the debugger is still attached and asks for another region if it does not run. **This was seen working once, on a region that ran at the first try; the case where another region is needed was not met again in testing.**\n- A device with less than 7 GB of memory, such as an iPhone 14, leaves the JIT off: it has no room for the JIT's view of Nestvane's code table.\n- While the JIT is in use, what it translated is written to `jit-statistics.txt` in Nestvane's documents every 15 s.\n\nWhat it ",
-      "downloadURL": "https://github.com/atomsprout/nestvane/releases/download/v2.5.1/Nestvane-2.5.1.ipa",
-      "size": 1455921482,
+      "version": "2.6",
+      "versionDate": "2026-12-11",
+      "versionDescription": "Android 17 inside an iPhone or iPad app, with no jailbreak. Version 2.6 makes Nestvane do less while Android has nothing to do.\n\n**Nestvane is still for developers only.** The only way to run it is to sign the IPA with a paid Apple Developer Program membership (US$99 a year) and sideload it.\n\nAndroid itself and the code translated ahead of time are those of 2.5; only Nestvane's runtime changed.\n\n## New in 2.6\n\n**Less work while nothing happens**\n\nNestvane runs Android's system calls and its scheduler on one thread, the main loop. Left at the home screen, that loop still woke about 450 times a second, and each time looked through every Android thread, about 800 of them, for one whose wait had run out.\n\n- **The look at the timers takes only the threads that are due.** Waits with a time limit are kept in the order of their times, so the look takes those whose time has come and leaves the rest. Signals, the end of a child process and time slices are handled as before.\n- **A thread that waits for the host with nothing coming is looked at less often.** A wait for a socket of the host or for the renderer is looked at again and again, since nothing announces its end. The longer one such wait has lasted, the less often: up to every 10 ms now, 2 ms before. Short waits, such as a round trip to the renderer, are as before. An answer is delayed by less than a thirtieth of the time it took to come.\n\nMeasured on an iPhone 14 (iOS 17.3.1), left at the home screen, from the 40th to the 100th second after launch, three times each way with the same build:\n\n| In one minute at the home screen | 2.5.2's way | 2.6 |\n| --- | --- | --- |\n| Wake-ups of the main loop per second | 440 to 514 | 133 to 154 |\n| Threads looked at per look at the timers | about 815 | 2.4 to 6.8 |\n| Time in these looks | 4.5 to 6.5 s | 0.25 to 0.33 s |\n\n- **Not measured:** the whole app's processor use, the battery, and the iPad Air.\n- There are still some 140 wake-ups a second at the home screen; what asks for them",
+      "downloadURL": "https://github.com/atomsprout/nestvane/releases/download/v2.6/Nestvane-2.6.ipa",
+      "size": 1455930416,
       "versions": [
         {
-          "version": "2.5.1",
-          "date": "2026-12-10",
-          "localizedDescription": "Android 17 inside an iPhone or iPad app, with no jailbreak. Version 2.5.1 is a small update to 2.5: the optional JIT turns on by itself when Nestvane is opened from StikDebug.\n\n**Nestvane is still for developers only.** The only way to run it is to sign the IPA with a paid Apple Developer Program membership (US$99 a year) and sideload it.\n\nAndroid itself and the code translated ahead of time are those of 2.5; only Nestvane's runtime and app changed.\n\n## New in 2.5.1\n\n**The JIT when opened from StikDebug**\n\nApps' own native code that has no translation (games, Flutter apps, browser engines) is normally interpreted. When Nestvane is started with a debugger attached, its JIT translates such code on the device instead.\n\n- **No switch to turn on first, and no wait.** StikDebug starts an app suspended and attaches before it runs, so Nestvane knows at once whether it has a debugger. Opened as usual, Nestvane starts as before, without the 5 s it used to wait for one.\n- **More → Settings → Speed → Open with StikDebug** opens StikDebug with the link that starts Nestvane under its debugger and its universal script. StikDebug asks once (**Enable and Run Script**) each time. The **JIT** switch there is on at first; turned off, the JIT is never used.\n- **The memory StikDebug prepares is checked before StikDebug lets go.** On an iPhone 17 Pro with iOS 27.2.1, memory StikDebug 3.2.2 had prepared at some addresses did not run, and Nestvane fell back to interpreting. Now Nestvane tries the memory while the debugger is still attached and asks for another region if it does not run. **This was seen working once, on a region that ran at the first try; the case where another region is needed was not met again in testing.**\n- A device with less than 7 GB of memory, such as an iPhone 14, leaves the JIT off: it has no room for the JIT's view of Nestvane's code table.\n- While the JIT is in use, what it translated is written to `jit-statistics.txt` in Nestvane's documents every 15 s.\n\nWhat it ",
-          "downloadURL": "https://github.com/atomsprout/nestvane/releases/download/v2.5.1/Nestvane-2.5.1.ipa",
-          "size": 1455921482
+          "version": "2.6",
+          "date": "2026-12-11",
+          "localizedDescription": "Android 17 inside an iPhone or iPad app, with no jailbreak. Version 2.6 makes Nestvane do less while Android has nothing to do.\n\n**Nestvane is still for developers only.** The only way to run it is to sign the IPA with a paid Apple Developer Program membership (US$99 a year) and sideload it.\n\nAndroid itself and the code translated ahead of time are those of 2.5; only Nestvane's runtime changed.\n\n## New in 2.6\n\n**Less work while nothing happens**\n\nNestvane runs Android's system calls and its scheduler on one thread, the main loop. Left at the home screen, that loop still woke about 450 times a second, and each time looked through every Android thread, about 800 of them, for one whose wait had run out.\n\n- **The look at the timers takes only the threads that are due.** Waits with a time limit are kept in the order of their times, so the look takes those whose time has come and leaves the rest. Signals, the end of a child process and time slices are handled as before.\n- **A thread that waits for the host with nothing coming is looked at less often.** A wait for a socket of the host or for the renderer is looked at again and again, since nothing announces its end. The longer one such wait has lasted, the less often: up to every 10 ms now, 2 ms before. Short waits, such as a round trip to the renderer, are as before. An answer is delayed by less than a thirtieth of the time it took to come.\n\nMeasured on an iPhone 14 (iOS 17.3.1), left at the home screen, from the 40th to the 100th second after launch, three times each way with the same build:\n\n| In one minute at the home screen | 2.5.2's way | 2.6 |\n| --- | --- | --- |\n| Wake-ups of the main loop per second | 440 to 514 | 133 to 154 |\n| Threads looked at per look at the timers | about 815 | 2.4 to 6.8 |\n| Time in these looks | 4.5 to 6.5 s | 0.25 to 0.33 s |\n\n- **Not measured:** the whole app's processor use, the battery, and the iPad Air.\n- There are still some 140 wake-ups a second at the home screen; what asks for them",
+          "downloadURL": "https://github.com/atomsprout/nestvane/releases/download/v2.6/Nestvane-2.6.ipa",
+          "size": 1455930416
         }
       ]
     },
@@ -206,6 +206,15 @@
       "tintColor": "#1E8FC7",
       "category": "utilities",
       "versions": [
+        {
+          "version": "0.9.51",
+          "buildVersion": "125",
+          "date": "2026-12-10",
+          "size": 3678660,
+          "downloadURL": "https://github.com/kolbicz/WQFiles/releases/download/v0.9.51/WQFiles.ipa",
+          "localizedDescription": "Choose Icon for sideloaded apps, a Replace Existing Files switch for Wi-Fi Sharing uploads, App Store icons from your language's store, and fixes for SQLite databases, Wi-Fi Sharing and unsaved edits.",
+          "minOSVersion": "26.0"
+        },
         {
           "version": "0.9.50",
           "buildVersion": "124",
