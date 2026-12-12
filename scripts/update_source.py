@@ -7,6 +7,7 @@ Sources:
 - twoyi: scrape https://twoyi.app/ios/ for the current IPA link
 - iPadn: mengangs/ipadn GitHub releases (standard build)
 - HentaiPark: twobirdsfly/Hentai-Park GitHub releases (iOS unsigned IPA)
+- Facet: huami1314/Facet GitHub releases
 
 If a fetch fails, the previous entry is kept so a transient error
 never wipes an app from the source.
@@ -117,6 +118,17 @@ APPS = [
         "repo": "twobirdsfly/Hentai-Park",
         # 资产名形如 HentaiPark-<版本>-<build>-ios-arm64-unsigned.ipa，同 release 还有 Android/Windows 包
         "asset_match": "ios-arm64-unsigned.ipa",
+    },
+    {
+        "name": "Facet",
+        "bundleIdentifier": "com.huami.facet",
+        "developerName": "huami1314",
+        "subtitle": "iOS Wallet 卡面、状态栏与系统自定义工具",
+        "localizedDescription": "iOS Wallet card face, status bar & system customization utility (iOS 16.0–27.3 RC)。",
+        "kind": "github",
+        "repo": "huami1314/Facet",
+        # 资产名形如 Facet_<版本>.ipa，每版只有一个 IPA，同 release 另有 CHANGELOG 文件
+        "asset_match": "Facet_",
     },
 ]
 
