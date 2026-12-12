@@ -6,6 +6,7 @@ Sources:
 - Roam Control: seanhowarthdev/Roam-Control GitHub releases
 - twoyi: scrape https://twoyi.app/ios/ for the current IPA link
 - iPadn: mengangs/ipadn GitHub releases (standard build)
+- HentaiPark: twobirdsfly/Hentai-Park GitHub releases (iOS unsigned IPA)
 
 If a fetch fails, the previous entry is kept so a transient error
 never wipes an app from the source.
@@ -105,6 +106,17 @@ APPS = [
         "repo": "mengangs/ipadn",
         # 标准版文件名写死：公开仓库已归档停在 v2.3.5，API 返回的 .ipa 顺序是精简版在前，不加筛选会错拿 lite 版
         "asset_match": "iPadn-2.3.5-unsigned.ipa",
+    },
+    {
+        "name": "HentaiPark",
+        "bundleIdentifier": "com.hentaipark.hentaiPark",
+        "developerName": "twobirdsfly",
+        "subtitle": "跨平台成人内容聚合客户端（iOS 15+，需签名）",
+        "localizedDescription": "跨平台成人内容聚合客户端，iOS 15+，未签名 IPA 需自行签名安装。",
+        "kind": "github",
+        "repo": "twobirdsfly/Hentai-Park",
+        # 资产名形如 HentaiPark-<版本>-<build>-ios-arm64-unsigned.ipa，同 release 还有 Android/Windows 包
+        "asset_match": "ios-arm64-unsigned.ipa",
     },
 ]
 
