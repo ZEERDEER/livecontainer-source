@@ -8,6 +8,7 @@ Sources:
 - iPadn: mengangs/ipadn GitHub releases (standard build)
 - HentaiPark: twobirdsfly/Hentai-Park GitHub releases (iOS unsigned IPA)
 - Facet: huami1314/Facet GitHub releases
+- S2Arm: jhaizhou-ops/S2Arm GitHub releases (iOS IPA)
 
 If a fetch fails, the previous entry is kept so a transient error
 never wipes an app from the source.
@@ -129,6 +130,17 @@ APPS = [
         "repo": "huami1314/Facet",
         # 资产名形如 Facet_<版本>.ipa，每版只有一个 IPA，同 release 另有 CHANGELOG 文件
         "asset_match": "Facet_",
+    },
+    {
+        "name": "S2Arm",
+        "bundleIdentifier": "io.s2arm.games",
+        "developerName": "jhaizhou-ops",
+        "subtitle": "在 iPhone / iPad 上原生运行自备的 Switch 游戏（Beta，iOS 18+）",
+        "localizedDescription": "把自备的 Switch 游戏原生带到 iPhone / iPad：游戏代码重写为 ARM64，图形直通 Metal（Beta，需自备游戏与密钥，iOS 18+）。",
+        "kind": "github",
+        "repo": "jhaizhou-ops/S2Arm",
+        # 资产名固定为 S2Arm.ipa，每版只有一个 IPA，同 release 另有 Android/macOS/Windows 包
+        "asset_match": "S2Arm.ipa",
     },
 ]
 
