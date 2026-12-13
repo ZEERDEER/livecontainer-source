@@ -252,6 +252,12 @@ def main():
             "developerName": cfg["developerName"],
             "subtitle": cfg["subtitle"],
             "localizedDescription": cfg["localizedDescription"],
+            # AltStore/SideStore treat iconURL as required; missing it makes
+            # the whole source fail to decode ("unable to add source").
+            # Upstream owner's GitHub avatar is a stable URL.
+            "iconURL": cfg.get("iconURL") or "https://github.com/{}.png?size=256".format(
+                cfg["repo"].split("/")[0] if cfg.get("repo") else cfg["developerName"]
+            ),
             "version": info["version"],
             "versionDate": info["versionDate"],
             "versionDescription": info.get("versionDescription", ""),
@@ -301,12 +307,26 @@ def main():
                 merged.append(a)
     apps = merged
 
+    # Normalize every entry (direct + merged official) to the AltStore /
+    # SideStore source spec so the same apps.json works in LiveContainer,
+    # AltStore and SideStore: iconURL and localizedDescription are
+    # required keys there, and one bad entry rejects the whole source.
+    for a in apps:
+        if not a.get("iconURL"):
+            dl = a.get("downloadURL") or (a.get("versions") or [{}])[0].get("downloadURL", "")
+            m = re.search(r"github\.com/([^/]+)/", dl or "")
+            owner = m.group(1) if m else "ZEERDEER"
+            a["iconURL"] = f"https://github.com/{owner}.png?size=256"
+        if not a.get("localizedDescription"):
+            a["localizedDescription"] = a.get("subtitle") or a.get("name", "")
+
     src = {
         "name": "ZEERDEER",
         "identifier": "com.zeerdeer.livecontainer.source",
         "subtitle": "自用自动更新源",
         "description": "全部应用的自动更新源：每天同步官方源并检查上游新版本。",
         "website": "https://github.com/ZEERDEER/livecontainer-source",
+        "iconURL": "https://github.com/ZEERDEER.png?size=256",
         "apps": apps,
     }
     with open(OUT, "w") as f:
