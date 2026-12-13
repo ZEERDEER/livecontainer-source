@@ -239,6 +239,27 @@
       ]
     },
     {
+      "name": "S2Arm",
+      "bundleIdentifier": "io.s2arm.games",
+      "developerName": "jhaizhou-ops",
+      "subtitle": "在 iPhone / iPad 上原生运行自备的 Switch 游戏（Beta，iOS 18+）",
+      "localizedDescription": "把自备的 Switch 游戏原生带到 iPhone / iPad：游戏代码重写为 ARM64，图形直通 Metal（Beta，需自备游戏与密钥，iOS 18+）。",
+      "version": "0.8.0",
+      "versionDate": "2026-12-13",
+      "versionDescription": "# S2Arm v0.8.0\n\n这一版的两个重点：**iPhone 上直接出包**——在 iPhone 上就能把游戏出成包，可以中途退出接着出、切到后台照样跑；**Linux 电脑出包**——Linux 上可以出 iPhone / iPad 包和安卓包。同时修了一批开局即崩、读存档中止、补帧停摆和 Windows 出包路径过长的问题，即时存档更快更小，安卓 Vulkan 有一大批性能和正确性改进。0.7.4 只更新了安卓，Mac / Windows / iPhone 包与 0.7.3 是同一份，所以对苹果和 Windows 玩家，下面是 0.7.3 之后的全部改动。\n*Two highlights in this release: **building game packages directly on your iPhone** — you can quit and resume a build, and it keeps running in the background; and **building packages on Linux** — iPhone / iPad and Android packages can now be built on Linux. This release also fixes a batch of crash-on-start, save-mount aborts, frame interpolation getting stuck and over-long paths when packaging on Windows; save states are faster and smaller, and Android Vulkan gets a large set of performance and correctness improvements. 0.7.4 only updated Android — the Mac / Windows / iPhone builds were the same as 0.7.3 — so for Apple and Windows players, everything below is new since 0.7.3.*\n\n## 升级须知\n\n- **即时存档**：从 0.8.0 退回 0.7.x 时，0.8.0 存的即时存档在旧版里不能恢复。游戏自己的存档不受影响：退回 0.7.x、再升回 0.8.0 都照常读取，进度接着。0.8.0 读 0.8.0 之前存的即时存档照常能读。\n  *Save states: if you go back from 0.8.0 to 0.7.x, save states made in 0.8.0 can't be restored there. The game's own saves are not affected: going back to 0.7.x and up to 0.8.0 again, they load as usual and your progress continues. 0.8.0 reads save states made before 0.8.0 as usual.*\n- **建议重新出包的情况**：\n  *When to rebuild the package:*\n  - 开机先弹「选游戏」菜单的游戏（合集类）：要用新版重新出包才能显示菜单并进游戏，只更新 App 不够。\n    *Games that open with a \"choose a game\" menu (collections): rebuild with the new version so the menu shows and you can get in; updating the app alone is not enough.*\n  - 安卓：用 0.7.3 之前出的包，在部分新款芯片的手机上一开局就崩。请用最新版电脑端重新出一次这款的安卓包，只升级手机 App 不够；存档不受影响。\n    *Android: packages built before 0.7.3 crash right at start on some phones with newer chips. Rebuild that game's Android package with the latest desktop app; updating the phone app alone is not enough. Saves are not affected.*\n  - 安卓：一款动作冒险游戏低帧率时游戏速度变慢的",
+      "downloadURL": "https://github.com/jhaizhou-ops/S2Arm/releases/download/v0.8.0/S2Arm.ipa",
+      "size": 23851742,
+      "versions": [
+        {
+          "version": "0.8.0",
+          "date": "2026-12-13",
+          "localizedDescription": "# S2Arm v0.8.0\n\n这一版的两个重点：**iPhone 上直接出包**——在 iPhone 上就能把游戏出成包，可以中途退出接着出、切到后台照样跑；**Linux 电脑出包**——Linux 上可以出 iPhone / iPad 包和安卓包。同时修了一批开局即崩、读存档中止、补帧停摆和 Windows 出包路径过长的问题，即时存档更快更小，安卓 Vulkan 有一大批性能和正确性改进。0.7.4 只更新了安卓，Mac / Windows / iPhone 包与 0.7.3 是同一份，所以对苹果和 Windows 玩家，下面是 0.7.3 之后的全部改动。\n*Two highlights in this release: **building game packages directly on your iPhone** — you can quit and resume a build, and it keeps running in the background; and **building packages on Linux** — iPhone / iPad and Android packages can now be built on Linux. This release also fixes a batch of crash-on-start, save-mount aborts, frame interpolation getting stuck and over-long paths when packaging on Windows; save states are faster and smaller, and Android Vulkan gets a large set of performance and correctness improvements. 0.7.4 only updated Android — the Mac / Windows / iPhone builds were the same as 0.7.3 — so for Apple and Windows players, everything below is new since 0.7.3.*\n\n## 升级须知\n\n- **即时存档**：从 0.8.0 退回 0.7.x 时，0.8.0 存的即时存档在旧版里不能恢复。游戏自己的存档不受影响：退回 0.7.x、再升回 0.8.0 都照常读取，进度接着。0.8.0 读 0.8.0 之前存的即时存档照常能读。\n  *Save states: if you go back from 0.8.0 to 0.7.x, save states made in 0.8.0 can't be restored there. The game's own saves are not affected: going back to 0.7.x and up to 0.8.0 again, they load as usual and your progress continues. 0.8.0 reads save states made before 0.8.0 as usual.*\n- **建议重新出包的情况**：\n  *When to rebuild the package:*\n  - 开机先弹「选游戏」菜单的游戏（合集类）：要用新版重新出包才能显示菜单并进游戏，只更新 App 不够。\n    *Games that open with a \"choose a game\" menu (collections): rebuild with the new version so the menu shows and you can get in; updating the app alone is not enough.*\n  - 安卓：用 0.7.3 之前出的包，在部分新款芯片的手机上一开局就崩。请用最新版电脑端重新出一次这款的安卓包，只升级手机 App 不够；存档不受影响。\n    *Android: packages built before 0.7.3 crash right at start on some phones with newer chips. Rebuild that game's Android package with the latest desktop app; updating the phone app alone is not enough. Saves are not affected.*\n  - 安卓：一款动作冒险游戏低帧率时游戏速度变慢的",
+          "downloadURL": "https://github.com/jhaizhou-ops/S2Arm/releases/download/v0.8.0/S2Arm.ipa",
+          "size": 23851742
+        }
+      ]
+    },
+    {
       "name": "WQ Files",
       "bundleIdentifier": "cz.kolbi.wqfiles",
       "developerName": "kolbicz",
