@@ -57,22 +57,22 @@
       "subtitle": "A full Android, inside one app",
       "localizedDescription": "A full Android system inside one app. No jailbreak, no JIT.",
       "iconURL": "https://github.com/weishu.png?size=256",
-      "version": "1.5.1",
-      "versionDate": "2026-12-13",
+      "version": "1.6.0",
+      "versionDate": "2026-12-14",
       "versionDescription": "",
-      "downloadURL": "https://dl.twoyi.ai/twoyi_1.5.1_977.ipa",
-      "size": 590357695,
+      "downloadURL": "https://dl.twoyi.ai/twoyi_1.6.0_978.ipa",
+      "size": 590339716,
       "versions": [
         {
-          "version": "1.5.1",
-          "date": "2026-12-13",
+          "version": "1.6.0",
+          "date": "2026-12-14",
           "localizedDescription": "",
-          "downloadURL": "https://dl.twoyi.ai/twoyi_1.5.1_977.ipa",
-          "size": 590357695,
-          "buildVersion": "977"
+          "downloadURL": "https://dl.twoyi.ai/twoyi_1.6.0_978.ipa",
+          "size": 590339716,
+          "buildVersion": "978"
         }
       ],
-      "buildVersion": "977"
+      "buildVersion": "978"
     },
     {
       "name": "Tamio",
@@ -235,18 +235,18 @@
       "subtitle": "iOS Wallet 卡面、状态栏与系统自定义工具",
       "localizedDescription": "iOS Wallet card face, status bar & system customization utility (iOS 16.0–27.3 RC)。",
       "iconURL": "https://github.com/huami1314.png?size=256",
-      "version": "0.1.10",
-      "versionDate": "2026-12-13",
-      "versionDescription": "## What's New in v0.1.10\n\n- **Sandbox Token (`YangJiiii/blobswap` compatibility)**: added **About → Sandbox Token (blobswap)** so you can paste and consume sandbox-extension tokens from [YangJiiii/blobswap](https://github.com/YangJiiii/blobswap) (`hotd0g` activation helper), allowing Facet to run with any custom Bundle ID alongside other `hotd0g` tools on a single explicit-App-ID certificate.\n- Added [YangJiiii/blobswap](https://github.com/YangJiiii/blobswap) to Credits & README.\n\n### 更新内容\n- **适配 `YangJiiii/blobswap` 沙盒 Token**：新增「关于 → 沙盒 Token（blobswap）」，支持一键粘贴导入并消费 [YangJiiii/blobswap](https://github.com/YangJiiii/blobswap)（`hotd0g` 激活助手）导出的沙盒扩展 Token，单显式 App ID 证书下可任意修改 Bundle ID 与其他 `hotd0g` 工具共存。\n- 在「鸣谢与开源许可」及 README 中补充致谢 [YangJiiii/blobswap](https://github.com/YangJiiii/blobswap)。",
-      "downloadURL": "https://github.com/huami1314/Facet/releases/download/v0.1.10/Facet_0.1.10.ipa",
-      "size": 980404,
+      "version": "0.2.3",
+      "versionDate": "2026-12-14",
+      "versionDescription": "English | [简体中文](https://github.com/huami1314/Facet/blob/v0.2.3/CHANGELOG_ZH-CN.md)\n\n### Added\n\n- **iPhone Duo & iPad adaptive display support**: supports full-screen resizing on unfolded inner displays and all orientations without triggering the unadapted compatibility prompt.\n- **Expanded Camera switches** (automatically filtered by device model and iOS version):\n  - Always-on top indicators: live physical lens aperture, manual focus position, and Dual Capture front PIP indicator.\n  - Practical switches: single shot on self-timer (disables 10-photo burst), preserve all Camera settings, night starburst mitigation, C2PA provenance capture, orientation guide overlay, mute video recording audio, and alternate Camera UI layout.\n  - Advanced overrides: Personal Photographer mode (iOS 27+), plus Smart Framing, Cinematic audio mixing, TrueVideo, and Ultra Wide/Telephoto Night mode on older models.\n- **Four new System Tweaks groups** (all with in-place backups and one-tap restore):\n  - **Display**: high refresh rate and Variable Refresh Rate (VRR) on external USB-C displays.\n  - **Safari**: unlimited tabs (removes the 500-tab limit) and built-in automatic dark mode for web pages (iOS 27+).\n  - **Clipboard**: disable Universal Clipboard while keeping Handoff, announce all silent background pastes, and play a sound on paste.\n  - **Accessibility**: hide the Back Tap confirmation banner, enhanced percussion/vocals in Music Haptics, and AssistiveTouch bubble mode.\n\n### Fixed\n\n- Fixed Call Tones silencing failing on iOS 27 devices where `StopDisclosure.caf` is absent or replaced by a directory.\n- Fixed preference backup permission errors when saving System Tweaks or Camera switches on some systems.\n- Fixed \"Dual front & rear video\" resetting after a force restart.\n\n",
+      "downloadURL": "https://github.com/huami1314/Facet/releases/download/v0.2.3/Facet_0.2.3.ipa",
+      "size": 1597951,
       "versions": [
         {
-          "version": "0.1.10",
-          "date": "2026-12-13",
-          "localizedDescription": "## What's New in v0.1.10\n\n- **Sandbox Token (`YangJiiii/blobswap` compatibility)**: added **About → Sandbox Token (blobswap)** so you can paste and consume sandbox-extension tokens from [YangJiiii/blobswap](https://github.com/YangJiiii/blobswap) (`hotd0g` activation helper), allowing Facet to run with any custom Bundle ID alongside other `hotd0g` tools on a single explicit-App-ID certificate.\n- Added [YangJiiii/blobswap](https://github.com/YangJiiii/blobswap) to Credits & README.\n\n### 更新内容\n- **适配 `YangJiiii/blobswap` 沙盒 Token**：新增「关于 → 沙盒 Token（blobswap）」，支持一键粘贴导入并消费 [YangJiiii/blobswap](https://github.com/YangJiiii/blobswap)（`hotd0g` 激活助手）导出的沙盒扩展 Token，单显式 App ID 证书下可任意修改 Bundle ID 与其他 `hotd0g` 工具共存。\n- 在「鸣谢与开源许可」及 README 中补充致谢 [YangJiiii/blobswap](https://github.com/YangJiiii/blobswap)。",
-          "downloadURL": "https://github.com/huami1314/Facet/releases/download/v0.1.10/Facet_0.1.10.ipa",
-          "size": 980404
+          "version": "0.2.3",
+          "date": "2026-12-14",
+          "localizedDescription": "English | [简体中文](https://github.com/huami1314/Facet/blob/v0.2.3/CHANGELOG_ZH-CN.md)\n\n### Added\n\n- **iPhone Duo & iPad adaptive display support**: supports full-screen resizing on unfolded inner displays and all orientations without triggering the unadapted compatibility prompt.\n- **Expanded Camera switches** (automatically filtered by device model and iOS version):\n  - Always-on top indicators: live physical lens aperture, manual focus position, and Dual Capture front PIP indicator.\n  - Practical switches: single shot on self-timer (disables 10-photo burst), preserve all Camera settings, night starburst mitigation, C2PA provenance capture, orientation guide overlay, mute video recording audio, and alternate Camera UI layout.\n  - Advanced overrides: Personal Photographer mode (iOS 27+), plus Smart Framing, Cinematic audio mixing, TrueVideo, and Ultra Wide/Telephoto Night mode on older models.\n- **Four new System Tweaks groups** (all with in-place backups and one-tap restore):\n  - **Display**: high refresh rate and Variable Refresh Rate (VRR) on external USB-C displays.\n  - **Safari**: unlimited tabs (removes the 500-tab limit) and built-in automatic dark mode for web pages (iOS 27+).\n  - **Clipboard**: disable Universal Clipboard while keeping Handoff, announce all silent background pastes, and play a sound on paste.\n  - **Accessibility**: hide the Back Tap confirmation banner, enhanced percussion/vocals in Music Haptics, and AssistiveTouch bubble mode.\n\n### Fixed\n\n- Fixed Call Tones silencing failing on iOS 27 devices where `StopDisclosure.caf` is absent or replaced by a directory.\n- Fixed preference backup permission errors when saving System Tweaks or Camera switches on some systems.\n- Fixed \"Dual front & rear video\" resetting after a force restart.\n\n",
+          "downloadURL": "https://github.com/huami1314/Facet/releases/download/v0.2.3/Facet_0.2.3.ipa",
+          "size": 1597951
         }
       ]
     },
@@ -257,18 +257,18 @@
       "subtitle": "在 iPhone / iPad 上原生运行自备的 Switch 游戏（Beta，iOS 18+）",
       "localizedDescription": "把自备的 Switch 游戏原生带到 iPhone / iPad：游戏代码重写为 ARM64，图形直通 Metal（Beta，需自备游戏与密钥，iOS 18+）。",
       "iconURL": "https://github.com/jhaizhou-ops.png?size=256",
-      "version": "0.8.1",
-      "versionDate": "2026-12-13",
-      "versionDescription": "# S2Arm v0.8.1\n\n**iPhone 上直接出包**和 **Linux 电脑出包**（iPhone / iPad 包、安卓包 Beta）已通过验收，本版起向所有玩家开放入口。\n***Building packages directly on iPhone** and **building packages on a Linux PC** (iPhone / iPad packages, Android packages in Beta) have passed acceptance, and from this release the entry points are open to all players.*\n\n## 入口在哪\n\n- **iPhone 上直接出包**：先把 iPhone 上的 S2Arm 更新到 0.8.1（电脑端启动器里更新 S2Arm，或用发布页的 S2Arm.ipa 自签安装），然后在游戏库右上角齿轮的设置里点「在这台 iPhone 上出包」。\n  *Building on iPhone: first update S2Arm on your iPhone to 0.8.1 (update S2Arm from the desktop launcher, or sideload S2Arm.ipa from the release page), then open the settings under the gear icon at the top right of the library and tap \"Pack on this iPhone\".*\n  - 第一次使用要先选一份密钥文件 prod.keys，App 会拷一份保存，之后不用再选。\n    *The first time, pick your prod.keys file; the app keeps a copy, so you only do this once.*\n  - 然后在「文件」里选游戏原件（.nsp / .nsz / .xci / .xcz）开始出包。可以中途退出接着出，切到后台照样跑。\n    *Then pick the game file (.nsp / .nsz / .xci / .xcz) in Files to start. You can quit and resume a build, and it keeps running in the background.*\n  - 已知问题：在 iPhone 上出包时，部分游戏会缺少针对该游戏的修复和配置，可能出现电脑出包没有的问题，正在修复；想更稳可以先用电脑出包。\n    *Known issue: when building a package on iPhone, some games are missing their game-specific fixes and settings, so you may see problems that don't occur with packages made on a computer. A fix is in progress; for the most reliable result, build on a computer for now.*\n- **Linux 电脑出包**：在发布页下载 Linux 版 AppImage，加上可执行权限后直接运行。\n  *Building on Linux: download the Linux AppImage from the release page, make it executable and run it.*\n  - 出 iPhone / iPad 包前，先在启动器的设置里装好离线着色器；没装时启动器会说明怎么装。\n    *Before building iPhone / iPad packages, install the offline shader tools in the launcher's Settings; if they're missing, the launcher tells you how.*\n  - Linux 版安装包已于 12 月 13 日更新，补上了 iPhone 包里的预编画面管线。此前下载过的请重新下载，并重新出包。\n    *The Linux package was updated on December 13 to add the prebuilt graphics pipelines that were missing from iPhone packages. If you downloaded",
-      "downloadURL": "https://github.com/jhaizhou-ops/S2Arm/releases/download/v0.8.1/S2Arm.ipa",
-      "size": 75449277,
+      "version": "0.8.3",
+      "versionDate": "2026-12-14",
+      "versionDescription": "# S2Arm v0.8.3\n\n热修版：修复 0.8.0–0.8.2 在 Windows 上出包时，部分游戏缺少提前编好的着色器的问题。\n***Hotfix: some games built on Windows with 0.8.0–0.8.2 were missing most of their precompiled shaders.***\n\n## 升级须知\n\n- **用 0.8.0、0.8.1 或 0.8.2 在 Windows 上出过包的，升级后请看一下要不要更新。** 那几版在 Windows 上出包时，部分游戏会漏掉大部分提前准备的着色器，却照样显示成功；缺的要在游戏里现编，玩的时候会更卡。也有游戏不受影响。只更新 App 补不上。iPhone / iPad 包：电脑版会在「建议更新」里列出来，照着点「更新这款」即可。更新会补上缺的着色器；个别画面第一次出现时仍可能卡一下，想连这步也补上，就重新出一次包。**安卓包不会自动提示，请重新出一次包。** 在 Mac、Linux 和 iPhone 上出的包，没有这个问题。\n  *If you built games on Windows with 0.8.0, 0.8.1 or 0.8.2, please check whether they need an update. On Windows, those versions left out most of the prepared shaders for some games while still reporting success, so the missing ones are compiled during play and cause extra stutter. Other games are not affected. Updating the app alone doesn't add them. iPhone / iPad builds: the desktop app lists them as having a suggested update; just update the game there. Updating adds the missing shaders, but some scenes may still stutter briefly the first time they appear. To have that step done ahead of time too, build the game again. **Android builds are not flagged automatically, so please build them again.** Games built on a Mac, on Linux or on an iPhone don't have this problem.*\n\n## 修复\n\n- Windows：出包时重新会提前准备好着色器。\n  *Windows: builds prepare shaders ahead of time again.*\n- 出包时如果有一部分着色器没能提前编好，完成页会说明，不再只显示成功。\n  *If some shaders couldn't be prepared ahead of time, the finish page now says so instead of only reporting success.*\n- 部分体积很大的游戏，出包抽取着色器时不再占用十几 GB 内存；内存较小的电脑出这类游戏更稳。\n  *Extracting shaders from some very large games no longer takes well over 10 GB of memory, so building them is more reliable on computers with less memory.*\n\n## 已知问题\n\n- 安卓：天玑 9500 机型可能随机闪退或黑屏，旧版就有。这一版默认关掉了一项我们怀疑有关的显卡功能，可能缓解，还没证实；请天玑 9500 玩家更新 App 后反馈，游戏不用重新出包。这类机型第一次进游戏，准备时间可能变长。\n  *Android: devices with the Dimensity 9500 may randomly crash or show a black screen. This also happens in earlier versions. This release turns off by default a graph",
+      "downloadURL": "https://github.com/jhaizhou-ops/S2Arm/releases/download/v0.8.3/S2Arm.ipa",
+      "size": 75903170,
       "versions": [
         {
-          "version": "0.8.1",
-          "date": "2026-12-13",
-          "localizedDescription": "# S2Arm v0.8.1\n\n**iPhone 上直接出包**和 **Linux 电脑出包**（iPhone / iPad 包、安卓包 Beta）已通过验收，本版起向所有玩家开放入口。\n***Building packages directly on iPhone** and **building packages on a Linux PC** (iPhone / iPad packages, Android packages in Beta) have passed acceptance, and from this release the entry points are open to all players.*\n\n## 入口在哪\n\n- **iPhone 上直接出包**：先把 iPhone 上的 S2Arm 更新到 0.8.1（电脑端启动器里更新 S2Arm，或用发布页的 S2Arm.ipa 自签安装），然后在游戏库右上角齿轮的设置里点「在这台 iPhone 上出包」。\n  *Building on iPhone: first update S2Arm on your iPhone to 0.8.1 (update S2Arm from the desktop launcher, or sideload S2Arm.ipa from the release page), then open the settings under the gear icon at the top right of the library and tap \"Pack on this iPhone\".*\n  - 第一次使用要先选一份密钥文件 prod.keys，App 会拷一份保存，之后不用再选。\n    *The first time, pick your prod.keys file; the app keeps a copy, so you only do this once.*\n  - 然后在「文件」里选游戏原件（.nsp / .nsz / .xci / .xcz）开始出包。可以中途退出接着出，切到后台照样跑。\n    *Then pick the game file (.nsp / .nsz / .xci / .xcz) in Files to start. You can quit and resume a build, and it keeps running in the background.*\n  - 已知问题：在 iPhone 上出包时，部分游戏会缺少针对该游戏的修复和配置，可能出现电脑出包没有的问题，正在修复；想更稳可以先用电脑出包。\n    *Known issue: when building a package on iPhone, some games are missing their game-specific fixes and settings, so you may see problems that don't occur with packages made on a computer. A fix is in progress; for the most reliable result, build on a computer for now.*\n- **Linux 电脑出包**：在发布页下载 Linux 版 AppImage，加上可执行权限后直接运行。\n  *Building on Linux: download the Linux AppImage from the release page, make it executable and run it.*\n  - 出 iPhone / iPad 包前，先在启动器的设置里装好离线着色器；没装时启动器会说明怎么装。\n    *Before building iPhone / iPad packages, install the offline shader tools in the launcher's Settings; if they're missing, the launcher tells you how.*\n  - Linux 版安装包已于 12 月 13 日更新，补上了 iPhone 包里的预编画面管线。此前下载过的请重新下载，并重新出包。\n    *The Linux package was updated on December 13 to add the prebuilt graphics pipelines that were missing from iPhone packages. If you downloaded",
-          "downloadURL": "https://github.com/jhaizhou-ops/S2Arm/releases/download/v0.8.1/S2Arm.ipa",
-          "size": 75449277
+          "version": "0.8.3",
+          "date": "2026-12-14",
+          "localizedDescription": "# S2Arm v0.8.3\n\n热修版：修复 0.8.0–0.8.2 在 Windows 上出包时，部分游戏缺少提前编好的着色器的问题。\n***Hotfix: some games built on Windows with 0.8.0–0.8.2 were missing most of their precompiled shaders.***\n\n## 升级须知\n\n- **用 0.8.0、0.8.1 或 0.8.2 在 Windows 上出过包的，升级后请看一下要不要更新。** 那几版在 Windows 上出包时，部分游戏会漏掉大部分提前准备的着色器，却照样显示成功；缺的要在游戏里现编，玩的时候会更卡。也有游戏不受影响。只更新 App 补不上。iPhone / iPad 包：电脑版会在「建议更新」里列出来，照着点「更新这款」即可。更新会补上缺的着色器；个别画面第一次出现时仍可能卡一下，想连这步也补上，就重新出一次包。**安卓包不会自动提示，请重新出一次包。** 在 Mac、Linux 和 iPhone 上出的包，没有这个问题。\n  *If you built games on Windows with 0.8.0, 0.8.1 or 0.8.2, please check whether they need an update. On Windows, those versions left out most of the prepared shaders for some games while still reporting success, so the missing ones are compiled during play and cause extra stutter. Other games are not affected. Updating the app alone doesn't add them. iPhone / iPad builds: the desktop app lists them as having a suggested update; just update the game there. Updating adds the missing shaders, but some scenes may still stutter briefly the first time they appear. To have that step done ahead of time too, build the game again. **Android builds are not flagged automatically, so please build them again.** Games built on a Mac, on Linux or on an iPhone don't have this problem.*\n\n## 修复\n\n- Windows：出包时重新会提前准备好着色器。\n  *Windows: builds prepare shaders ahead of time again.*\n- 出包时如果有一部分着色器没能提前编好，完成页会说明，不再只显示成功。\n  *If some shaders couldn't be prepared ahead of time, the finish page now says so instead of only reporting success.*\n- 部分体积很大的游戏，出包抽取着色器时不再占用十几 GB 内存；内存较小的电脑出这类游戏更稳。\n  *Extracting shaders from some very large games no longer takes well over 10 GB of memory, so building them is more reliable on computers with less memory.*\n\n## 已知问题\n\n- 安卓：天玑 9500 机型可能随机闪退或黑屏，旧版就有。这一版默认关掉了一项我们怀疑有关的显卡功能，可能缓解，还没证实；请天玑 9500 玩家更新 App 后反馈，游戏不用重新出包。这类机型第一次进游戏，准备时间可能变长。\n  *Android: devices with the Dimensity 9500 may randomly crash or show a black screen. This also happens in earlier versions. This release turns off by default a graph",
+          "downloadURL": "https://github.com/jhaizhou-ops/S2Arm/releases/download/v0.8.3/S2Arm.ipa",
+          "size": 75903170
         }
       ]
     },
@@ -282,6 +282,15 @@
       "tintColor": "#1E8FC7",
       "category": "utilities",
       "versions": [
+        {
+          "version": "0.9.72",
+          "buildVersion": "138",
+          "date": "2026-12-14",
+          "size": 3983302,
+          "downloadURL": "https://github.com/kolbicz/WQFiles/releases/download/v0.9.72/WQFiles.ipa",
+          "localizedDescription": "Cache Cleaner works on iOS 15 again, a Home button on every folder screen, Go to Path remembers your paths and jumps to the escapes' roots, Exclude takes effect on the first tap, more texts translated. New installations start with Flow.",
+          "minOSVersion": "15.0"
+        },
         {
           "version": "0.9.71",
           "buildVersion": "137",
