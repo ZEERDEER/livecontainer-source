@@ -9,6 +9,7 @@ Sources:
 - HentaiPark: twobirdsfly/Hentai-Park GitHub releases (iOS unsigned IPA)
 - Facet: huami1314/Facet GitHub releases
 - S2Arm: jhaizhou-ops/S2Arm GitHub releases (iOS IPA)
+- LiquidGlassHelper: zhosix/LiquidGlassHelper GitHub releases (iOS IPA)
 
 If a fetch fails, the previous entry is kept so a transient error
 never wipes an app from the source.
@@ -141,6 +142,17 @@ APPS = [
         "repo": "jhaizhou-ops/S2Arm",
         # 资产名固定为 S2Arm.ipa，每版只有一个 IPA，同 release 另有 Android/macOS/Windows 包
         "asset_match": "S2Arm.ipa",
+    },
+    {
+        "name": "液态玻璃助手",
+        "bundleIdentifier": "com.zhosix.glass",
+        "developerName": "zhosix",
+        "subtitle": "数据层开启微信 / QQ / X / 微博 / 淘宝 / 小红书的 iOS 26+ 液态玻璃界面",
+        "localizedDescription": "液态玻璃助手：数据层开启微信 / QQ / X / 微博 / 淘宝 / 小红书的 iOS 26+ 液态玻璃界面（不注入、不重签、不越狱）。",
+        "kind": "github",
+        "repo": "zhosix/LiquidGlassHelper",
+        # 资产名形如 LiquidGlassHelper-<版本>.ipa，每版只有一个 IPA
+        "asset_match": "LiquidGlassHelper-",
     },
 ]
 
