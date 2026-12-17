@@ -10,6 +10,7 @@ Sources:
 - Facet: huami1314/Facet GitHub releases
 - S2Arm: jhaizhou-ops/S2Arm GitHub releases (iOS IPA)
 - LiquidGlassHelper: zhosix/LiquidGlassHelper GitHub releases (iOS IPA)
+- iLoader X: iamgasgass/iLoaderX GitHub releases (iOS IPA)
 
 If a fetch fails, the previous entry is kept so a transient error
 never wipes an app from the source.
@@ -167,6 +168,19 @@ APPS = [
         "iconURL": "https://raw.githubusercontent.com/zhosix/LiquidGlassHelper/main/Resources/Assets.xcassets/AppIcon.appiconset/AppIcon-1024.png",
         # 资产名形如 LiquidGlassHelper-<版本>.ipa，每版只有一个 IPA
         "asset_match": "LiquidGlassHelper-",
+    },
+    {
+        "name": "iLoader X",
+        "bundleIdentifier": "com.iamgasgass.iloaderx",
+        "developerName": "iamgasgass",
+        "subtitle": "在 iPhone 上直接安装 SideStore 与 LiveContainer，无需电脑（iOS 17.4+）",
+        "localizedDescription": "iLoader X：在 iPhone 本机安装 SideStore 与 LiveContainer，无需电脑（iOS 17.4+，iOS 27 可自配对）。SideInstaller 的 fork。",
+        "kind": "github",
+        "repo": "iamgasgass/iLoaderX",
+        # 图标用 README 头图 docs/icon.png，不用作者头像
+        "iconURL": "https://raw.githubusercontent.com/iamgasgass/iLoaderX/main/docs/icon.png",
+        # 资产名固定为 iLoaderX.ipa，同 release 另有 iLoaderX.tipa（TrollStore 版）
+        "asset_match": "iLoaderX.ipa",
     },
 ]
 
