@@ -278,7 +278,7 @@
       "developerName": "zhosix",
       "subtitle": "数据层开启微信 / QQ / X / 微博 / 淘宝 / 小红书的 iOS 26+ 液态玻璃界面",
       "localizedDescription": "液态玻璃助手：数据层开启微信 / QQ / X / 微博 / 淘宝 / 小红书的 iOS 26+ 液态玻璃界面（不注入、不重签、不越狱）。",
-      "iconURL": "https://github.com/zhosix.png?size=256",
+      "iconURL": "https://raw.githubusercontent.com/zhosix/LiquidGlassHelper/main/Resources/Assets.xcassets/AppIcon.appiconset/AppIcon-1024.png",
       "version": "1.0.2",
       "versionDate": "2026-12-16",
       "versionDescription": "SideKite / AltStore / SideStore / Sideloadly / LiveContainer 用 IPA。首次启动如提示选择访问文件夹，按引导选一次即可。",
