@@ -270,7 +270,11 @@ def main():
         except Exception as e:
             print(f"WARN {cfg['name']}: {e}; keeping previous entry")
             if cfg["bundleIdentifier"] in old:
-                apps.append(old[cfg["bundleIdentifier"]])
+                kept = old[cfg["bundleIdentifier"]]
+                # Kept entries still pick up config-side fixes (e.g. icon).
+                if cfg.get("iconURL"):
+                    kept["iconURL"] = cfg["iconURL"]
+                apps.append(kept)
             continue
         entry = {
             "name": cfg["name"],
