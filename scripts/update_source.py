@@ -32,6 +32,7 @@ APPS = [
         "localizedDescription": "MobileGestalt editor for iOS.",
         "kind": "github",
         "repo": "huami1314/GestaltX",
+        "iconURL": "https://raw.githubusercontent.com/huami1314/GestaltX/main/GestaltX/Assets.xcassets/AppIcon.appiconset/AppIcon.png",
     },
     {
         "name": "Roam Control",
@@ -41,6 +42,7 @@ APPS = [
         "localizedDescription": "Choose, test and move an iPhone's reported location.",
         "kind": "github",
         "repo": "seanhowarthdev/Roam-Control",
+        "iconURL": "https://raw.githubusercontent.com/seanhowarthdev/Roam-Control/main/Documentation/Images/RoamControl-AppIcon-v2-source.png",
     },
     {
         "name": "twoyi",
@@ -49,6 +51,7 @@ APPS = [
         "subtitle": "A full Android, inside one app",
         "localizedDescription": "A full Android system inside one app. No jailbreak, no JIT.",
         "kind": "twoyi",
+        "iconURL": "https://twoyi.app/assets/app-icon.png",
     },
     {
         "name": "Tamio",
@@ -58,6 +61,7 @@ APPS = [
         "localizedDescription": "Native iOS/iPadOS & macOS SSH client with Ghostty terminal, live telemetry charts, SFTP and iCloud sync.",
         "kind": "github",
         "repo": "zxfccmm4/tamio",
+        "iconURL": "https://raw.githubusercontent.com/zxfccmm4/tamio/main/Application/TamioMobile/TamioMobile/Application/Assets.xcassets/TamioLogo.imageset/TamioLogo.png",
         # tag looks like v0.2.21-ios.8 -> version 0.2.21, build 8
         "tag_regex": r"v?([\d.]+)-ios\.(\d+)",
     },
@@ -69,6 +73,7 @@ APPS = [
         "localizedDescription": "iOS 27+ 本机虚拟定位与步行路线测试工具。",
         "kind": "github",
         "repo": "suversal/WrapPin",
+        "iconURL": "https://raw.githubusercontent.com/suversal/WrapPin/main/WrapPin/Resources/Assets.xcassets/AppIcon.appiconset/WrapPin-AppIcon-Light.png",
         # two variants are published; Standard is the one signable with a free Apple ID
         "asset_match": "Standard",
     },
@@ -80,6 +85,7 @@ APPS = [
         "localizedDescription": "Android 17 running inside an iOS app, without JIT.",
         "kind": "github",
         "repo": "atomsprout/nestvane",
+        "iconURL": "https://raw.githubusercontent.com/atomsprout/nestvane/main/ios/Assets.xcassets/AppIcon.appiconset/AppIcon.png",
     },
     {
         "name": "Reloc",
@@ -89,6 +95,7 @@ APPS = [
         "localizedDescription": "基于本地回环的 iOS 虚拟定位与轨迹模拟：地图选点、沿真实道路规划轨迹、Apple 快捷指令支持。",
         "kind": "github",
         "repo": "Reukix/Reloc",
+        "iconURL": "https://raw.githubusercontent.com/Reukix/Reloc/main/Reloc/Resources/Assets.xcassets/AppIcon.appiconset/AppIcon.png",
     },
     {
         "name": "WQManager",
@@ -98,6 +105,7 @@ APPS = [
         "localizedDescription": "iOS 26+ 应用数据管理：备份应用数据容器为可校验的 .wqbackup 包、安全还原、按应用清理缓存与临时文件，全程本地，无账号无云端。",
         "kind": "github",
         "repo": "hseons/WQManager",
+        "iconURL": "https://raw.githubusercontent.com/hseons/WQManager/main/WQManager/WQManager/Assets.xcassets/AppIcon.appiconset/AppIcon-1024.png",
     },
     {
         "name": "iPadn",
@@ -107,6 +115,7 @@ APPS = [
         "localizedDescription": "在 iPhone 和 iPad 上搜索、下载、安装你拥有的 App：历史版本、已下架应用、多地区比价、TestFlight 下载与原生安装。",
         "kind": "github",
         "repo": "mengangs/ipadn",
+        "iconURL": "https://raw.githubusercontent.com/mengangs/ipadn/main/docs/images/icon.png",
         # 标准版文件名写死：公开仓库已归档停在 v2.3.5，API 返回的 .ipa 顺序是精简版在前，不加筛选会错拿 lite 版
         "asset_match": "iPadn-2.3.5-unsigned.ipa",
     },
@@ -118,6 +127,7 @@ APPS = [
         "localizedDescription": "跨平台成人内容聚合客户端，iOS 15+，未签名 IPA 需自行签名安装。",
         "kind": "github",
         "repo": "twobirdsfly/Hentai-Park",
+        "iconURL": "https://raw.githubusercontent.com/twobirdsfly/Hentai-Park/main/clients/apple/App/Assets.xcassets/AppIcon.appiconset/Icon-App-1024x1024@1x.png",
         # 资产名形如 HentaiPark-<版本>-<build>-ios-arm64-unsigned.ipa，同 release 还有 Android/Windows 包
         "asset_match": "ios-arm64-unsigned.ipa",
     },
@@ -129,6 +139,7 @@ APPS = [
         "localizedDescription": "iOS Wallet card face, status bar & system customization utility (iOS 16.0–27.3 RC)。",
         "kind": "github",
         "repo": "huami1314/Facet",
+        "iconURL": "https://raw.githubusercontent.com/huami1314/Facet/main/Sources/Assets.xcassets/AppIcon.appiconset/AppIcon.png",
         # 资产名形如 Facet_<版本>.ipa，每版只有一个 IPA，同 release 另有 CHANGELOG 文件
         "asset_match": "Facet_",
     },
@@ -140,6 +151,7 @@ APPS = [
         "localizedDescription": "把自备的 Switch 游戏原生带到 iPhone / iPad：游戏代码重写为 ARM64，图形直通 Metal（Beta，需自备游戏与密钥，iOS 18+）。",
         "kind": "github",
         "repo": "jhaizhou-ops/S2Arm",
+        "iconURL": "https://raw.githubusercontent.com/jhaizhou-ops/S2Arm/main/launchers/macos/Branding/AppIcon-iOS.png",
         # 资产名固定为 S2Arm.ipa，每版只有一个 IPA，同 release 另有 Android/macOS/Windows 包
         "asset_match": "S2Arm.ipa",
     },
