@@ -11,6 +11,7 @@ Sources:
 - S2Arm: jhaizhou-ops/S2Arm GitHub releases (iOS IPA)
 - LiquidGlassHelper: zhosix/LiquidGlassHelper GitHub releases (iOS IPA)
 - iLoader X: iamgasgass/iLoaderX GitHub releases (iOS IPA)
+- iReloc: copymuse/iReloc GitHub releases (iOS IPA)
 
 If a fetch fails, the previous entry is kept so a transient error
 never wipes an app from the source.
@@ -181,6 +182,19 @@ APPS = [
         "iconURL": "https://raw.githubusercontent.com/iamgasgass/iLoaderX/main/docs/icon.png",
         # 资产名固定为 iLoaderX.ipa，同 release 另有 iLoaderX.tipa（TrollStore 版）
         "asset_match": "iLoaderX.ipa",
+    },
+    {
+        "name": "iReloc",
+        "bundleIdentifier": "dev.ireloc.ios",
+        "developerName": "copymuse",
+        "subtitle": "本机虚拟外设定位模拟（iOS 16+，无需电脑与配对文件）",
+        "localizedDescription": "iReloc：面向 iPhone 与 iPad 的本机虚拟外设定位模拟工具，地图选点、轨迹模拟、虚拟摇杆与快捷指令（iOS 16+）。原 Reloc 停更后的二次修改版。",
+        "kind": "github",
+        "repo": "copymuse/iReloc",
+        # 图标用 README 头图 docs/icon.png，不用作者头像
+        "iconURL": "https://raw.githubusercontent.com/copymuse/iReloc/main/docs/icon.png",
+        # 资产名形如 iReloc-v<版本>.ipa，每版只有一个 IPA
+        "asset_match": "iReloc-",
     },
 ]
 
