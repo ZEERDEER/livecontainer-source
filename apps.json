@@ -295,6 +295,28 @@
       ]
     },
     {
+      "name": "iLoader X",
+      "bundleIdentifier": "com.iamgasgass.iloaderx",
+      "developerName": "iamgasgass",
+      "subtitle": "在 iPhone 上直接安装 SideStore 与 LiveContainer，无需电脑（iOS 17.4+）",
+      "localizedDescription": "iLoader X：在 iPhone 本机安装 SideStore 与 LiveContainer，无需电脑（iOS 17.4+，iOS 27 可自配对）。SideInstaller 的 fork。",
+      "iconURL": "https://raw.githubusercontent.com/iamgasgass/iLoaderX/main/docs/icon.png",
+      "version": "1.7.1",
+      "versionDate": "2026-12-15",
+      "versionDescription": "**Customize before signing, tweaks and entitlements** (SideInstaller 2.6.0)\n\n- **Customize** a custom IPA before it is signed: its name, icon and identifier, tweaks from a .deb, .dylib or .framework (ElleKit is added for those that hook with Substrate), entitlements, and the frameworks and extensions to leave out. Install › Advanced › **Customize** does the same for SideStore, LiveContainer + SideStore, Madeira and AltStore, and Side by Side has it for a custom IPA; installs and refreshes are signed with your changes until you tap Reset.\n- **ani2.iloader.app**, iLoader's second anisette server, among the macOS-library servers.\n- Signing in works when Apple sends the text code to another number.\n- Wi-Fi is found on any en interface, not only en0.\n- JIT: a relaunched app found after Quit is ended, and no needless message while JIT is being quit.\n- Every new string translated in all nine languages.\n\nBuilt with Xcode 27.2 and the iOS 27.2 SDK. Bundle ID `com.iamgasgass.iloaderx`.\n\n- **iLoaderX.ipa**: SideStore, AltStore, LiveContainer, Sideloadly\n- **iLoaderX.tipa**: TrollStore\n\nInstall page: https://iamgasgass.github.io/iLoaderX/\n\niLoader X is a fork of [SideInstaller by FrizzleM](https://github.com/FrizzleM/SideInstaller); it is not the official SideInstaller.\n",
+      "downloadURL": "https://github.com/iamgasgass/iLoaderX/releases/download/v1.7.1/iLoaderX.ipa",
+      "size": 20111806,
+      "versions": [
+        {
+          "version": "1.7.1",
+          "date": "2026-12-15",
+          "localizedDescription": "**Customize before signing, tweaks and entitlements** (SideInstaller 2.6.0)\n\n- **Customize** a custom IPA before it is signed: its name, icon and identifier, tweaks from a .deb, .dylib or .framework (ElleKit is added for those that hook with Substrate), entitlements, and the frameworks and extensions to leave out. Install › Advanced › **Customize** does the same for SideStore, LiveContainer + SideStore, Madeira and AltStore, and Side by Side has it for a custom IPA; installs and refreshes are signed with your changes until you tap Reset.\n- **ani2.iloader.app**, iLoader's second anisette server, among the macOS-library servers.\n- Signing in works when Apple sends the text code to another number.\n- Wi-Fi is found on any en interface, not only en0.\n- JIT: a relaunched app found after Quit is ended, and no needless message while JIT is being quit.\n- Every new string translated in all nine languages.\n\nBuilt with Xcode 27.2 and the iOS 27.2 SDK. Bundle ID `com.iamgasgass.iloaderx`.\n\n- **iLoaderX.ipa**: SideStore, AltStore, LiveContainer, Sideloadly\n- **iLoaderX.tipa**: TrollStore\n\nInstall page: https://iamgasgass.github.io/iLoaderX/\n\niLoader X is a fork of [SideInstaller by FrizzleM](https://github.com/FrizzleM/SideInstaller); it is not the official SideInstaller.\n",
+          "downloadURL": "https://github.com/iamgasgass/iLoaderX/releases/download/v1.7.1/iLoaderX.ipa",
+          "size": 20111806
+        }
+      ]
+    },
+    {
       "name": "WQ Files",
       "bundleIdentifier": "cz.kolbi.wqfiles",
       "developerName": "kolbicz",
