@@ -151,6 +151,8 @@ APPS = [
         "localizedDescription": "液态玻璃助手：数据层开启微信 / QQ / X / 微博 / 淘宝 / 小红书的 iOS 26+ 液态玻璃界面（不注入、不重签、不越狱）。",
         "kind": "github",
         "repo": "zhosix/LiquidGlassHelper",
+        # 图标用仓库内 AppIcon 原图，不用作者头像
+        "iconURL": "https://raw.githubusercontent.com/zhosix/LiquidGlassHelper/main/Resources/Assets.xcassets/AppIcon.appiconset/AppIcon-1024.png",
         # 资产名形如 LiquidGlassHelper-<版本>.ipa，每版只有一个 IPA
         "asset_match": "LiquidGlassHelper-",
     },
