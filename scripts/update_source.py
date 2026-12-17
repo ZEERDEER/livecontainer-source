@@ -6,7 +6,6 @@ Sources:
 - Roam Control: seanhowarthdev/Roam-Control GitHub releases
 - twoyi: scrape https://twoyi.app/ios/ for the current IPA link
 - iPadn: mengangs/ipadn GitHub releases (standard build)
-- HentaiPark: twobirdsfly/Hentai-Park GitHub releases (iOS unsigned IPA)
 - Facet: huami1314/Facet GitHub releases
 - S2Arm: jhaizhou-ops/S2Arm GitHub releases (iOS IPA)
 - LiquidGlassHelper: zhosix/LiquidGlassHelper GitHub releases (iOS IPA)
@@ -122,18 +121,6 @@ APPS = [
         "asset_match": "iPadn-2.3.5-unsigned.ipa",
     },
     {
-        "name": "HentaiPark",
-        "bundleIdentifier": "com.hentaipark.hentaiPark",
-        "developerName": "twobirdsfly",
-        "subtitle": "跨平台成人内容聚合客户端（iOS 15+，需签名）",
-        "localizedDescription": "跨平台成人内容聚合客户端，iOS 15+，未签名 IPA 需自行签名安装。",
-        "kind": "github",
-        "repo": "twobirdsfly/Hentai-Park",
-        "iconURL": "https://raw.githubusercontent.com/twobirdsfly/Hentai-Park/main/clients/apple/App/Assets.xcassets/AppIcon.appiconset/Icon-App-1024x1024@1x.png",
-        # 资产名形如 HentaiPark-<版本>-<build>-ios-arm64-unsigned.ipa，同 release 还有 Android/Windows 包
-        "asset_match": "ios-arm64-unsigned.ipa",
-    },
-    {
         "name": "Facet",
         "bundleIdentifier": "com.huami.facet",
         "developerName": "huami1314",
@@ -202,8 +189,6 @@ APPS = [
 OFFICIAL_SOURCES = [
     # WQ Files
     "https://raw.githubusercontent.com/kolbicz/WQFiles/main/source.json",
-    # INSAV
-    "https://raw.githubusercontent.com/ios151/Insav-releases/main/altsource.json",
     # Erosion-CN
     "https://raw.githubusercontent.com/Kianuni/Erosion-CN/main/apps.json",
     # Andarium (Kernarium)
@@ -213,6 +198,13 @@ OFFICIAL_SOURCES = [
     # Swipt (nightly)
     "https://github.com/swipt-automation/swipt/releases/download/nightly/altstore.json",
 ]
+
+# 18+ 内容不收录（2026-12-17 用户要求）。已移除的条目即使被官方源
+# 同步或旧条目保留逻辑带回，也会在写入 apps.json 前被过滤掉。
+BLOCKED_BUNDLE_IDS = {
+    "com.hentaipark.hentaiPark",  # HentaiPark，成人内容聚合
+    "com.ios151.insav",  # INSAV，成人视频客户端
+}
 
 
 def http_get(url, headers=None):
@@ -364,6 +356,9 @@ def main():
                 seen.add(a["bundleIdentifier"])
                 merged.append(a)
     apps = merged
+
+    # 18+ 条目一律过滤，不进源。
+    apps = [a for a in apps if a.get("bundleIdentifier") not in BLOCKED_BUNDLE_IDS]
 
     # Normalize every entry (direct + merged official) to the AltStore /
     # SideStore source spec so the same apps.json works in LiveContainer,
