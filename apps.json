@@ -58,14 +58,14 @@
       "localizedDescription": "A full Android system inside one app. No jailbreak, no JIT.",
       "iconURL": "https://twoyi.app/assets/app-icon.png",
       "version": "1.6.1",
-      "versionDate": "2026-12-17",
+      "versionDate": "2026-12-18",
       "versionDescription": "",
       "downloadURL": "https://dl.twoyi.ai/twoyi_1.6.1_979.ipa",
       "size": 590353571,
       "versions": [
         {
           "version": "1.6.1",
-          "date": "2026-12-17",
+          "date": "2026-12-18",
           "localizedDescription": "",
           "downloadURL": "https://dl.twoyi.ai/twoyi_1.6.1_979.ipa",
           "size": 590353571,
@@ -257,18 +257,18 @@
       "subtitle": "数据层开启微信 / QQ / X / 微博 / 淘宝 / 小红书的 iOS 26+ 液态玻璃界面",
       "localizedDescription": "液态玻璃助手：数据层开启微信 / QQ / X / 微博 / 淘宝 / 小红书的 iOS 26+ 液态玻璃界面（不注入、不重签、不越狱）。",
       "iconURL": "https://raw.githubusercontent.com/zhosix/LiquidGlassHelper/main/Resources/Assets.xcassets/AppIcon.appiconset/AppIcon-1024.png",
-      "version": "1.0.2",
-      "versionDate": "2026-12-16",
+      "version": "1.0.3",
+      "versionDate": "2026-12-17",
       "versionDescription": "SideKite / AltStore / SideStore / Sideloadly / LiveContainer 用 IPA。首次启动如提示选择访问文件夹，按引导选一次即可。",
-      "downloadURL": "https://github.com/zhosix/LiquidGlassHelper/releases/download/v1.0.2/LiquidGlassHelper-1.0.2.ipa",
-      "size": 1741983,
+      "downloadURL": "https://github.com/zhosix/LiquidGlassHelper/releases/download/v1.0.3/LiquidGlassHelper-1.0.3.ipa",
+      "size": 1937676,
       "versions": [
         {
-          "version": "1.0.2",
-          "date": "2026-12-16",
+          "version": "1.0.3",
+          "date": "2026-12-17",
           "localizedDescription": "SideKite / AltStore / SideStore / Sideloadly / LiveContainer 用 IPA。首次启动如提示选择访问文件夹，按引导选一次即可。",
-          "downloadURL": "https://github.com/zhosix/LiquidGlassHelper/releases/download/v1.0.2/LiquidGlassHelper-1.0.2.ipa",
-          "size": 1741983
+          "downloadURL": "https://github.com/zhosix/LiquidGlassHelper/releases/download/v1.0.3/LiquidGlassHelper-1.0.3.ipa",
+          "size": 1937676
         }
       ]
     },
@@ -326,6 +326,15 @@
       "tintColor": "#1E8FC7",
       "category": "utilities",
       "versions": [
+        {
+          "version": "0.9.74",
+          "buildVersion": "140",
+          "date": "2026-12-17",
+          "size": 4032978,
+          "downloadURL": "https://github.com/kolbicz/WQFiles/releases/download/v0.9.74/WQFiles.ipa",
+          "localizedDescription": "Search results like a folder (details, sorting, icons), search subfolders from the search field, path suggestions in Go to Path, copy several items at once. Sizes count space on disk; full screen on the iPhone Duo; media controls no longer open WQ Files.",
+          "minOSVersion": "15.0"
+        },
         {
           "version": "0.9.73",
           "buildVersion": "139",
