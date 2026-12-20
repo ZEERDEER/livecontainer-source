@@ -11,6 +11,7 @@ Sources:
 - LiquidGlassHelper: zhosix/LiquidGlassHelper GitHub releases (iOS IPA)
 - iLoader X: iamgasgass/iLoaderX GitHub releases (iOS IPA)
 - iReloc: copymuse/iReloc GitHub releases (iOS IPA)
+- 3uFPSync-iOS: soci-art/3uFPSync-iOS GitHub releases (iOS IPA)
 
 If a fetch fails, the previous entry is kept so a transient error
 never wipes an app from the source.
@@ -182,6 +183,19 @@ APPS = [
         "iconURL": "https://raw.githubusercontent.com/copymuse/iReloc/main/docs/icon.png",
         # 资产名形如 iReloc-v<版本>.ipa，每版只有一个 IPA
         "asset_match": "iReloc-",
+    },
+    {
+        "name": "3uFPSync-iOS",
+        "bundleIdentifier": "com.sociart.fpsync",
+        "developerName": "soci-art",
+        "subtitle": "在 iOS 本机导入 3u FairPlay 加密包安装，无需电脑（iOS 17+）",
+        "localizedDescription": "3uFPSync-iOS：在 iPhone / iPad 本机导入 3u 的 FairPlay 加密安装包（.3u / .ipa），经内置回环隧道完成授权与安装，无需电脑与 3uTools（iOS 17+；重签需保留 VPN 等 entitlements，免费证书可能无法使用回环隧道）。",
+        "kind": "github",
+        "repo": "soci-art/3uFPSync-iOS",
+        # 图标用仓库 docs/icon.png（与 AppIcon 同图），不用作者头像
+        "iconURL": "https://raw.githubusercontent.com/soci-art/3uFPSync-iOS/main/docs/icon.png",
+        # 资产名形如 3uFPSync-iOS-<版本>-unsigned.ipa，同 release 另有 entitlements 文件
+        "asset_match": "3uFPSync-iOS-",
     },
 ]
 
