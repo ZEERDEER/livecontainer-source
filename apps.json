@@ -57,22 +57,22 @@
       "subtitle": "A full Android, inside one app",
       "localizedDescription": "A full Android system inside one app. No jailbreak, no JIT.",
       "iconURL": "https://twoyi.app/assets/app-icon.png",
-      "version": "1.6.1",
-      "versionDate": "2026-12-20",
+      "version": "1.6.2",
+      "versionDate": "2026-12-21",
       "versionDescription": "",
-      "downloadURL": "https://dl.twoyi.ai/twoyi_1.6.1_979.ipa",
-      "size": 590353571,
+      "downloadURL": "https://dl.twoyi.ai/twoyi_1.6.2_980.ipa",
+      "size": 590536949,
       "versions": [
         {
-          "version": "1.6.1",
-          "date": "2026-12-20",
+          "version": "1.6.2",
+          "date": "2026-12-21",
           "localizedDescription": "",
-          "downloadURL": "https://dl.twoyi.ai/twoyi_1.6.1_979.ipa",
-          "size": 590353571,
-          "buildVersion": "979"
+          "downloadURL": "https://dl.twoyi.ai/twoyi_1.6.2_980.ipa",
+          "size": 590536949,
+          "buildVersion": "980"
         }
       ],
-      "buildVersion": "979"
+      "buildVersion": "980"
     },
     {
       "name": "Tamio",
@@ -213,18 +213,18 @@
       "subtitle": "iOS Wallet 卡面、状态栏与系统自定义工具",
       "localizedDescription": "iOS Wallet card face, status bar & system customization utility (iOS 16.0–27.3 RC)。",
       "iconURL": "https://raw.githubusercontent.com/huami1314/Facet/main/Sources/Assets.xcassets/AppIcon.appiconset/AppIcon.png",
-      "version": "0.2.5",
-      "versionDate": "2026-12-16",
-      "versionDescription": "English | [简体中文](https://github.com/huami1314/Facet/blob/v0.2.5/CHANGELOG_ZH-CN.md)\n\n### Improved\n\n- **Auto-activate Sandbox Token**: Opening **About → Sandbox Token (blobswap)** now automatically activates and refreshes the transferable sandbox-extension token in the background once per session (without overwriting your clipboard or showing a popup), so you don't need to tap Activate every time you revisit the page.\n\n",
-      "downloadURL": "https://github.com/huami1314/Facet/releases/download/v0.2.5/Facet_0.2.5.ipa",
-      "size": 1621341,
+      "version": "0.2.6",
+      "versionDate": "2026-12-20",
+      "versionDescription": "English | [简体中文](https://github.com/huami1314/Facet/blob/main/CHANGELOG_ZH-CN.md)\n\n### Switch Operation & Verification Guide (PDF)\n\n- **English**: [`Facet_Switches_Verification_Guide_EN.pdf`](https://github.com/huami1314/Facet/releases/download/v0.2.6/Facet_Switches_Verification_Guide_EN.pdf)\n- **简体中文**: [`Facet_Switches_Verification_Guide_ZH.pdf`](https://github.com/huami1314/Facet/releases/download/v0.2.6/Facet_Switches_Verification_Guide_ZH.pdf)\n\n### Added\n\n- **AirDrop Permanent “Everyone” Mode** (Tools → AirDrop): removes the 10-minute automatic revert back to “Contacts Only” across all regions (including Mainland China models). Applies immediately without rebooting or respringing, with optional direct “Everyone” switch and one-tap restore.\n- **Apple Watch Cross-Version Pairing** (Tools → Watch Pairing): unlocks `NanoRegistry` compatibility bounds and retired chip-ID restrictions so lower-iOS iPhones can pair newer watchOS watches without updating iOS, and newer iOS can pair older Apple Watch models (existing paired Watch data is preserved).\n- **Liquid Glass Customization** (Tools → Liquid Glass): live preview card; applies on Refresh SpringBoard:\n  - **Hide iOS 27 black drop shadows under clear Liquid Glass**: removes the dark shadows beneath transparent Liquid Glass controls and bars for a cleaner appearance (verify with Home Screen icons set to **Clear** mode).\n  - **Per-surface rim highlight removal**: strip bright specular borders independently on the Dock, folders, widgets, or across all surfaces while keeping glass refraction.\n  - **Surface & app controls**: revert Dock to classic blur, enable flat Home Screen icons, enable Liquid Glass on older-SDK native UIKit/SwiftUI apps, override developer `Info.plist` Liquid Glass opt-outs, and adjust highlight/border opacity.\n- **CarPlay Wallpaper Replacement** (Tools → CarPlay Wallpaper): preview Dark and Light CarPlay wallpapers, replace single or batch slots at native dimensions with automatic backups and restor",
+      "downloadURL": "https://github.com/huami1314/Facet/releases/download/v0.2.6/Facet_0.2.6.ipa",
+      "size": 2621336,
       "versions": [
         {
-          "version": "0.2.5",
-          "date": "2026-12-16",
-          "localizedDescription": "English | [简体中文](https://github.com/huami1314/Facet/blob/v0.2.5/CHANGELOG_ZH-CN.md)\n\n### Improved\n\n- **Auto-activate Sandbox Token**: Opening **About → Sandbox Token (blobswap)** now automatically activates and refreshes the transferable sandbox-extension token in the background once per session (without overwriting your clipboard or showing a popup), so you don't need to tap Activate every time you revisit the page.\n\n",
-          "downloadURL": "https://github.com/huami1314/Facet/releases/download/v0.2.5/Facet_0.2.5.ipa",
-          "size": 1621341
+          "version": "0.2.6",
+          "date": "2026-12-20",
+          "localizedDescription": "English | [简体中文](https://github.com/huami1314/Facet/blob/main/CHANGELOG_ZH-CN.md)\n\n### Switch Operation & Verification Guide (PDF)\n\n- **English**: [`Facet_Switches_Verification_Guide_EN.pdf`](https://github.com/huami1314/Facet/releases/download/v0.2.6/Facet_Switches_Verification_Guide_EN.pdf)\n- **简体中文**: [`Facet_Switches_Verification_Guide_ZH.pdf`](https://github.com/huami1314/Facet/releases/download/v0.2.6/Facet_Switches_Verification_Guide_ZH.pdf)\n\n### Added\n\n- **AirDrop Permanent “Everyone” Mode** (Tools → AirDrop): removes the 10-minute automatic revert back to “Contacts Only” across all regions (including Mainland China models). Applies immediately without rebooting or respringing, with optional direct “Everyone” switch and one-tap restore.\n- **Apple Watch Cross-Version Pairing** (Tools → Watch Pairing): unlocks `NanoRegistry` compatibility bounds and retired chip-ID restrictions so lower-iOS iPhones can pair newer watchOS watches without updating iOS, and newer iOS can pair older Apple Watch models (existing paired Watch data is preserved).\n- **Liquid Glass Customization** (Tools → Liquid Glass): live preview card; applies on Refresh SpringBoard:\n  - **Hide iOS 27 black drop shadows under clear Liquid Glass**: removes the dark shadows beneath transparent Liquid Glass controls and bars for a cleaner appearance (verify with Home Screen icons set to **Clear** mode).\n  - **Per-surface rim highlight removal**: strip bright specular borders independently on the Dock, folders, widgets, or across all surfaces while keeping glass refraction.\n  - **Surface & app controls**: revert Dock to classic blur, enable flat Home Screen icons, enable Liquid Glass on older-SDK native UIKit/SwiftUI apps, override developer `Info.plist` Liquid Glass opt-outs, and adjust highlight/border opacity.\n- **CarPlay Wallpaper Replacement** (Tools → CarPlay Wallpaper): preview Dark and Light CarPlay wallpapers, replace single or batch slots at native dimensions with automatic backups and restor",
+          "downloadURL": "https://github.com/huami1314/Facet/releases/download/v0.2.6/Facet_0.2.6.ipa",
+          "size": 2621336
         }
       ]
     },
@@ -323,18 +323,18 @@
       "subtitle": "在 iOS 本机导入 3u FairPlay 加密包安装，无需电脑（iOS 17+）",
       "localizedDescription": "3uFPSync-iOS：在 iPhone / iPad 本机导入 3u 的 FairPlay 加密安装包（.3u / .ipa），经内置回环隧道完成授权与安装，无需电脑与 3uTools（iOS 17+；重签需保留 VPN 等 entitlements，免费证书可能无法使用回环隧道）。",
       "iconURL": "https://raw.githubusercontent.com/soci-art/3uFPSync-iOS/main/docs/icon.png",
-      "version": "1.0.3",
+      "version": "1.0.4",
       "versionDate": "2026-12-20",
-      "versionDescription": "## 新增\n\n- 设置 → 源凭证：对于非 c1f2 加密的 App Store 原始加密 IPA，可填入原账号的 32 位十六进制 FairPlay 凭证（保存在本机），用源凭证解开 SINF 后再用 c1f2 重新包装\n- 配对端口自动发现：解析本机 `_remotepairing._tcp` 的 Bonjour 广播获取真实 RemotePairing 端口；端口不是 49152 时自动切换并记住实际端口\n- 日志增加配置端口 / 实际端口 / 端口来源 / Wi-Fi 状态 / 端口可达性\n\n## 修复\n\n- 修复阶段 0 连接失败 `code=16 device socket io failed`：RemotePairing 端口不可达时自动通过 Bonjour 发现真实端口，并自动重试 3 次\n- 修复内置回环显示「已连接」但配对端口实际不可达的误报：隧道状态改为以实际端口探测结果为准\n- 未连接 Wi-Fi 或端口不可达时会给出明确提示（仅蜂窝数据时 iOS 会关闭远程配对监听端口）\n- 修复 1.0.3 审计发现的问题：凭据存储、ATC 连接、3u 协议、ZIP/ImportedIPAStore 稳定性与安全加固\n- 清理已废弃的 FPSyncShare 分享扩展残留\n\n## Added\n\n- Settings → Source Credential: for original App Store encrypted IPAs not encrypted with c1f2, enter the original account's 32-hex FairPlay credential (stored locally); the app unwraps the SINF with it and re-wraps it with c1f2\n- Automatic pairing port discovery: resolves this iPhone's `_remotepairing._tcp` Bonjour advertisement to get the actual RemotePairing port; switches automatically and remembers it when the port is not 49152\n- Logs now include configured/effective port, port source, Wi-Fi state and port reachability\n\n## Fixed\n\n- Fixed stage 0 `code=16 device socket io failed`: when the RemotePairing port is unreachable, the app now discovers the real port via Bonjour and retries up to 3 times automatically\n- Fixed the built-in loopback falsely showing \"connected\" while the pairing port was unreachable: tunnel status now follows the actual port probe\n- Clear error messages when Wi-Fi is not connected or the port is unreachable (iOS closes the remote pairing listener on mobile data only)\n- Fixed issues found in the 1.0.3 audit: hardened credential storage, ATC connection, 3u protocol, ZIP/ImportedIPAStore stability and safety\n- Removed leftover files from the deprecated FPSyncShare share extension\n\n## 安装说明\n\n- 附件 `3uFPSync-iOS-1.0.3-unsigned.ipa` 是未签名 IPA，安装前需自行重签名并注入：\n  - 主 App：`FPSync.entitlements`\n  - `PlugIns/FPSyncTunnel.appex`：`FPSyncTunnel.entitlements`\n- IPA SHA-256：`8dde3e6d0c55864892702923b6c2b2db350b",
-      "downloadURL": "https://github.com/soci-art/3uFPSync-iOS/releases/download/v1.0.3/3uFPSync-iOS-1.0.3-unsigned.ipa",
-      "size": 5770887,
+      "versionDescription": "## 新增\n\n- 补全日志、状态/错误信息、隧道名称与 Live Activity（灵动岛/锁屏）的本地化文案，覆盖 6 种语言（含阿拉伯语）\n- 本地化文案扩展到 473 个 key × 6 种语言（zh-Hant / en / ja / ko / es / ar），全部通过占位符一致性检查\n- Live Activity 标题跟随 App 内当前语言（由主 App 传入）\n- 配对类型显示名称本地化（`PairingKind.displayName`，内部 rawValue 不变）\n- `L10n.swift` 移到 `Shared/`，主 App、小组件与回环扩展共用同一份语言表\n\n## 改进\n\n- CI 的 L10n 检查扩展到全部 473 个 key；IPA 测试改为用 `L()` key 断言\n- 合并贡献者 hfip 的 PR #4，并已在 iOS 27.0.1 实机验证阿拉伯语布局与文案\n- 中文（zh-Hans）显示保持原样\n\n## Added\n\n- Localized the remaining log lines, status/error messages, tunnel name and Live Activity (Dynamic Island / Lock Screen) strings into all 6 supported languages (including Arabic)\n- Expanded the localization table to 473 keys × 6 languages (zh-Hant / en / ja / ko / es / ar), with placeholder parity checked\n- The Live Activity title now follows the in-app language (passed from the main app)\n- Localized pairing type display names (`PairingKind.displayName`; raw values unchanged)\n- Moved `L10n.swift` into `Shared/` so the app, widgets and tunnel extension share one language table\n\n## Changed\n\n- CI L10n check now covers all 473 keys; IPA tests assert via `L()` keys\n- Merged contributor hfip's PR #4, verified on a real iPhone running iOS 27.0.1 (Arabic layout and strings)\n- Simplified Chinese (zh-Hans) display is unchanged\n\n## 安装说明\n\n- 附件 `3uFPSync-iOS-1.0.4-unsigned.ipa` 是未签名 IPA，安装前需自行重签名并注入：\n  - 主 App：`FPSync.entitlements`\n  - `PlugIns/FPSyncTunnel.appex`：`FPSyncTunnel.entitlements`\n- IPA SHA-256：`4529316a5920129df45d3d4ea7620e5fe3fe06ef9282207ea4014ac9a8ccd5af`\n",
+      "downloadURL": "https://github.com/soci-art/3uFPSync-iOS/releases/download/v1.0.4/3uFPSync-iOS-1.0.4-unsigned.ipa",
+      "size": 5957882,
       "versions": [
         {
-          "version": "1.0.3",
+          "version": "1.0.4",
           "date": "2026-12-20",
-          "localizedDescription": "## 新增\n\n- 设置 → 源凭证：对于非 c1f2 加密的 App Store 原始加密 IPA，可填入原账号的 32 位十六进制 FairPlay 凭证（保存在本机），用源凭证解开 SINF 后再用 c1f2 重新包装\n- 配对端口自动发现：解析本机 `_remotepairing._tcp` 的 Bonjour 广播获取真实 RemotePairing 端口；端口不是 49152 时自动切换并记住实际端口\n- 日志增加配置端口 / 实际端口 / 端口来源 / Wi-Fi 状态 / 端口可达性\n\n## 修复\n\n- 修复阶段 0 连接失败 `code=16 device socket io failed`：RemotePairing 端口不可达时自动通过 Bonjour 发现真实端口，并自动重试 3 次\n- 修复内置回环显示「已连接」但配对端口实际不可达的误报：隧道状态改为以实际端口探测结果为准\n- 未连接 Wi-Fi 或端口不可达时会给出明确提示（仅蜂窝数据时 iOS 会关闭远程配对监听端口）\n- 修复 1.0.3 审计发现的问题：凭据存储、ATC 连接、3u 协议、ZIP/ImportedIPAStore 稳定性与安全加固\n- 清理已废弃的 FPSyncShare 分享扩展残留\n\n## Added\n\n- Settings → Source Credential: for original App Store encrypted IPAs not encrypted with c1f2, enter the original account's 32-hex FairPlay credential (stored locally); the app unwraps the SINF with it and re-wraps it with c1f2\n- Automatic pairing port discovery: resolves this iPhone's `_remotepairing._tcp` Bonjour advertisement to get the actual RemotePairing port; switches automatically and remembers it when the port is not 49152\n- Logs now include configured/effective port, port source, Wi-Fi state and port reachability\n\n## Fixed\n\n- Fixed stage 0 `code=16 device socket io failed`: when the RemotePairing port is unreachable, the app now discovers the real port via Bonjour and retries up to 3 times automatically\n- Fixed the built-in loopback falsely showing \"connected\" while the pairing port was unreachable: tunnel status now follows the actual port probe\n- Clear error messages when Wi-Fi is not connected or the port is unreachable (iOS closes the remote pairing listener on mobile data only)\n- Fixed issues found in the 1.0.3 audit: hardened credential storage, ATC connection, 3u protocol, ZIP/ImportedIPAStore stability and safety\n- Removed leftover files from the deprecated FPSyncShare share extension\n\n## 安装说明\n\n- 附件 `3uFPSync-iOS-1.0.3-unsigned.ipa` 是未签名 IPA，安装前需自行重签名并注入：\n  - 主 App：`FPSync.entitlements`\n  - `PlugIns/FPSyncTunnel.appex`：`FPSyncTunnel.entitlements`\n- IPA SHA-256：`8dde3e6d0c55864892702923b6c2b2db350b",
-          "downloadURL": "https://github.com/soci-art/3uFPSync-iOS/releases/download/v1.0.3/3uFPSync-iOS-1.0.3-unsigned.ipa",
-          "size": 5770887
+          "localizedDescription": "## 新增\n\n- 补全日志、状态/错误信息、隧道名称与 Live Activity（灵动岛/锁屏）的本地化文案，覆盖 6 种语言（含阿拉伯语）\n- 本地化文案扩展到 473 个 key × 6 种语言（zh-Hant / en / ja / ko / es / ar），全部通过占位符一致性检查\n- Live Activity 标题跟随 App 内当前语言（由主 App 传入）\n- 配对类型显示名称本地化（`PairingKind.displayName`，内部 rawValue 不变）\n- `L10n.swift` 移到 `Shared/`，主 App、小组件与回环扩展共用同一份语言表\n\n## 改进\n\n- CI 的 L10n 检查扩展到全部 473 个 key；IPA 测试改为用 `L()` key 断言\n- 合并贡献者 hfip 的 PR #4，并已在 iOS 27.0.1 实机验证阿拉伯语布局与文案\n- 中文（zh-Hans）显示保持原样\n\n## Added\n\n- Localized the remaining log lines, status/error messages, tunnel name and Live Activity (Dynamic Island / Lock Screen) strings into all 6 supported languages (including Arabic)\n- Expanded the localization table to 473 keys × 6 languages (zh-Hant / en / ja / ko / es / ar), with placeholder parity checked\n- The Live Activity title now follows the in-app language (passed from the main app)\n- Localized pairing type display names (`PairingKind.displayName`; raw values unchanged)\n- Moved `L10n.swift` into `Shared/` so the app, widgets and tunnel extension share one language table\n\n## Changed\n\n- CI L10n check now covers all 473 keys; IPA tests assert via `L()` keys\n- Merged contributor hfip's PR #4, verified on a real iPhone running iOS 27.0.1 (Arabic layout and strings)\n- Simplified Chinese (zh-Hans) display is unchanged\n\n## 安装说明\n\n- 附件 `3uFPSync-iOS-1.0.4-unsigned.ipa` 是未签名 IPA，安装前需自行重签名并注入：\n  - 主 App：`FPSync.entitlements`\n  - `PlugIns/FPSyncTunnel.appex`：`FPSyncTunnel.entitlements`\n- IPA SHA-256：`4529316a5920129df45d3d4ea7620e5fe3fe06ef9282207ea4014ac9a8ccd5af`\n",
+          "downloadURL": "https://github.com/soci-art/3uFPSync-iOS/releases/download/v1.0.4/3uFPSync-iOS-1.0.4-unsigned.ipa",
+          "size": 5957882
         }
       ]
     },
@@ -348,6 +348,15 @@
       "tintColor": "#1E8FC7",
       "category": "utilities",
       "versions": [
+        {
+          "version": "0.9.80",
+          "buildVersion": "143",
+          "date": "2026-12-20",
+          "size": 4250537,
+          "downloadURL": "https://github.com/kolbicz/WQFiles/releases/download/v0.9.80/WQFiles.ipa",
+          "localizedDescription": "Windows keep several places open at once, each with its own tabs. Favorites can be reordered, thumbnails load more reliably, and SQLite databases keep their -wal through copy, delete, import and restore. Many smaller fixes from a full code review.",
+          "minOSVersion": "15.0"
+        },
         {
           "version": "0.9.75",
           "buildVersion": "141",
@@ -901,18 +910,18 @@
       "iconURL": "https://raw.githubusercontent.com/FrizzleM/SideInstaller/main/ios-app/Assets.xcassets/AppIcon.appiconset/AppIcon~ios-marketing.png",
       "subtitle": "An an app that installs Sidestore on iOS 27, fully on-device",
       "localizedDescription": "Install SideStore and LiveContainer directly on your iPhone. No PC required.",
-      "version": "2.5.0",
-      "versionDate": "2026-12-10T11:15:15Z",
-      "versionDescription": "## v2.5.0: Loopback in WireGuard\n\nLocalDevVPN was taken down from the App Store, so SideInstaller now works through **WireGuard**, free on the App Store.\n\n- **Turn on Loopback** shows how wherever it's off: get WireGuard, tap **Share Loopback.conf** and pick WireGuard, then turn Loopback on. Settings › Loopback has the same steps and shows which app carries it. Loopback.conf is also at [sideinstaller.net/loopback](https://sideinstaller.net/loopback).\n- SideInstaller answers WireGuard itself, as SideStore's em_proxy does, so Loopback works while SideInstaller is open. Loopback.conf is SideStore.conf's tunnel: SideStore's **EMProxy (WireGuard) Server** answers it too.\n- If SideStore or siboot is answering WireGuard, SideInstaller says to close it.\n- WireGuard stops in Airplane Mode, so **Mobile Data Mode** isn't offered through it: join Wi-Fi.\n- LocalDevVPN keeps working where it's still installed, Mobile Data Mode included.\n- The Shortcuts action Is LocalDevVPN Connected is now **Is Loopback On**.",
-      "downloadURL": "https://github.com/FrizzleM/SideInstaller/releases/download/v2.5.0/SideInstaller.ipa",
-      "size": 12088921,
+      "version": "2.6.0",
+      "versionDate": "2026-12-20T18:52:22Z",
+      "versionDescription": "## v2.6.0: Your own certificate, Customize\n\n### Added\n- **Sign with your own certificate.** A paid developer account's certificate (.p12) and provisioning profile, or an enterprise one, can sign in place of the Apple ID: import them under Settings › Signing, or open a link in Feather's format (`sideinstaller://import-certificate?…`). No sign-in or App IDs, and apps last as long as the profile, up to a year. Apps keep their own bundle IDs.\n- **SideInstaller moves onto your certificate.** On a free Apple ID, the Install tab offers to re-sign SideInstaller itself; the new copy takes over the certificate and pairing file. Updates signed with your certificate replace SideInstaller in place.\n- **Certificates bought on sideinstaller.net** come in with `sideinstaller://order?id=…`, and a SideInstaller installed from the order page imports its certificate the first time it opens. The import also takes the certificate's .zip.\n- **Customize an app before it's signed**, as Feather does: icon, name, identifier, version, frameworks and extensions to leave out, Info.plist switches. Choices are kept per app. SideStore, LiveContainer + SideStore, Madeira and AltStore can be customized too (Install tab › Advanced), and Side by Side offers it for a custom .ipa.\n- **Tweaks** (.deb, .dylib, .framework), with ElleKit for Substrate tweaks, and **entitlements from a file**, under Customize › Modify.\n- **iLoader 2 (Mac ADI)**, iLoader's second anisette server.\n- **SideInstaller signs with the certificate siboot left**, so a free Apple ID no longer stops on error 7460.\n\n### Changed\n- **SideStore and LiveContainer + SideStore install their nightly builds only**, and Nightly is the default wherever there's a choice.\n\n### Fixed\n- A code by text message no longer ends the sign-in when Apple sent it to another number.\n- **JIT** follows LiveContainer when it relaunches itself, holds on while the app it opened is in front, and attaches the debugger more reliably.\n- Wi-Fi is found on any `en` interface, not only `en0`.\n- Turkish: Side by Side's steps are translated.",
+      "downloadURL": "https://github.com/FrizzleM/SideInstaller/releases/download/v2.6.0/SideInstaller.ipa",
+      "size": 13030842,
       "versions": [
         {
-          "version": "2.5.0",
-          "date": "2026-12-10T11:15:15Z",
-          "downloadURL": "https://github.com/FrizzleM/SideInstaller/releases/download/v2.5.0/SideInstaller.ipa",
-          "localizedDescription": "## v2.5.0: Loopback in WireGuard\n\nLocalDevVPN was taken down from the App Store, so SideInstaller now works through **WireGuard**, free on the App Store.\n\n- **Turn on Loopback** shows how wherever it's off: get WireGuard, tap **Share Loopback.conf** and pick WireGuard, then turn Loopback on. Settings › Loopback has the same steps and shows which app carries it. Loopback.conf is also at [sideinstaller.net/loopback](https://sideinstaller.net/loopback).\n- SideInstaller answers WireGuard itself, as SideStore's em_proxy does, so Loopback works while SideInstaller is open. Loopback.conf is SideStore.conf's tunnel: SideStore's **EMProxy (WireGuard) Server** answers it too.\n- If SideStore or siboot is answering WireGuard, SideInstaller says to close it.\n- WireGuard stops in Airplane Mode, so **Mobile Data Mode** isn't offered through it: join Wi-Fi.\n- LocalDevVPN keeps working where it's still installed, Mobile Data Mode included.\n- The Shortcuts action Is LocalDevVPN Connected is now **Is Loopback On**.",
-          "size": 12088921
+          "version": "2.6.0",
+          "date": "2026-12-20T18:52:22Z",
+          "downloadURL": "https://github.com/FrizzleM/SideInstaller/releases/download/v2.6.0/SideInstaller.ipa",
+          "localizedDescription": "## v2.6.0: Your own certificate, Customize\n\n### Added\n- **Sign with your own certificate.** A paid developer account's certificate (.p12) and provisioning profile, or an enterprise one, can sign in place of the Apple ID: import them under Settings › Signing, or open a link in Feather's format (`sideinstaller://import-certificate?…`). No sign-in or App IDs, and apps last as long as the profile, up to a year. Apps keep their own bundle IDs.\n- **SideInstaller moves onto your certificate.** On a free Apple ID, the Install tab offers to re-sign SideInstaller itself; the new copy takes over the certificate and pairing file. Updates signed with your certificate replace SideInstaller in place.\n- **Certificates bought on sideinstaller.net** come in with `sideinstaller://order?id=…`, and a SideInstaller installed from the order page imports its certificate the first time it opens. The import also takes the certificate's .zip.\n- **Customize an app before it's signed**, as Feather does: icon, name, identifier, version, frameworks and extensions to leave out, Info.plist switches. Choices are kept per app. SideStore, LiveContainer + SideStore, Madeira and AltStore can be customized too (Install tab › Advanced), and Side by Side offers it for a custom .ipa.\n- **Tweaks** (.deb, .dylib, .framework), with ElleKit for Substrate tweaks, and **entitlements from a file**, under Customize › Modify.\n- **iLoader 2 (Mac ADI)**, iLoader's second anisette server.\n- **SideInstaller signs with the certificate siboot left**, so a free Apple ID no longer stops on error 7460.\n\n### Changed\n- **SideStore and LiveContainer + SideStore install their nightly builds only**, and Nightly is the default wherever there's a choice.\n\n### Fixed\n- A code by text message no longer ends the sign-in when Apple sent it to another number.\n- **JIT** follows LiveContainer when it relaunches itself, holds on while the app it opened is in front, and attaches the debugger more reliably.\n- Wi-Fi is found on any `en` interface, not only `en0`.\n- Turkish: Side by Side's steps are translated.",
+          "size": 13030842
         }
       ]
     },
