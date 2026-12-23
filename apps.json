@@ -339,6 +339,28 @@
       ]
     },
     {
+      "name": "SideKite",
+      "bundleIdentifier": "com.zhosix.sidekite",
+      "developerName": "zhosix",
+      "subtitle": "iOS 端签名工具：多 Apple ID 自动续签、证书签名、JIT 与插件管理（iOS 17+）",
+      "localizedDescription": "SideKite：全能、美观、高效的 iOS 端签名工具。多 Apple ID 签名自动续签、证书与批量签名、JIT、插件管理、软件源与文件处理（iOS 17+，未签名 IPA，首次安装需已有签名工具）。",
+      "iconURL": "https://raw.githubusercontent.com/ZEERDEER/livecontainer-source/main/icons/sidekite.png",
+      "version": "2.3.1",
+      "versionDate": "2026-12-23",
+      "versionDescription": "## What's New\n\n1. Refinements, enhancements, and fixes across features, details, and overall experience for better usability and higher efficiency\n\n## 更新日志\n\n1. 一些问题、功能、细节和体验等优化、增强和修复，体验更好，效率更高\n",
+      "downloadURL": "https://github.com/zhosix/sidekite/releases/download/v2.3.1/SideKite_2.3.1.ipa",
+      "size": 64217163,
+      "versions": [
+        {
+          "version": "2.3.1",
+          "date": "2026-12-23",
+          "localizedDescription": "## What's New\n\n1. Refinements, enhancements, and fixes across features, details, and overall experience for better usability and higher efficiency\n\n## 更新日志\n\n1. 一些问题、功能、细节和体验等优化、增强和修复，体验更好，效率更高\n",
+          "downloadURL": "https://github.com/zhosix/sidekite/releases/download/v2.3.1/SideKite_2.3.1.ipa",
+          "size": 64217163
+        }
+      ]
+    },
+    {
       "name": "WQ Files",
       "bundleIdentifier": "cz.kolbi.wqfiles",
       "developerName": "kolbicz",
