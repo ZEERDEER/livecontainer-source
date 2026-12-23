@@ -12,6 +12,7 @@ Sources:
 - iLoader X: iamgasgass/iLoaderX GitHub releases (iOS IPA)
 - iReloc: copymuse/iReloc GitHub releases (iOS IPA)
 - 3uFPSync-iOS: soci-art/3uFPSync-iOS GitHub releases (iOS IPA)
+- SideKite: zhosix/sidekite GitHub releases (iOS IPA)
 
 If a fetch fails, the previous entry is kept so a transient error
 never wipes an app from the source.
@@ -196,6 +197,20 @@ APPS = [
         "iconURL": "https://raw.githubusercontent.com/soci-art/3uFPSync-iOS/main/docs/icon.png",
         # 资产名形如 3uFPSync-iOS-<版本>-unsigned.ipa，同 release 另有 entitlements 文件
         "asset_match": "3uFPSync-iOS-",
+    },
+    {
+        "name": "SideKite",
+        "bundleIdentifier": "com.zhosix.sidekite",
+        "developerName": "zhosix",
+        "subtitle": "iOS 端签名工具：多 Apple ID 自动续签、证书签名、JIT 与插件管理（iOS 17+）",
+        "localizedDescription": "SideKite：全能、美观、高效的 iOS 端签名工具。多 Apple ID 签名自动续签、证书与批量签名、JIT、插件管理、软件源与文件处理（iOS 17+，未签名 IPA，首次安装需已有签名工具）。",
+        "kind": "github",
+        "repo": "zhosix/sidekite",
+        # 图标为官网 App 图标，托管在本仓库 icons/ 下（上游仓库只有 README，
+        # IPA 内图标为 CgBI 优化格式），不用作者头像
+        "iconURL": "https://raw.githubusercontent.com/ZEERDEER/livecontainer-source/main/icons/sidekite.png",
+        # 资产名形如 SideKite_<版本>.ipa，每版只有一个 IPA
+        "asset_match": "SideKite_",
     },
 ]
 
