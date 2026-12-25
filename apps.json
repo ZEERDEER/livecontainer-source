@@ -58,14 +58,14 @@
       "localizedDescription": "A full Android system inside one app. No jailbreak, no JIT.",
       "iconURL": "https://twoyi.app/assets/app-icon.png",
       "version": "1.6.2",
-      "versionDate": "2026-12-24",
+      "versionDate": "2026-12-25",
       "versionDescription": "",
       "downloadURL": "https://dl.twoyi.ai/twoyi_1.6.2_980.ipa",
       "size": 590536949,
       "versions": [
         {
           "version": "1.6.2",
-          "date": "2026-12-24",
+          "date": "2026-12-25",
           "localizedDescription": "",
           "downloadURL": "https://dl.twoyi.ai/twoyi_1.6.2_980.ipa",
           "size": 590536949,
@@ -235,18 +235,18 @@
       "subtitle": "在 iPhone / iPad 上原生运行自备的 Switch 游戏（Beta，iOS 18+）",
       "localizedDescription": "把自备的 Switch 游戏原生带到 iPhone / iPad：游戏代码重写为 ARM64，图形直通 Metal（Beta，需自备游戏与密钥，iOS 18+）。",
       "iconURL": "https://raw.githubusercontent.com/jhaizhou-ops/S2Arm/main/launchers/macos/Branding/AppIcon-iOS.png",
-      "version": "0.8.5",
-      "versionDate": "2026-12-22",
-      "versionDescription": "# S2Arm v0.8.5\n\n热修：修好 0.8.4 引入的六个问题——iPhone / iPad 上部分游戏运行中途闪退；安卓上部分手机每次进游戏都要重新准备画面、导致卡顿；安卓上部分游戏开场黑屏、进游戏后画面过曝；安卓上部分大型 3D 游戏整屏发白、雾和曝光不对；Windows 电脑端出安卓包、iPhone 包失败；电脑端同一款游戏第二次出包失败；另外修好安卓上部分 Switch 2 游戏开局报错、进不了游戏的问题。安卓更新 S2Arm App 即可，已经出好的游戏包不用重新出；电脑端更新 S2Arm 即可。iPhone / iPad：更新后请重新安装游戏到手机。\n*Hotfix for six problems introduced in 0.8.4: on iPhone / iPad some games crashed partway through play; on some Android phones the graphics had to be prepared again every time a game was started, causing stutter; on Android some games showed a black screen at the start and an over-exposed picture in game; on Android some large 3D games turned the whole screen white with fog and exposure shown incorrectly; packing an Android or iPhone package on Windows failed; packing the same game a second time on the computer failed; it also fixes some Switch 2 games on Android failing with an error at startup and never reaching the game. On Android just update the S2Arm app: game packages you already built do not need to be built again. On the computer just update S2Arm. On iPhone / iPad: after updating, reinstall the game to your phone.*\n\n## 修复\n\n- **安卓：部分游戏开场黑屏、进游戏后画面过曝（0.8.4 引入，#3130）**：读取着色器信息时会误用后台先记下的一条失败记录，相关画面算错。在一台骁龙 8 至尊版安卓手机上用同一个游戏包对比：0.8.4 开场黑屏、进游戏过曝；只换成这一版的 App，开场有画面、曝光正常。用 0.8.4 重新出包不能绕过。iPhone / iPad / Mac 不走这段代码，不受影响。\n  *Android: black screen at the start and an over-exposed picture in game in some games (introduced in 0.8.4, #3130): when reading shader information the app could pick up a failure record left earlier by a background task, so the affected passes were computed wrong. Compared on a Snapdragon 8 Elite Android phone with the same game package: 0.8.4 showed a black start and an over-exposed picture in game; with only the app changed to this release, the start is drawn and the exposure is normal. Building the package again with 0.8.4 does not avoid it. Two more player diagnostics (one Dimensity and one Snapdragon device) show the same error signature; those devices were no",
-      "downloadURL": "https://github.com/jhaizhou-ops/S2Arm/releases/download/v0.8.5/S2Arm.ipa",
-      "size": 76236687,
+      "version": "0.8.6",
+      "versionDate": "2026-12-25",
+      "versionDescription": "# S2Arm v0.8.6\n\n热修：修好三个问题，并调整了 Apple ID 登录——iPhone / iPad 上部分游戏运行中途闪退；电脑端出安卓包时，着色器库一个都编不出来的游戏整单失败、包出不来；Windows 电脑端出包失败后，后台残留进程继续占用内存和磁盘；另外调整了电脑端用 Apple ID 登录（安装到 iPhone）的行为。电脑端更新 S2Arm 即可。iPhone / iPad：更新后请重新安装游戏到手机。\n*Hotfix for three problems, plus an adjustment to Apple ID sign-in: on iPhone / iPad some games crashed partway through play; when packing an Android package on the computer, a game whose shader library could not be built at all failed the whole pack and no package came out; on Windows, after a failed pack, leftover background processes kept using memory and disk; and Apple ID sign-in on the computer (to install to iPhone) was adjusted. On the computer just update S2Arm. On iPhone / iPad: after updating, reinstall the game to your phone.*\n\n## 修复\n\n- **iOS：修复部分游戏运行中途闪退的问题**：0.8.5 修过同类闪退，但还有一处没覆盖到，同样的闪退在 0.8.4 / 0.8.5 上都还会出现。更新后请重新安装游戏到手机（用电脑端出包的玩家：更新电脑端后重新安装；用手机上 S2Arm App 的玩家：更新 App）。\n  *iOS: fixed some games crashing partway through play. 0.8.5 fixed crashes of this kind but missed one place, so the same crash still happened on 0.8.4 / 0.8.5. After updating, reinstall the game to your phone (if you pack on a computer: update the desktop app and reinstall; if you use the S2Arm app on the phone: update the app).*\n  实测：在 iPhone 17 Pro Max 上，用这一版在手机上出包，一款大型 3D 游戏连续玩了约 3 分半钟，没有闪退，画面正常。\n  *Tested: on an iPhone 17 Pro Max, with a package made on the phone with this version, a large 3D game ran for about three and a half minutes without crashing and drew correctly.*\n\n- **电脑端：调整了 Apple ID 登录（安装到 iPhone）**：默认登录服务器拒绝这个账号时，会改试一次备用服务器；现在只有在备用服务器上登录成功，才会记住它。备用服务器也登不上时，下次登录仍从默认服务器开始，账号不会再一直卡在登不上的备用服务器上。在 Mac 上用全新账号实测，登录都能正常走到核对账号这一步，账号或密码有问题时会直接报出来。登录报 -29004 的问题已确认是间歇出现，修复在做。\n  *Computer: adjusted Apple ID sign-in (to install to iPhone). When the default sign-in server rejects the account, sign-in tries the backup server once; the backup server is now remembered only if sign-in on it succeeds. If the backup server cannot sign in either, the next sign-in starts from t",
+      "downloadURL": "https://github.com/jhaizhou-ops/S2Arm/releases/download/v0.8.6/S2Arm.ipa",
+      "size": 76236666,
       "versions": [
         {
-          "version": "0.8.5",
-          "date": "2026-12-22",
-          "localizedDescription": "# S2Arm v0.8.5\n\n热修：修好 0.8.4 引入的六个问题——iPhone / iPad 上部分游戏运行中途闪退；安卓上部分手机每次进游戏都要重新准备画面、导致卡顿；安卓上部分游戏开场黑屏、进游戏后画面过曝；安卓上部分大型 3D 游戏整屏发白、雾和曝光不对；Windows 电脑端出安卓包、iPhone 包失败；电脑端同一款游戏第二次出包失败；另外修好安卓上部分 Switch 2 游戏开局报错、进不了游戏的问题。安卓更新 S2Arm App 即可，已经出好的游戏包不用重新出；电脑端更新 S2Arm 即可。iPhone / iPad：更新后请重新安装游戏到手机。\n*Hotfix for six problems introduced in 0.8.4: on iPhone / iPad some games crashed partway through play; on some Android phones the graphics had to be prepared again every time a game was started, causing stutter; on Android some games showed a black screen at the start and an over-exposed picture in game; on Android some large 3D games turned the whole screen white with fog and exposure shown incorrectly; packing an Android or iPhone package on Windows failed; packing the same game a second time on the computer failed; it also fixes some Switch 2 games on Android failing with an error at startup and never reaching the game. On Android just update the S2Arm app: game packages you already built do not need to be built again. On the computer just update S2Arm. On iPhone / iPad: after updating, reinstall the game to your phone.*\n\n## 修复\n\n- **安卓：部分游戏开场黑屏、进游戏后画面过曝（0.8.4 引入，#3130）**：读取着色器信息时会误用后台先记下的一条失败记录，相关画面算错。在一台骁龙 8 至尊版安卓手机上用同一个游戏包对比：0.8.4 开场黑屏、进游戏过曝；只换成这一版的 App，开场有画面、曝光正常。用 0.8.4 重新出包不能绕过。iPhone / iPad / Mac 不走这段代码，不受影响。\n  *Android: black screen at the start and an over-exposed picture in game in some games (introduced in 0.8.4, #3130): when reading shader information the app could pick up a failure record left earlier by a background task, so the affected passes were computed wrong. Compared on a Snapdragon 8 Elite Android phone with the same game package: 0.8.4 showed a black start and an over-exposed picture in game; with only the app changed to this release, the start is drawn and the exposure is normal. Building the package again with 0.8.4 does not avoid it. Two more player diagnostics (one Dimensity and one Snapdragon device) show the same error signature; those devices were no",
-          "downloadURL": "https://github.com/jhaizhou-ops/S2Arm/releases/download/v0.8.5/S2Arm.ipa",
-          "size": 76236687
+          "version": "0.8.6",
+          "date": "2026-12-25",
+          "localizedDescription": "# S2Arm v0.8.6\n\n热修：修好三个问题，并调整了 Apple ID 登录——iPhone / iPad 上部分游戏运行中途闪退；电脑端出安卓包时，着色器库一个都编不出来的游戏整单失败、包出不来；Windows 电脑端出包失败后，后台残留进程继续占用内存和磁盘；另外调整了电脑端用 Apple ID 登录（安装到 iPhone）的行为。电脑端更新 S2Arm 即可。iPhone / iPad：更新后请重新安装游戏到手机。\n*Hotfix for three problems, plus an adjustment to Apple ID sign-in: on iPhone / iPad some games crashed partway through play; when packing an Android package on the computer, a game whose shader library could not be built at all failed the whole pack and no package came out; on Windows, after a failed pack, leftover background processes kept using memory and disk; and Apple ID sign-in on the computer (to install to iPhone) was adjusted. On the computer just update S2Arm. On iPhone / iPad: after updating, reinstall the game to your phone.*\n\n## 修复\n\n- **iOS：修复部分游戏运行中途闪退的问题**：0.8.5 修过同类闪退，但还有一处没覆盖到，同样的闪退在 0.8.4 / 0.8.5 上都还会出现。更新后请重新安装游戏到手机（用电脑端出包的玩家：更新电脑端后重新安装；用手机上 S2Arm App 的玩家：更新 App）。\n  *iOS: fixed some games crashing partway through play. 0.8.5 fixed crashes of this kind but missed one place, so the same crash still happened on 0.8.4 / 0.8.5. After updating, reinstall the game to your phone (if you pack on a computer: update the desktop app and reinstall; if you use the S2Arm app on the phone: update the app).*\n  实测：在 iPhone 17 Pro Max 上，用这一版在手机上出包，一款大型 3D 游戏连续玩了约 3 分半钟，没有闪退，画面正常。\n  *Tested: on an iPhone 17 Pro Max, with a package made on the phone with this version, a large 3D game ran for about three and a half minutes without crashing and drew correctly.*\n\n- **电脑端：调整了 Apple ID 登录（安装到 iPhone）**：默认登录服务器拒绝这个账号时，会改试一次备用服务器；现在只有在备用服务器上登录成功，才会记住它。备用服务器也登不上时，下次登录仍从默认服务器开始，账号不会再一直卡在登不上的备用服务器上。在 Mac 上用全新账号实测，登录都能正常走到核对账号这一步，账号或密码有问题时会直接报出来。登录报 -29004 的问题已确认是间歇出现，修复在做。\n  *Computer: adjusted Apple ID sign-in (to install to iPhone). When the default sign-in server rejects the account, sign-in tries the backup server once; the backup server is now remembered only if sign-in on it succeeds. If the backup server cannot sign in either, the next sign-in starts from t",
+          "downloadURL": "https://github.com/jhaizhou-ops/S2Arm/releases/download/v0.8.6/S2Arm.ipa",
+          "size": 76236666
         }
       ]
     },
@@ -370,6 +370,15 @@
       "tintColor": "#1E8FC7",
       "category": "utilities",
       "versions": [
+        {
+          "version": "0.9.92",
+          "buildVersion": "161",
+          "date": "2026-12-24",
+          "size": 4390961,
+          "downloadURL": "https://github.com/kolbicz/WQFiles/releases/download/v0.9.92/WQFiles.ipa",
+          "localizedDescription": "Pictures and videos open in full screen, and you can zoom into pictures. Save files and whole folders to the Files app without a ZIP. The Apps list no longer flickers during a scan, and Cancel stays within reach when you move a file with a very long name.",
+          "minOSVersion": "15.0"
+        },
         {
           "version": "0.9.91",
           "buildVersion": "160",
@@ -961,7 +970,8 @@
           "date": "2026-12-20T18:52:22Z",
           "downloadURL": "https://github.com/FrizzleM/SideInstaller/releases/download/v2.6.0/SideInstaller.ipa",
           "localizedDescription": "## v2.6.0: Your own certificate, Customize\n\n### Added\n- **Sign with your own certificate.** A paid developer account's certificate (.p12) and provisioning profile, or an enterprise one, can sign in place of the Apple ID: import them under Settings › Signing, or open a link in Feather's format (`sideinstaller://import-certificate?…`). No sign-in or App IDs, and apps last as long as the profile, up to a year. Apps keep their own bundle IDs.\n- **SideInstaller moves onto your certificate.** On a free Apple ID, the Install tab offers to re-sign SideInstaller itself; the new copy takes over the certificate and pairing file. Updates signed with your certificate replace SideInstaller in place.\n- **Certificates bought on sideinstaller.net** come in with `sideinstaller://order?id=…`, and a SideInstaller installed from the order page imports its certificate the first time it opens. The import also takes the certificate's .zip.\n- **Customize an app before it's signed**, as Feather does: icon, name, identifier, version, frameworks and extensions to leave out, Info.plist switches. Choices are kept per app. SideStore, LiveContainer + SideStore, Madeira and AltStore can be customized too (Install tab › Advanced), and Side by Side offers it for a custom .ipa.\n- **Tweaks** (.deb, .dylib, .framework), with ElleKit for Substrate tweaks, and **entitlements from a file**, under Customize › Modify.\n- **iLoader 2 (Mac ADI)**, iLoader's second anisette server.\n- **SideInstaller signs with the certificate siboot left**, so a free Apple ID no longer stops on error 7460.\n\n### Changed\n- **SideStore and LiveContainer + SideStore install their nightly builds only**, and Nightly is the default wherever there's a choice.\n\n### Fixed\n- A code by text message no longer ends the sign-in when Apple sent it to another number.\n- **JIT** follows LiveContainer when it relaunches itself, holds on while the app it opened is in front, and attaches the debugger more reliably.\n- Wi-Fi is found on any `en` interface, not only `en0`.\n- Turkish: Side by Side's steps are translated.",
-          "size": 13030842
+          "size": 13030842,
+          "sha256": "25a2f47785e166208496067f8cda59635bdfd5b6f180ca9fdd74517295028346"
         }
       ]
     },
@@ -983,7 +993,8 @@
           "date": "2026-11-27T10:15:25Z",
           "downloadURL": "https://github.com/FrizzleM/Nightflix/releases/download/v3.0.1/Nightflix.ipa",
           "localizedDescription": "- Fixes player buttons (fullscreen, settings, skip) that often did not respond to taps. Ad scripts on the player page were swallowing every tap; they can no longer block the player's controls.\n- Note: when the player's controls have hidden themselves, the first tap only brings them back, as in Safari.",
-          "size": 6318722
+          "size": 6318722,
+          "sha256": "f6772dc96cec57d1eeef0cc4bcabfd29eb1a05ba1ca260d328f50767e362527a"
         }
       ],
       "screenshotURLs": [
@@ -1001,11 +1012,11 @@
       "versions": [
         {
           "version": "0.1.0",
-          "buildVersion": "114",
-          "date": "2026-12-13T01:25:37Z",
+          "buildVersion": "115",
+          "date": "2026-12-25T06:52:10Z",
           "downloadURL": "https://github.com/swipt-automation/swipt/releases/download/nightly/Swipt.ipa",
-          "size": 65666672,
-          "sha256": "0b57b388430201b60eca3b4d2d7629528fdd47a49ea2bcb1e5de51b5163641a9",
+          "size": 65582438,
+          "sha256": "a678050b8ee49058f36ae4621ebb6d3e7faaa2c8663f576dc2512bc21b93ff14",
           "minOSVersion": "16.4"
         }
       ],
