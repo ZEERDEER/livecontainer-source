@@ -58,14 +58,14 @@
       "localizedDescription": "A full Android system inside one app. No jailbreak, no JIT.",
       "iconURL": "https://twoyi.app/assets/app-icon.png",
       "version": "1.6.2",
-      "versionDate": "2026-12-25",
+      "versionDate": "2026-12-26",
       "versionDescription": "",
       "downloadURL": "https://dl.twoyi.ai/twoyi_1.6.2_980.ipa",
       "size": 590536949,
       "versions": [
         {
           "version": "1.6.2",
-          "date": "2026-12-25",
+          "date": "2026-12-26",
           "localizedDescription": "",
           "downloadURL": "https://dl.twoyi.ai/twoyi_1.6.2_980.ipa",
           "size": 590536949,
@@ -279,18 +279,18 @@
       "subtitle": "在 iPhone 上直接安装 SideStore 与 LiveContainer，无需电脑（iOS 17.4+）",
       "localizedDescription": "iLoader X：在 iPhone 本机安装 SideStore 与 LiveContainer，无需电脑（iOS 17.4+，iOS 27 可自配对）。SideInstaller 的 fork。",
       "iconURL": "https://raw.githubusercontent.com/iamgasgass/iLoaderX/main/docs/icon.png",
-      "version": "1.7.6",
-      "versionDate": "2026-12-23",
-      "versionDescription": "**Your own certificate, JIT from Shortcuts, and refreshes that no longer stop**\n\n- **Sign with your own certificate** (Settings › Signing): a .p12 and its provisioning profile, or the .zip they came in, sign installs and refreshes in place of the Apple ID, with nothing asked of Apple, until the profile or the certificate runs out. Keep as many as you like, and pick which one signs, or the Apple ID.\n- **Enable JIT in Shortcuts**: an action that opens an app with JIT on, with the mode picked for it on the JIT page.\n- **A refresh that can't go over the old app** (one signed by another team) installs a new copy beside it and says which old copy to delete. The new copy starts without the old one's data; Refresh all says so before it starts. From then on the new copy is refreshed over itself, its data kept.\n- **Every Mach-O library is signed**, not only those named .dylib: apps such as Reynard no longer exit at launch (by kzorin52).\n- **Mobile Data Mode** works through Clash Meta (mihomo) apps that send every route through their own tunnel and hand 10.7.0.1 back.\n- **Fixes** (from SideInstaller and BariStore): an install whose answer was lost is looked for on the iPhone instead of failing; opening the tunnel has a time limit; a cancelled install, or an app that needs a newer iOS, stops before signing; the Apple ID can be changed while a sign-in is loading; install links with an unencoded address work; the developer disk image is checked before it's used; clearer error messages.\n- New strings translated in all nine languages.\n\nBuilt with Xcode 27.2 and the iOS 27.2 SDK. Bundle ID `com.iamgasgass.iloaderx`.\n\n- **iLoaderX.ipa**: SideStore, AltStore, LiveContainer, Sideloadly\n- **iLoaderX.tipa**: TrollStore\n\nInstall page: https://iamgasgass.github.io/iLoaderX/\n\niLoader X is a fork of [SideInstaller by FrizzleM](https://github.com/FrizzleM/SideInstaller); it is not the official SideInstaller.\n",
-      "downloadURL": "https://github.com/iamgasgass/iLoaderX/releases/download/v1.7.6/iLoaderX.ipa",
-      "size": 25531745,
+      "version": "1.8.0",
+      "versionDate": "2026-12-25",
+      "versionDescription": "**Direct Connection: install without a VPN, and sign-in past Apple's error -29004** (with SideInstaller 2.7.0)\n\n- **Direct Connection** (Tools › Pairing): installs, refreshes and the Tools reach the iPhone at its own address, with no loopback VPN, on Wi-Fi or on mobile data with Personal Hotspot on. It takes a Lockdown pairing file, made once on a computer with idevice_pair, and siboot X takes the same one. Loopback and Mobile Data Mode stay as the backup, in Settings › Backup connection. A shortcut can turn on Personal Hotspot when it's needed.\n- **Sign-in gets past error -29004** (“possible environment mismatch”): when Apple refuses the anisette identity, iLoader X makes another and tries again, on a second server too. iLoader's anisette server is now the first one.\n- **Your colors** (Settings): a main and a secondary color, each from nine presets, a hex code or the color picker. The garnet stays the default.\n- **A steadier install**: it waits when the connection goes away, then goes on. **Pause to switch VPNs** is for where Apple is only reached through another VPN.\n- **Pairing**: a wrong code can be typed again, up to five times, and a right one is no longer refused now and then. It works on a Wi-Fi with IPv6 alone too.\n- **Safer**: the pairing file goes only to apps known to read it, the Shortcuts actions that hand it over or replace it ask first, and secrets in links stay out of the log.\n- **Shortcuts**: **Can iLoader X Connect** is new, and **Is Loopback On** is now **Is Backup Connection On**.\n- **Fixes** (from SideInstaller): links in an IPA that lead out of the app are left out; malformed IPAs, tweaks and tunnel answers no longer crash the app; iOS 17.4 to 17.x is let in.\n- New strings translated in all nine languages. Confirmed working on an iPhone.\n\nBuilt with Xcode 27.2 and the iOS 27.2 SDK. Bundle ID `com.iamgasgass.iloaderx`.\n\n- **iLoaderX.ipa**: SideStore, AltStore, LiveContainer, Sideloadly\n- **iLoaderX.tipa**: TrollStore\n\nInstall page: https://iamg",
+      "downloadURL": "https://github.com/iamgasgass/iLoaderX/releases/download/v1.8.0/iLoaderX.ipa",
+      "size": 26173861,
       "versions": [
         {
-          "version": "1.7.6",
-          "date": "2026-12-23",
-          "localizedDescription": "**Your own certificate, JIT from Shortcuts, and refreshes that no longer stop**\n\n- **Sign with your own certificate** (Settings › Signing): a .p12 and its provisioning profile, or the .zip they came in, sign installs and refreshes in place of the Apple ID, with nothing asked of Apple, until the profile or the certificate runs out. Keep as many as you like, and pick which one signs, or the Apple ID.\n- **Enable JIT in Shortcuts**: an action that opens an app with JIT on, with the mode picked for it on the JIT page.\n- **A refresh that can't go over the old app** (one signed by another team) installs a new copy beside it and says which old copy to delete. The new copy starts without the old one's data; Refresh all says so before it starts. From then on the new copy is refreshed over itself, its data kept.\n- **Every Mach-O library is signed**, not only those named .dylib: apps such as Reynard no longer exit at launch (by kzorin52).\n- **Mobile Data Mode** works through Clash Meta (mihomo) apps that send every route through their own tunnel and hand 10.7.0.1 back.\n- **Fixes** (from SideInstaller and BariStore): an install whose answer was lost is looked for on the iPhone instead of failing; opening the tunnel has a time limit; a cancelled install, or an app that needs a newer iOS, stops before signing; the Apple ID can be changed while a sign-in is loading; install links with an unencoded address work; the developer disk image is checked before it's used; clearer error messages.\n- New strings translated in all nine languages.\n\nBuilt with Xcode 27.2 and the iOS 27.2 SDK. Bundle ID `com.iamgasgass.iloaderx`.\n\n- **iLoaderX.ipa**: SideStore, AltStore, LiveContainer, Sideloadly\n- **iLoaderX.tipa**: TrollStore\n\nInstall page: https://iamgasgass.github.io/iLoaderX/\n\niLoader X is a fork of [SideInstaller by FrizzleM](https://github.com/FrizzleM/SideInstaller); it is not the official SideInstaller.\n",
-          "downloadURL": "https://github.com/iamgasgass/iLoaderX/releases/download/v1.7.6/iLoaderX.ipa",
-          "size": 25531745
+          "version": "1.8.0",
+          "date": "2026-12-25",
+          "localizedDescription": "**Direct Connection: install without a VPN, and sign-in past Apple's error -29004** (with SideInstaller 2.7.0)\n\n- **Direct Connection** (Tools › Pairing): installs, refreshes and the Tools reach the iPhone at its own address, with no loopback VPN, on Wi-Fi or on mobile data with Personal Hotspot on. It takes a Lockdown pairing file, made once on a computer with idevice_pair, and siboot X takes the same one. Loopback and Mobile Data Mode stay as the backup, in Settings › Backup connection. A shortcut can turn on Personal Hotspot when it's needed.\n- **Sign-in gets past error -29004** (“possible environment mismatch”): when Apple refuses the anisette identity, iLoader X makes another and tries again, on a second server too. iLoader's anisette server is now the first one.\n- **Your colors** (Settings): a main and a secondary color, each from nine presets, a hex code or the color picker. The garnet stays the default.\n- **A steadier install**: it waits when the connection goes away, then goes on. **Pause to switch VPNs** is for where Apple is only reached through another VPN.\n- **Pairing**: a wrong code can be typed again, up to five times, and a right one is no longer refused now and then. It works on a Wi-Fi with IPv6 alone too.\n- **Safer**: the pairing file goes only to apps known to read it, the Shortcuts actions that hand it over or replace it ask first, and secrets in links stay out of the log.\n- **Shortcuts**: **Can iLoader X Connect** is new, and **Is Loopback On** is now **Is Backup Connection On**.\n- **Fixes** (from SideInstaller): links in an IPA that lead out of the app are left out; malformed IPAs, tweaks and tunnel answers no longer crash the app; iOS 17.4 to 17.x is let in.\n- New strings translated in all nine languages. Confirmed working on an iPhone.\n\nBuilt with Xcode 27.2 and the iOS 27.2 SDK. Bundle ID `com.iamgasgass.iloaderx`.\n\n- **iLoaderX.ipa**: SideStore, AltStore, LiveContainer, Sideloadly\n- **iLoaderX.tipa**: TrollStore\n\nInstall page: https://iamg",
+          "downloadURL": "https://github.com/iamgasgass/iLoaderX/releases/download/v1.8.0/iLoaderX.ipa",
+          "size": 26173861
         }
       ]
     },
@@ -370,6 +370,15 @@
       "tintColor": "#1E8FC7",
       "category": "utilities",
       "versions": [
+        {
+          "version": "0.9.93",
+          "buildVersion": "162",
+          "date": "2026-12-25",
+          "size": 4409193,
+          "downloadURL": "https://github.com/kolbicz/WQFiles/releases/download/v0.9.93/WQFiles.ipa",
+          "localizedDescription": "Line numbers in the text editor, and New File in every folder. hotd0g no longer needs you to choose a folder in most cases. WQ Files recognizes almost all app extensions on iOS 26. Nothing covers full-screen pictures any more, Rename is on the left swipe, and the photo and music library folders are protected from deleting.",
+          "minOSVersion": "15.0"
+        },
         {
           "version": "0.9.92",
           "buildVersion": "161",
@@ -924,6 +933,15 @@
       "iconURL": "https://raw.githubusercontent.com/imxieyi/Kernarium/main/sideload/andarium.png",
       "versions": [
         {
+          "version": "1.4",
+          "buildVersion": "27",
+          "date": "2026-12-26",
+          "localizedDescription": "Apps open up to 5% faster than in 1.3. With JIT, they open up to 23% faster than in 1.3 with JIT.\n\nNew:\n- Use Face ID or Touch ID to unlock Android and sign in to apps. Turn it on under Security on Home.\n- Android and this device can share copied text in both directions without tapping each time. Turn on Clipboard under Capabilities on Home.\n- Android apps can find printers, speakers and other devices on your local network. Turn on Device discovery under Capabilities on Home.\n- With VoiceOver on, Back, Home, Overview, Volume, Settings and Power appear as keys at the bottom of the screen instead of on the side (a folding iPhone keeps its side keys).\n- Andarium is now also in Arabic, French, German, Korean, Polish, Portuguese (Brazil), Russian, Turkish, Ukrainian and Vietnamese. New Android profiles use this device’s language by default, or the language you set for Andarium in iOS Settings. They also use this device’s voices for text to speech by default.\n- Android’s security patch level is now December 1, 2026.\n\nFixes and improvements:\n- Fixed crashes in some 32-bit apps that show web pages.\n- Fixed Android sometimes having no sound until you restart it, and Android sometimes staying silent after a call or after sound from another app.\n- Fewer freezes while another app prepares its graphics, or when opening Android’s system screens for the first time.\n- VoiceOver no longer speaks at the same time as Android’s screen reader.",
+          "downloadURL": "https://github.com/imxieyi/Kernarium/releases/download/andarium-1.4/Andarium-1.4-27.ipa",
+          "size": 1288224509,
+          "minOSVersion": "26.0"
+        },
+        {
           "version": "1.3",
           "buildVersion": "20",
           "date": "2026-12-15",
@@ -959,19 +977,19 @@
       "iconURL": "https://raw.githubusercontent.com/FrizzleM/SideInstaller/main/ios-app/Assets.xcassets/AppIcon.appiconset/AppIcon~ios-marketing.png",
       "subtitle": "An an app that installs Sidestore on iOS 27, fully on-device",
       "localizedDescription": "Install SideStore and LiveContainer directly on your iPhone. No PC required.",
-      "version": "2.6.0",
-      "versionDate": "2026-12-20T18:52:22Z",
-      "versionDescription": "## v2.6.0: Your own certificate, Customize\n\n### Added\n- **Sign with your own certificate.** A paid developer account's certificate (.p12) and provisioning profile, or an enterprise one, can sign in place of the Apple ID: import them under Settings › Signing, or open a link in Feather's format (`sideinstaller://import-certificate?…`). No sign-in or App IDs, and apps last as long as the profile, up to a year. Apps keep their own bundle IDs.\n- **SideInstaller moves onto your certificate.** On a free Apple ID, the Install tab offers to re-sign SideInstaller itself; the new copy takes over the certificate and pairing file. Updates signed with your certificate replace SideInstaller in place.\n- **Certificates bought on sideinstaller.net** come in with `sideinstaller://order?id=…`, and a SideInstaller installed from the order page imports its certificate the first time it opens. The import also takes the certificate's .zip.\n- **Customize an app before it's signed**, as Feather does: icon, name, identifier, version, frameworks and extensions to leave out, Info.plist switches. Choices are kept per app. SideStore, LiveContainer + SideStore, Madeira and AltStore can be customized too (Install tab › Advanced), and Side by Side offers it for a custom .ipa.\n- **Tweaks** (.deb, .dylib, .framework), with ElleKit for Substrate tweaks, and **entitlements from a file**, under Customize › Modify.\n- **iLoader 2 (Mac ADI)**, iLoader's second anisette server.\n- **SideInstaller signs with the certificate siboot left**, so a free Apple ID no longer stops on error 7460.\n\n### Changed\n- **SideStore and LiveContainer + SideStore install their nightly builds only**, and Nightly is the default wherever there's a choice.\n\n### Fixed\n- A code by text message no longer ends the sign-in when Apple sent it to another number.\n- **JIT** follows LiveContainer when it relaunches itself, holds on while the app it opened is in front, and attaches the debugger more reliably.\n- Wi-Fi is found on any `en` interface, not only `en0`.\n- Turkish: Side by Side's steps are translated.",
-      "downloadURL": "https://github.com/FrizzleM/SideInstaller/releases/download/v2.6.0/SideInstaller.ipa",
-      "size": 13030842,
+      "version": "2.7.1",
+      "versionDate": "2026-12-25T19:20:21Z",
+      "versionDescription": "## v2.7.1: Sign-in works again (error -20970)\n\n### Fixed\n- **Error -20970 at sign-in**, shown as \"Incorrect Apple ID or password\" even when they're right. Since 25 December Apple gives that answer to sign-ins that don't say which app they come from, before it checks the password. SideInstaller now says it's SideInstaller.\n- **Error -29004 at sign-in** comes up less. Apple now turns down about eleven in twelve new anisette identities, so SideInstaller tries up to 20 on each of two servers instead of six.\n- **The message for -20970** no longer says the password is wrong. It asks you to check the address for a typo, and warns that too many attempts can lock the account.\n\n### Good to know\n- **The first sign-in can take a while**: about 40 seconds on average, up to two and a half minutes. The identity Apple accepts is kept for the next ones. Cancel can take over a minute to stop it.\n- **An older version that can't sign in can't update itself.** The [README](https://github.com/FrizzleM/SideInstaller#sign-in-stops-at-error--29004) has other ways to get this one.\n- Sign-in was tested with a real Apple ID on an iPhone 16. If -20970 still comes up, check the address for a typo, then tell us in [#260](https://github.com/FrizzleM/SideInstaller/issues/260).\n\nEverything is in the [changelog](https://github.com/FrizzleM/SideInstaller/blob/main/CHANGELOG.md).",
+      "downloadURL": "https://github.com/FrizzleM/SideInstaller/releases/download/v2.7.1/SideInstaller.ipa",
+      "size": 13495981,
       "versions": [
         {
-          "version": "2.6.0",
-          "date": "2026-12-20T18:52:22Z",
-          "downloadURL": "https://github.com/FrizzleM/SideInstaller/releases/download/v2.6.0/SideInstaller.ipa",
-          "localizedDescription": "## v2.6.0: Your own certificate, Customize\n\n### Added\n- **Sign with your own certificate.** A paid developer account's certificate (.p12) and provisioning profile, or an enterprise one, can sign in place of the Apple ID: import them under Settings › Signing, or open a link in Feather's format (`sideinstaller://import-certificate?…`). No sign-in or App IDs, and apps last as long as the profile, up to a year. Apps keep their own bundle IDs.\n- **SideInstaller moves onto your certificate.** On a free Apple ID, the Install tab offers to re-sign SideInstaller itself; the new copy takes over the certificate and pairing file. Updates signed with your certificate replace SideInstaller in place.\n- **Certificates bought on sideinstaller.net** come in with `sideinstaller://order?id=…`, and a SideInstaller installed from the order page imports its certificate the first time it opens. The import also takes the certificate's .zip.\n- **Customize an app before it's signed**, as Feather does: icon, name, identifier, version, frameworks and extensions to leave out, Info.plist switches. Choices are kept per app. SideStore, LiveContainer + SideStore, Madeira and AltStore can be customized too (Install tab › Advanced), and Side by Side offers it for a custom .ipa.\n- **Tweaks** (.deb, .dylib, .framework), with ElleKit for Substrate tweaks, and **entitlements from a file**, under Customize › Modify.\n- **iLoader 2 (Mac ADI)**, iLoader's second anisette server.\n- **SideInstaller signs with the certificate siboot left**, so a free Apple ID no longer stops on error 7460.\n\n### Changed\n- **SideStore and LiveContainer + SideStore install their nightly builds only**, and Nightly is the default wherever there's a choice.\n\n### Fixed\n- A code by text message no longer ends the sign-in when Apple sent it to another number.\n- **JIT** follows LiveContainer when it relaunches itself, holds on while the app it opened is in front, and attaches the debugger more reliably.\n- Wi-Fi is found on any `en` interface, not only `en0`.\n- Turkish: Side by Side's steps are translated.",
-          "size": 13030842,
-          "sha256": "25a2f47785e166208496067f8cda59635bdfd5b6f180ca9fdd74517295028346"
+          "version": "2.7.1",
+          "date": "2026-12-25T19:20:21Z",
+          "downloadURL": "https://github.com/FrizzleM/SideInstaller/releases/download/v2.7.1/SideInstaller.ipa",
+          "localizedDescription": "## v2.7.1: Sign-in works again (error -20970)\n\n### Fixed\n- **Error -20970 at sign-in**, shown as \"Incorrect Apple ID or password\" even when they're right. Since 25 December Apple gives that answer to sign-ins that don't say which app they come from, before it checks the password. SideInstaller now says it's SideInstaller.\n- **Error -29004 at sign-in** comes up less. Apple now turns down about eleven in twelve new anisette identities, so SideInstaller tries up to 20 on each of two servers instead of six.\n- **The message for -20970** no longer says the password is wrong. It asks you to check the address for a typo, and warns that too many attempts can lock the account.\n\n### Good to know\n- **The first sign-in can take a while**: about 40 seconds on average, up to two and a half minutes. The identity Apple accepts is kept for the next ones. Cancel can take over a minute to stop it.\n- **An older version that can't sign in can't update itself.** The [README](https://github.com/FrizzleM/SideInstaller#sign-in-stops-at-error--29004) has other ways to get this one.\n- Sign-in was tested with a real Apple ID on an iPhone 16. If -20970 still comes up, check the address for a typo, then tell us in [#260](https://github.com/FrizzleM/SideInstaller/issues/260).\n\nEverything is in the [changelog](https://github.com/FrizzleM/SideInstaller/blob/main/CHANGELOG.md).",
+          "size": 13495981,
+          "sha256": "f4028906f73fd996b7d0741d7302df80cd80fd1089fd11036f2953344b3ef366"
         }
       ]
     },
