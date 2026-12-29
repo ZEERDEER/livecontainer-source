@@ -58,14 +58,14 @@
       "localizedDescription": "A full Android system inside one app. No jailbreak, no JIT.",
       "iconURL": "https://twoyi.app/assets/app-icon.png",
       "version": "1.6.2",
-      "versionDate": "2026-12-28",
+      "versionDate": "2026-12-29",
       "versionDescription": "",
       "downloadURL": "https://dl.twoyi.ai/twoyi_1.6.2_980.ipa",
       "size": 590536949,
       "versions": [
         {
           "version": "1.6.2",
-          "date": "2026-12-28",
+          "date": "2026-12-29",
           "localizedDescription": "",
           "downloadURL": "https://dl.twoyi.ai/twoyi_1.6.2_980.ipa",
           "size": 590536949,
@@ -81,18 +81,18 @@
       "subtitle": "Native iOS SSH client with Ghostty terminal",
       "localizedDescription": "Native iOS/iPadOS & macOS SSH client with Ghostty terminal, live telemetry charts, SFTP and iCloud sync.",
       "iconURL": "https://raw.githubusercontent.com/zxfccmm4/tamio/main/Application/TamioMobile/TamioMobile/Application/Assets.xcassets/TamioLogo.imageset/TamioLogo.png",
-      "version": "0.11.0",
-      "versionDate": "2026-12-27",
-      "versionDescription": "### Changed\n- **Updated `Packages/AssistantKit` to v0.4.0 (`MarkdownView` 4.9.4 / `Litext` 3.8.3) with stop-reason hints, branch trees, origin-bound API keys, crash-recovery checkpoints, and reasoning search.** Adds inline length-limit truncation banners (`LLMStopReason`), memoized 70% Prompt Caching trim anchors and cache-reset notices (backed by deterministic `AssistantEndpointSecurity.stableHash` for Tamio's host-scope fingerprint), endpoint-origin Keychain binding with **Trust Endpoint** confirmation UI and recursive credential redaction, throttled streaming crash-recovery checkpoints, tool-generated file cards with sandboxed HTML previews, non-destructive downstream branch trees with `< n/m >` switchers and `.assistantconv` archives, optional reasoning full-text search toggles on macOS (`MacAssistantSidebar`) and iOS (`AssistantIOSHistoryView`), universal drag-and-drop in the composer, non-conflicting macOS shortcuts (`⌘D`, `⌘E`, `⇧⌘R`, `⇧⌘S`, `⌘R`, `⌘L`, keeping `⌘T` for new SSH terminal tabs), and iOS keep-awake (`assistantKeepAwake`) while AI replies stream in `AssistantView` and `TerminalAICopilotSheet`, while preserving Tamio's bounded multi-line command scroll containers (`AssistantBoundedScrollView`).\n\n### Fixed\n- **Password logins now fall back to `keyboard-interactive` and report real failure details.** `NSRemoteShell` now falls back to `libssh2_userauth_keyboard_interactive_ex` when a server rejects direct `password` authentication on a healthy connection and advertises `keyboard-interactive` (for example OpenSSH with PAM / `ChallengeResponseAuthentication`), preserves the real `libssh2` error and accepted auth methods when sign-in still fails, and surfaces `shell.getLastError()` in the macOS/iOS server editors, terminal, and SFTP failure messages instead of showing a generic wrong-password error.\n- **Fixed a crash when the last reference to a terminal session was released on an SSH worker thread.** The session now hands its main-actor presentation ba",
-      "downloadURL": "https://github.com/zxfccmm4/tamio/releases/download/v0.11.0/TamioMobile-v0.11.0.ipa",
-      "size": 37185513,
+      "version": "1.0.1",
+      "versionDate": "2026-12-29",
+      "versionDescription": "### Added\n- **Quick-close buttons and Close All Sessions on macOS and iOS.** Adds hover `×` close buttons on macOS sidebar session rows and sub-terminal rows (fading out trailing tool icons with no overlap), a Close All Sessions button and context menu on the `Sessions` header, and a `Close All Sessions` menu action across macOS sidebar menus, iPad top tab strip context menus, and the iOS tab switcher.\n\n### Fixed\n- **Fixed untappable close (`×`) buttons on the iPad top terminal tab strip.** Moved each tab's close button out of its non-interactive label stack so taps register reliably.\n\n---\n### Downloads\n- **iOS / iPadOS**: `TamioMobile-v1.0.1.ipa` (unsigned sideloadable IPA for AltStore, SideStore, Sideloadly, Feather, or TrollStore)\n- **macOS**: `Tamio-v1.0.1-macOS.dmg` (ad-hoc signed DMG; right-click → Open on first launch if Gatekeeper prompts)\n",
+      "downloadURL": "https://github.com/zxfccmm4/tamio/releases/download/v1.0.1/TamioMobile-v1.0.1.ipa",
+      "size": 34308948,
       "versions": [
         {
-          "version": "0.11.0",
-          "date": "2026-12-27",
-          "localizedDescription": "### Changed\n- **Updated `Packages/AssistantKit` to v0.4.0 (`MarkdownView` 4.9.4 / `Litext` 3.8.3) with stop-reason hints, branch trees, origin-bound API keys, crash-recovery checkpoints, and reasoning search.** Adds inline length-limit truncation banners (`LLMStopReason`), memoized 70% Prompt Caching trim anchors and cache-reset notices (backed by deterministic `AssistantEndpointSecurity.stableHash` for Tamio's host-scope fingerprint), endpoint-origin Keychain binding with **Trust Endpoint** confirmation UI and recursive credential redaction, throttled streaming crash-recovery checkpoints, tool-generated file cards with sandboxed HTML previews, non-destructive downstream branch trees with `< n/m >` switchers and `.assistantconv` archives, optional reasoning full-text search toggles on macOS (`MacAssistantSidebar`) and iOS (`AssistantIOSHistoryView`), universal drag-and-drop in the composer, non-conflicting macOS shortcuts (`⌘D`, `⌘E`, `⇧⌘R`, `⇧⌘S`, `⌘R`, `⌘L`, keeping `⌘T` for new SSH terminal tabs), and iOS keep-awake (`assistantKeepAwake`) while AI replies stream in `AssistantView` and `TerminalAICopilotSheet`, while preserving Tamio's bounded multi-line command scroll containers (`AssistantBoundedScrollView`).\n\n### Fixed\n- **Password logins now fall back to `keyboard-interactive` and report real failure details.** `NSRemoteShell` now falls back to `libssh2_userauth_keyboard_interactive_ex` when a server rejects direct `password` authentication on a healthy connection and advertises `keyboard-interactive` (for example OpenSSH with PAM / `ChallengeResponseAuthentication`), preserves the real `libssh2` error and accepted auth methods when sign-in still fails, and surfaces `shell.getLastError()` in the macOS/iOS server editors, terminal, and SFTP failure messages instead of showing a generic wrong-password error.\n- **Fixed a crash when the last reference to a terminal session was released on an SSH worker thread.** The session now hands its main-actor presentation ba",
-          "downloadURL": "https://github.com/zxfccmm4/tamio/releases/download/v0.11.0/TamioMobile-v0.11.0.ipa",
-          "size": 37185513
+          "version": "1.0.1",
+          "date": "2026-12-29",
+          "localizedDescription": "### Added\n- **Quick-close buttons and Close All Sessions on macOS and iOS.** Adds hover `×` close buttons on macOS sidebar session rows and sub-terminal rows (fading out trailing tool icons with no overlap), a Close All Sessions button and context menu on the `Sessions` header, and a `Close All Sessions` menu action across macOS sidebar menus, iPad top tab strip context menus, and the iOS tab switcher.\n\n### Fixed\n- **Fixed untappable close (`×`) buttons on the iPad top terminal tab strip.** Moved each tab's close button out of its non-interactive label stack so taps register reliably.\n\n---\n### Downloads\n- **iOS / iPadOS**: `TamioMobile-v1.0.1.ipa` (unsigned sideloadable IPA for AltStore, SideStore, Sideloadly, Feather, or TrollStore)\n- **macOS**: `Tamio-v1.0.1-macOS.dmg` (ad-hoc signed DMG; right-click → Open on first launch if Gatekeeper prompts)\n",
+          "downloadURL": "https://github.com/zxfccmm4/tamio/releases/download/v1.0.1/TamioMobile-v1.0.1.ipa",
+          "size": 34308948
         }
       ]
     },
@@ -213,18 +213,18 @@
       "subtitle": "iOS Wallet 卡面、状态栏与系统自定义工具",
       "localizedDescription": "iOS Wallet card face, status bar & system customization utility (iOS 16.0–27.3 RC)。",
       "iconURL": "https://raw.githubusercontent.com/huami1314/Facet/main/Sources/Assets.xcassets/AppIcon.appiconset/AppIcon.png",
-      "version": "0.2.6",
-      "versionDate": "2026-12-20",
-      "versionDescription": "English | [简体中文](https://github.com/huami1314/Facet/blob/main/CHANGELOG_ZH-CN.md)\n\n### Switch Operation & Verification Guide (PDF)\n\n- **English**: [`Facet_Switches_Verification_Guide_EN.pdf`](https://github.com/huami1314/Facet/releases/download/v0.2.6/Facet_Switches_Verification_Guide_EN.pdf)\n- **简体中文**: [`Facet_Switches_Verification_Guide_ZH.pdf`](https://github.com/huami1314/Facet/releases/download/v0.2.6/Facet_Switches_Verification_Guide_ZH.pdf)\n\n### Added\n\n- **AirDrop Permanent “Everyone” Mode** (Tools → AirDrop): removes the 10-minute automatic revert back to “Contacts Only” across all regions (including Mainland China models). Applies immediately without rebooting or respringing, with optional direct “Everyone” switch and one-tap restore.\n- **Apple Watch Cross-Version Pairing** (Tools → Watch Pairing): unlocks `NanoRegistry` compatibility bounds and retired chip-ID restrictions so lower-iOS iPhones can pair newer watchOS watches without updating iOS, and newer iOS can pair older Apple Watch models (existing paired Watch data is preserved).\n- **Liquid Glass Customization** (Tools → Liquid Glass): live preview card; applies on Refresh SpringBoard:\n  - **Hide iOS 27 black drop shadows under clear Liquid Glass**: removes the dark shadows beneath transparent Liquid Glass controls and bars for a cleaner appearance (verify with Home Screen icons set to **Clear** mode).\n  - **Per-surface rim highlight removal**: strip bright specular borders independently on the Dock, folders, widgets, or across all surfaces while keeping glass refraction.\n  - **Surface & app controls**: revert Dock to classic blur, enable flat Home Screen icons, enable Liquid Glass on older-SDK native UIKit/SwiftUI apps, override developer `Info.plist` Liquid Glass opt-outs, and adjust highlight/border opacity.\n- **CarPlay Wallpaper Replacement** (Tools → CarPlay Wallpaper): preview Dark and Light CarPlay wallpapers, replace single or batch slots at native dimensions with automatic backups and restor",
-      "downloadURL": "https://github.com/huami1314/Facet/releases/download/v0.2.6/Facet_0.2.6.ipa",
-      "size": 2621336,
+      "version": "0.4.3",
+      "versionDate": "2026-12-29",
+      "versionDescription": "English | [简体中文](https://github.com/huami1314/Facet/blob/v0.4.3/CHANGELOG_ZH-CN.md)\n\nSupports iOS/iPadOS 27.0–27.2.1.\n\n### Added\n\n- **Status bar clock seconds**: when the time format includes seconds, the clock now ticks live every second instead of only updating each minute.\n- **Custom path replacement (advanced)**: in System Font, replace the font at any system path you specify with a font you pick.\n- **Auto target on import**: importing a Chinese font now auto-selects the Chinese target, so a Chinese font no longer looks \"too large\" on the English slot.\n- **Sort apps by icon color**: a new Home Organizer option that arranges apps into a color order.\n\n### Fixed\n\n- Fixed initialization, file access, and \"Apply\" failing/crashing on more device models, so applying changes now works on those devices.\n- Fixed importing fonts from files other apps provide.\n- Removed an incorrect signing/Bundle ID warning that could appear even when everything was working.\n- Various stability fixes.\n\n",
+      "downloadURL": "https://github.com/huami1314/Facet/releases/download/v0.4.3/Facet_0.4.3.ipa",
+      "size": 4102909,
       "versions": [
         {
-          "version": "0.2.6",
-          "date": "2026-12-20",
-          "localizedDescription": "English | [简体中文](https://github.com/huami1314/Facet/blob/main/CHANGELOG_ZH-CN.md)\n\n### Switch Operation & Verification Guide (PDF)\n\n- **English**: [`Facet_Switches_Verification_Guide_EN.pdf`](https://github.com/huami1314/Facet/releases/download/v0.2.6/Facet_Switches_Verification_Guide_EN.pdf)\n- **简体中文**: [`Facet_Switches_Verification_Guide_ZH.pdf`](https://github.com/huami1314/Facet/releases/download/v0.2.6/Facet_Switches_Verification_Guide_ZH.pdf)\n\n### Added\n\n- **AirDrop Permanent “Everyone” Mode** (Tools → AirDrop): removes the 10-minute automatic revert back to “Contacts Only” across all regions (including Mainland China models). Applies immediately without rebooting or respringing, with optional direct “Everyone” switch and one-tap restore.\n- **Apple Watch Cross-Version Pairing** (Tools → Watch Pairing): unlocks `NanoRegistry` compatibility bounds and retired chip-ID restrictions so lower-iOS iPhones can pair newer watchOS watches without updating iOS, and newer iOS can pair older Apple Watch models (existing paired Watch data is preserved).\n- **Liquid Glass Customization** (Tools → Liquid Glass): live preview card; applies on Refresh SpringBoard:\n  - **Hide iOS 27 black drop shadows under clear Liquid Glass**: removes the dark shadows beneath transparent Liquid Glass controls and bars for a cleaner appearance (verify with Home Screen icons set to **Clear** mode).\n  - **Per-surface rim highlight removal**: strip bright specular borders independently on the Dock, folders, widgets, or across all surfaces while keeping glass refraction.\n  - **Surface & app controls**: revert Dock to classic blur, enable flat Home Screen icons, enable Liquid Glass on older-SDK native UIKit/SwiftUI apps, override developer `Info.plist` Liquid Glass opt-outs, and adjust highlight/border opacity.\n- **CarPlay Wallpaper Replacement** (Tools → CarPlay Wallpaper): preview Dark and Light CarPlay wallpapers, replace single or batch slots at native dimensions with automatic backups and restor",
-          "downloadURL": "https://github.com/huami1314/Facet/releases/download/v0.2.6/Facet_0.2.6.ipa",
-          "size": 2621336
+          "version": "0.4.3",
+          "date": "2026-12-29",
+          "localizedDescription": "English | [简体中文](https://github.com/huami1314/Facet/blob/v0.4.3/CHANGELOG_ZH-CN.md)\n\nSupports iOS/iPadOS 27.0–27.2.1.\n\n### Added\n\n- **Status bar clock seconds**: when the time format includes seconds, the clock now ticks live every second instead of only updating each minute.\n- **Custom path replacement (advanced)**: in System Font, replace the font at any system path you specify with a font you pick.\n- **Auto target on import**: importing a Chinese font now auto-selects the Chinese target, so a Chinese font no longer looks \"too large\" on the English slot.\n- **Sort apps by icon color**: a new Home Organizer option that arranges apps into a color order.\n\n### Fixed\n\n- Fixed initialization, file access, and \"Apply\" failing/crashing on more device models, so applying changes now works on those devices.\n- Fixed importing fonts from files other apps provide.\n- Removed an incorrect signing/Bundle ID warning that could appear even when everything was working.\n- Various stability fixes.\n\n",
+          "downloadURL": "https://github.com/huami1314/Facet/releases/download/v0.4.3/Facet_0.4.3.ipa",
+          "size": 4102909
         }
       ]
     },
@@ -323,18 +323,18 @@
       "subtitle": "在 iOS 本机导入 3u FairPlay 加密包安装，无需电脑（iOS 17+）",
       "localizedDescription": "3uFPSync-iOS：在 iPhone / iPad 本机导入 3u 的 FairPlay 加密安装包（.3u / .ipa），经内置回环隧道完成授权与安装，无需电脑与 3uTools（iOS 17+；重签需保留 VPN 等 entitlements，免费证书可能无法使用回环隧道）。",
       "iconURL": "https://raw.githubusercontent.com/soci-art/3uFPSync-iOS/main/docs/icon.png",
-      "version": "1.0.8",
-      "versionDate": "2026-12-28",
-      "versionDescription": "简体中文 | [English](https://github.com/soci-art/3uFPSync-iOS/blob/main/docs/RELEASE-1.0.8.en.md)\n\n> [!WARNING]\n> **iOS 15/16 的 classic 首次授权、TLS ATC、安装取消/进度尚未真机验证。**\n> 遇到问题请及时提交到仓库 issues：https://github.com/soci-art/3uFPSync-iOS/issues\n\n# 3uFPSync-iOS v1.0.8\n\n## 更新内容\n\n- 支持 **3uTools（c1f2）与 i4（a775）** 双授权路线\n- 内置 LocalDevVPN 同时提供 c1f2 与 a775 版本\n- 手动导入的 IPA 会根据当前授权服务自动处理，支持 c1f2/a775 互转\n- 新增 iOS 15/16 支持：\n  - 通过任意回环（内置回环、LocalDevVPN 或其他反射方案）连接 `10.7.0.1:62078`\n  - 使用 classic pairing file 完成首次授权\n  - classic ATC 支持明文与 TLS\n  - classic AFC 上传 + installation_proxy 安装\n  - 支持安装进度、取消和失败分类\n- iOS 17/18/26/27 保持原有 RSD/RemotePairing 路径，不受 classic 分支影响\n- 授权记录按 3u/i4 分开保存在 Keychain，卸载重装/更换配对文件不丢\n- 支持分别显示 3uTools 与 i4 的首次授权时间\n- 日志与进度：\n  - 3u/i4 动态日志\n  - 6 语言翻译\n  - 上传前清理旧 staging\n  - 128 KB 上传、60 秒超时、取消立即断链\n- 拒绝 c1f2/a775 混合 selector 包\n- 源凭证仅保存在本机 Keychain，日志 UDID 掩码\n\n## 兼容性\n\n- 最低系统：iOS 15.0\n- iOS 15/16：classic 回环路径\n- iOS 17/18/26/27：RSD/RemotePairing\n- 无线配对：iOS 27\n\n## 已知限制\n\n- 内置回环需要签名带 NetworkExtension 权限；无权限时使用 LocalDevVPN 或外部回环\n- 其他账户加密的 IPA 需要填写源 FairPlay 凭证\n- aid 路线已移除",
-      "downloadURL": "https://github.com/soci-art/3uFPSync-iOS/releases/download/v1.0.8/3uFPSync-iOS-1.0.8-unsigned.ipa",
-      "size": 10494332,
+      "version": "1.1.0",
+      "versionDate": "2026-12-29",
+      "versionDescription": "简体中文 | [English](https://github.com/soci-art/3uFPSync-iOS/blob/main/docs/RELEASE-1.1.0.en.md)\n\n> [!WARNING]\n> **iOS 15/16 的 classic 首次授权、TLS ATC 仍未真机验证（本次修复依据 issue #16 的日志与代码路径核对）。**\n> 遇到问题请提交到仓库 issues：https://github.com/soci-art/3uFPSync-iOS/issues\n\n# 3uFPSync-iOS v1.1.0（build 2）\n\n## 修复内容\n\n### iOS 15/16 授权与安装\n- 修复 iOS 15/16「设备授权 / 重新授权」报 `code=15 InvalidService`（issue #16）：设备授权改为走 classic 回环路径（此前被排除，落入 iOS 17+ 的 CoreDeviceProxy / RSD 路径）；缺 classic 配对或 10.7.0.1:62078 不可达时给出明确提示\n- classic `com.apple.atc` 不再发送 RSDCheckin（该消息只属于 iOS 17+ 的 `.shim.remote` 服务），修复 ATC 帧错位\n- 重新授权完成后直接结束，不再进入 IPA 处理阶段\n- 经典路径安装遇 keybag 授权类失败（`e8008018` / `ApplicationVerificationFailed` / code signature / keybag 等）时，自动执行一次授权同步并重试安装\n- 授权后离线安装：跳过在线授权，阶段/日志显示「使用已保存的设备授权」「已授权，跳过 step2 / ATC / step3 在线认证」\n- classic ATC 的 TLS 读写等待改为 25 s / 15 s（原 8 s），超时统一由 30 s watchdog 判定；明文 ATC 读超时 3 s → 10 s\n- 修复 classic ATC 连接与 AFC socket 未关闭的问题\n- 取消安装时统一显示「已取消」，不再显示底层 socket / AFC 原始错误\n\n### 免 VPN 直连\n- 免 VPN 直连（ldprobe + CoreDeviceProxy）仅限 iOS 26.4 及以上；iOS 17–26.3 复合配对直接走远程配对 + 回环，纯传统配对给出「需要远程配对」提示\n- 主页状态：iOS 17–26.3 显示「免 VPN · 需 iOS 26.4+」；iOS 15/16 显示「iOS 15/16 · 需开启回环」\n\n### 其它\n- 授权状态（首次授权时间）继续保存在 Keychain，按 3u / i4 分开；卸载、重装、更换或清除配对文件不会清除授权状态\n- 构建号升至 2（版本号仍为 1.1.0）\n\n## 兼容性\n\n- 最低系统：iOS 15.0\n- iOS 15/16：classic 回环路径（需开启内置回环或 LocalDevVPN，10.7.0.1:62078 可达）\n- iOS 17/18/26/27：RSD / RemotePairing；免 VPN 直连需 iOS 26.4+\n- 无线配对：iOS 27\n\n## 已知限制\n\n- 内置回环需要签名带 NetworkExtension 权限；无权限时使用 LocalDevVPN 或外部回环\n- 其他账户加密的 IPA 需要填写源 FairPlay 凭证\n- aid 路线已移除\n- iOS 15/16 的 classic 首次授权、TLS ATC 尚未真机验证\n\n## 校验\n\nSHA-256（`3uFPSync-iOS-1.1.0-unsigned.ipa`，build 2）：\n`541a2833b5d21d0a7b580ccad0c23120d9a5375408a71b494e44949125f3e721`\n",
+      "downloadURL": "https://github.com/soci-art/3uFPSync-iOS/releases/download/v1.1.0/3uFPSync-iOS-1.1.0-unsigned.ipa",
+      "size": 9889565,
       "versions": [
         {
-          "version": "1.0.8",
-          "date": "2026-12-28",
-          "localizedDescription": "简体中文 | [English](https://github.com/soci-art/3uFPSync-iOS/blob/main/docs/RELEASE-1.0.8.en.md)\n\n> [!WARNING]\n> **iOS 15/16 的 classic 首次授权、TLS ATC、安装取消/进度尚未真机验证。**\n> 遇到问题请及时提交到仓库 issues：https://github.com/soci-art/3uFPSync-iOS/issues\n\n# 3uFPSync-iOS v1.0.8\n\n## 更新内容\n\n- 支持 **3uTools（c1f2）与 i4（a775）** 双授权路线\n- 内置 LocalDevVPN 同时提供 c1f2 与 a775 版本\n- 手动导入的 IPA 会根据当前授权服务自动处理，支持 c1f2/a775 互转\n- 新增 iOS 15/16 支持：\n  - 通过任意回环（内置回环、LocalDevVPN 或其他反射方案）连接 `10.7.0.1:62078`\n  - 使用 classic pairing file 完成首次授权\n  - classic ATC 支持明文与 TLS\n  - classic AFC 上传 + installation_proxy 安装\n  - 支持安装进度、取消和失败分类\n- iOS 17/18/26/27 保持原有 RSD/RemotePairing 路径，不受 classic 分支影响\n- 授权记录按 3u/i4 分开保存在 Keychain，卸载重装/更换配对文件不丢\n- 支持分别显示 3uTools 与 i4 的首次授权时间\n- 日志与进度：\n  - 3u/i4 动态日志\n  - 6 语言翻译\n  - 上传前清理旧 staging\n  - 128 KB 上传、60 秒超时、取消立即断链\n- 拒绝 c1f2/a775 混合 selector 包\n- 源凭证仅保存在本机 Keychain，日志 UDID 掩码\n\n## 兼容性\n\n- 最低系统：iOS 15.0\n- iOS 15/16：classic 回环路径\n- iOS 17/18/26/27：RSD/RemotePairing\n- 无线配对：iOS 27\n\n## 已知限制\n\n- 内置回环需要签名带 NetworkExtension 权限；无权限时使用 LocalDevVPN 或外部回环\n- 其他账户加密的 IPA 需要填写源 FairPlay 凭证\n- aid 路线已移除",
-          "downloadURL": "https://github.com/soci-art/3uFPSync-iOS/releases/download/v1.0.8/3uFPSync-iOS-1.0.8-unsigned.ipa",
-          "size": 10494332
+          "version": "1.1.0",
+          "date": "2026-12-29",
+          "localizedDescription": "简体中文 | [English](https://github.com/soci-art/3uFPSync-iOS/blob/main/docs/RELEASE-1.1.0.en.md)\n\n> [!WARNING]\n> **iOS 15/16 的 classic 首次授权、TLS ATC 仍未真机验证（本次修复依据 issue #16 的日志与代码路径核对）。**\n> 遇到问题请提交到仓库 issues：https://github.com/soci-art/3uFPSync-iOS/issues\n\n# 3uFPSync-iOS v1.1.0（build 2）\n\n## 修复内容\n\n### iOS 15/16 授权与安装\n- 修复 iOS 15/16「设备授权 / 重新授权」报 `code=15 InvalidService`（issue #16）：设备授权改为走 classic 回环路径（此前被排除，落入 iOS 17+ 的 CoreDeviceProxy / RSD 路径）；缺 classic 配对或 10.7.0.1:62078 不可达时给出明确提示\n- classic `com.apple.atc` 不再发送 RSDCheckin（该消息只属于 iOS 17+ 的 `.shim.remote` 服务），修复 ATC 帧错位\n- 重新授权完成后直接结束，不再进入 IPA 处理阶段\n- 经典路径安装遇 keybag 授权类失败（`e8008018` / `ApplicationVerificationFailed` / code signature / keybag 等）时，自动执行一次授权同步并重试安装\n- 授权后离线安装：跳过在线授权，阶段/日志显示「使用已保存的设备授权」「已授权，跳过 step2 / ATC / step3 在线认证」\n- classic ATC 的 TLS 读写等待改为 25 s / 15 s（原 8 s），超时统一由 30 s watchdog 判定；明文 ATC 读超时 3 s → 10 s\n- 修复 classic ATC 连接与 AFC socket 未关闭的问题\n- 取消安装时统一显示「已取消」，不再显示底层 socket / AFC 原始错误\n\n### 免 VPN 直连\n- 免 VPN 直连（ldprobe + CoreDeviceProxy）仅限 iOS 26.4 及以上；iOS 17–26.3 复合配对直接走远程配对 + 回环，纯传统配对给出「需要远程配对」提示\n- 主页状态：iOS 17–26.3 显示「免 VPN · 需 iOS 26.4+」；iOS 15/16 显示「iOS 15/16 · 需开启回环」\n\n### 其它\n- 授权状态（首次授权时间）继续保存在 Keychain，按 3u / i4 分开；卸载、重装、更换或清除配对文件不会清除授权状态\n- 构建号升至 2（版本号仍为 1.1.0）\n\n## 兼容性\n\n- 最低系统：iOS 15.0\n- iOS 15/16：classic 回环路径（需开启内置回环或 LocalDevVPN，10.7.0.1:62078 可达）\n- iOS 17/18/26/27：RSD / RemotePairing；免 VPN 直连需 iOS 26.4+\n- 无线配对：iOS 27\n\n## 已知限制\n\n- 内置回环需要签名带 NetworkExtension 权限；无权限时使用 LocalDevVPN 或外部回环\n- 其他账户加密的 IPA 需要填写源 FairPlay 凭证\n- aid 路线已移除\n- iOS 15/16 的 classic 首次授权、TLS ATC 尚未真机验证\n\n## 校验\n\nSHA-256（`3uFPSync-iOS-1.1.0-unsigned.ipa`，build 2）：\n`541a2833b5d21d0a7b580ccad0c23120d9a5375408a71b494e44949125f3e721`\n",
+          "downloadURL": "https://github.com/soci-art/3uFPSync-iOS/releases/download/v1.1.0/3uFPSync-iOS-1.1.0-unsigned.ipa",
+          "size": 9889565
         }
       ]
     },
@@ -370,6 +370,15 @@
       "tintColor": "#1E8FC7",
       "category": "utilities",
       "versions": [
+        {
+          "version": "0.9.95",
+          "buildVersion": "164",
+          "date": "2026-12-28",
+          "size": 4448155,
+          "downloadURL": "https://github.com/kolbicz/WQFiles/releases/download/v0.9.95/WQFiles.ipa",
+          "localizedDescription": "Favorites follow their app when it gets a new folder. The Cache Cleaner has a Minimum Size that hides small apps. Change and Open unlocks files and folders whose own permissions keep WQ Files out.",
+          "minOSVersion": "15.0"
+        },
         {
           "version": "0.9.94",
           "buildVersion": "163",
@@ -986,19 +995,19 @@
       "iconURL": "https://raw.githubusercontent.com/FrizzleM/SideInstaller/main/ios-app/Assets.xcassets/AppIcon.appiconset/AppIcon~ios-marketing.png",
       "subtitle": "An an app that installs Sidestore on iOS 27, fully on-device",
       "localizedDescription": "Install SideStore and LiveContainer directly on your iPhone. No PC required.",
-      "version": "2.7.2",
-      "versionDate": "2026-12-27T01:17:13Z",
-      "versionDescription": "## v2.7.2: What siboot had, and a faster refresh\n\n### Added\n- **Tools › Developer portal** shows what Apple has for your team: App IDs, provisioning profiles, app groups and devices. You can register, rename and delete them.\n- **JIT for the apps inside LiveContainer**, also from a new Shortcuts action, Open App with JIT.\n- **Sources** offers an app's beta builds, shows screenshots, and keeps a source's apps when it can't be reached.\n- **Settings › Anisette Server › Client config**, which reads and writes SideStore's file.\n\n### Changed\n- **A refresh renews an app with a new provisioning profile, without signing it again.** It takes seconds and almost no free space. It's on unless you had turned it off yourself.\n- **Sources offers an update when only the build or the marketing version is newer** (#266).\n\n### Fixed\n- **An install is no longer cancelled while it waits for the 2FA code.**\n- **Refresh all does SideInstaller's own copy last**, so the apps after it are refreshed too (#268).\n- **A refresh no longer turns a fork into the original app**, and an app can be refreshed after its IPA is deleted.\n- **JIT's Auto mode reads a fork's own code**, not the original app's with the same bundle ID.\n- **An app opens again after Customize takes two injected libraries out of it.**\n- **Location spoofing reads more CSV files.**\n\nEverything is in the [changelog](https://github.com/FrizzleM/SideInstaller/blob/main/CHANGELOG.md).",
-      "downloadURL": "https://github.com/FrizzleM/SideInstaller/releases/download/v2.7.2/SideInstaller.ipa",
-      "size": 14057392,
+      "version": "2.7.3",
+      "versionDate": "2026-12-28T11:36:44Z",
+      "versionDescription": "## v2.7.3: Sign-in gets past error -29004\n\n### Fixed\n- **Sign-in no longer stops at error -29004**, \"possible environment mismatch\". Apple turns down most new anisette identities made without a serial number, so SideInstaller now makes them with one, as iLoader does. A first sign-in takes seconds instead of minutes. If you're signed in, you stay signed in.\n- **A new SideStore installed by SideInstaller gets the same serial number**, so its own sign-in shouldn't stop there either. A SideStore you've already opened is left as it is: the [README](https://github.com/FrizzleM/SideInstaller#sign-in-stops-at-error--29004) has the steps for it.\n\n### Can't sign in to update?\nIn 2.7.2, go to **Settings › Anisette Server › Client config**, enter `C02000000000` (C02 and nine zeros) as the serial number, save, and sign in again.",
+      "downloadURL": "https://github.com/FrizzleM/SideInstaller/releases/download/v2.7.3/SideInstaller.ipa",
+      "size": 14065473,
       "versions": [
         {
-          "version": "2.7.2",
-          "date": "2026-12-27T01:17:13Z",
-          "downloadURL": "https://github.com/FrizzleM/SideInstaller/releases/download/v2.7.2/SideInstaller.ipa",
-          "localizedDescription": "## v2.7.2: What siboot had, and a faster refresh\n\n### Added\n- **Tools › Developer portal** shows what Apple has for your team: App IDs, provisioning profiles, app groups and devices. You can register, rename and delete them.\n- **JIT for the apps inside LiveContainer**, also from a new Shortcuts action, Open App with JIT.\n- **Sources** offers an app's beta builds, shows screenshots, and keeps a source's apps when it can't be reached.\n- **Settings › Anisette Server › Client config**, which reads and writes SideStore's file.\n\n### Changed\n- **A refresh renews an app with a new provisioning profile, without signing it again.** It takes seconds and almost no free space. It's on unless you had turned it off yourself.\n- **Sources offers an update when only the build or the marketing version is newer** (#266).\n\n### Fixed\n- **An install is no longer cancelled while it waits for the 2FA code.**\n- **Refresh all does SideInstaller's own copy last**, so the apps after it are refreshed too (#268).\n- **A refresh no longer turns a fork into the original app**, and an app can be refreshed after its IPA is deleted.\n- **JIT's Auto mode reads a fork's own code**, not the original app's with the same bundle ID.\n- **An app opens again after Customize takes two injected libraries out of it.**\n- **Location spoofing reads more CSV files.**\n\nEverything is in the [changelog](https://github.com/FrizzleM/SideInstaller/blob/main/CHANGELOG.md).",
-          "size": 14057392,
-          "sha256": "ba76b41726c66b862b09fb56d750082c5487f6cb3bf7bf1a36ff8cc1fad79c38"
+          "version": "2.7.3",
+          "date": "2026-12-28T11:36:44Z",
+          "downloadURL": "https://github.com/FrizzleM/SideInstaller/releases/download/v2.7.3/SideInstaller.ipa",
+          "localizedDescription": "## v2.7.3: Sign-in gets past error -29004\n\n### Fixed\n- **Sign-in no longer stops at error -29004**, \"possible environment mismatch\". Apple turns down most new anisette identities made without a serial number, so SideInstaller now makes them with one, as iLoader does. A first sign-in takes seconds instead of minutes. If you're signed in, you stay signed in.\n- **A new SideStore installed by SideInstaller gets the same serial number**, so its own sign-in shouldn't stop there either. A SideStore you've already opened is left as it is: the [README](https://github.com/FrizzleM/SideInstaller#sign-in-stops-at-error--29004) has the steps for it.\n\n### Can't sign in to update?\nIn 2.7.2, go to **Settings › Anisette Server › Client config**, enter `C02000000000` (C02 and nine zeros) as the serial number, save, and sign in again.",
+          "size": 14065473,
+          "sha256": "4daeea5e6349d4fc6c894d4937301ab18dede0f4145164226b612543be2fc5dc"
         }
       ]
     },
