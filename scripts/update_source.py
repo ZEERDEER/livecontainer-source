@@ -13,6 +13,8 @@ Sources:
 - iReloc: copymuse/iReloc GitHub releases (iOS IPA)
 - 3uFPSync-iOS: soci-art/3uFPSync-iOS GitHub releases (iOS IPA)
 - SideKite: zhosix/sidekite GitHub releases (iOS IPA)
+- LiveContainer+SideStore: LiveContainer/LiveContainer nightly release
+  (rolling tag, combined LiveContainer+SideStore IPA)
 
 If a fetch fails, the previous entry is kept so a transient error
 never wipes an app from the source.
@@ -212,6 +214,19 @@ APPS = [
         # 资产名形如 SideKite_<版本>.ipa，每版只有一个 IPA
         "asset_match": "SideKite_",
     },
+    {
+        "name": "LiveContainer+SideStore",
+        "bundleIdentifier": "com.kdt.livecontainer",
+        "developerName": "hugeBlack",
+        "subtitle": "Run iOS apps without actually installing them!",
+        "localizedDescription": "Run iOS apps in a container. Nightly build with built-in SideStore.",
+        "kind": "github_nightly",
+        "repo": "LiveContainer/LiveContainer",
+        # 图标用官方 App 图标，不用作者头像
+        "iconURL": "https://raw.githubusercontent.com/LiveContainer/LiveContainer/main/screenshots/AppIcon1024.png",
+        # 一体版资产名固定，区别于本体版 LiveContainer.ipa
+        "asset_match": "LiveContainer+SideStore.ipa",
+    },
 ]
 
 
@@ -275,6 +290,40 @@ def github_latest(repo, tag_regex=None, asset_match=None):
     }
 
 
+def github_nightly(repo, asset_match=None):
+    # Rolling "nightly" tag: the tag never changes, assets are replaced
+    # in place, so version/size/date must be re-read from the release.
+    token = os.environ.get("GITHUB_TOKEN", "")
+    headers = {"Accept": "application/vnd.github+json"}
+    if token:
+        headers["Authorization"] = f"Bearer {token}"
+    data = json.loads(
+        http_get(f"https://api.github.com/repos/{repo}/releases/tags/nightly", headers)
+    )
+    body = data.get("body") or ""
+    # Version is not in the release notes; the official nightly source
+    # JSON asset carries it (same version for both IPA variants).
+    src_asset = next(
+        (a for a in data["assets"] if a["name"] == "apps_nightly.json"), None
+    )
+    if not src_asset:
+        raise RuntimeError("apps_nightly.json asset not found in nightly release")
+    src = json.loads(http_get(src_asset["browser_download_url"]))
+    version = src["apps"][0]["version"]
+    ipas = [a for a in data["assets"] if a["name"].lower().endswith(".ipa")]
+    if asset_match:
+        ipas = [a for a in ipas if asset_match in a["name"]]
+    ipa = ipas[0]
+    return {
+        "version": version,
+        "buildVersion": None,
+        "versionDate": (data.get("published_at") or "")[:10],
+        "downloadURL": ipa["browser_download_url"],
+        "size": ipa["size"],
+        "versionDescription": body[:2000],
+    }
+
+
 def twoyi_latest():
     html = http_get("https://twoyi.app/ios/", {"User-Agent": "Mozilla/5.0"}).decode("utf-8", "replace")
     m = re.search(r'https://dl\.twoyi\.ai/[^\s"\'<>]+\.ipa', html)
@@ -314,6 +363,8 @@ def main():
         try:
             if kind == "github":
                 info = github_latest(cfg["repo"], cfg.get("tag_regex"), cfg.get("asset_match"))
+            elif kind == "github_nightly":
+                info = github_nightly(cfg["repo"], cfg.get("asset_match"))
             else:
                 info = twoyi_latest()
         except Exception as e:
