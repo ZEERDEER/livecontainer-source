@@ -58,14 +58,14 @@
       "localizedDescription": "A full Android system inside one app. No jailbreak, no JIT.",
       "iconURL": "https://twoyi.app/assets/app-icon.png",
       "version": "1.6.2",
-      "versionDate": "2026-12-29",
+      "versionDate": "2026-12-30",
       "versionDescription": "",
       "downloadURL": "https://dl.twoyi.ai/twoyi_1.6.2_980.ipa",
       "size": 590536949,
       "versions": [
         {
           "version": "1.6.2",
-          "date": "2026-12-29",
+          "date": "2026-12-30",
           "localizedDescription": "",
           "downloadURL": "https://dl.twoyi.ai/twoyi_1.6.2_980.ipa",
           "size": 590536949,
@@ -81,18 +81,18 @@
       "subtitle": "Native iOS SSH client with Ghostty terminal",
       "localizedDescription": "Native iOS/iPadOS & macOS SSH client with Ghostty terminal, live telemetry charts, SFTP and iCloud sync.",
       "iconURL": "https://raw.githubusercontent.com/zxfccmm4/tamio/main/Application/TamioMobile/TamioMobile/Application/Assets.xcassets/TamioLogo.imageset/TamioLogo.png",
-      "version": "1.0.1",
-      "versionDate": "2026-12-29",
-      "versionDescription": "### Added\n- **Quick-close buttons and Close All Sessions on macOS and iOS.** Adds hover `×` close buttons on macOS sidebar session rows and sub-terminal rows (fading out trailing tool icons with no overlap), a Close All Sessions button and context menu on the `Sessions` header, and a `Close All Sessions` menu action across macOS sidebar menus, iPad top tab strip context menus, and the iOS tab switcher.\n\n### Fixed\n- **Fixed untappable close (`×`) buttons on the iPad top terminal tab strip.** Moved each tab's close button out of its non-interactive label stack so taps register reliably.\n\n---\n### Downloads\n- **iOS / iPadOS**: `TamioMobile-v1.0.1.ipa` (unsigned sideloadable IPA for AltStore, SideStore, Sideloadly, Feather, or TrollStore)\n- **macOS**: `Tamio-v1.0.1-macOS.dmg` (ad-hoc signed DMG; right-click → Open on first launch if Gatekeeper prompts)\n",
-      "downloadURL": "https://github.com/zxfccmm4/tamio/releases/download/v1.0.1/TamioMobile-v1.0.1.ipa",
-      "size": 34308948,
+      "version": "1.0.9",
+      "versionDate": "2026-12-30",
+      "versionDescription": "## [1.0.9] - 2026-12-30\n\n### Changed\n- **Upgraded macOS buttons and Picker bars to native macOS 26 Liquid Glass.** Migrated `RXNativeButton` (`.primary`, `.secondary`, `.tonal`, `.destructive`, keeping `.ghost` lightweight), `RXMailCategoryPickerView` / `RXMailPickerPillNSView` (wrapped in `NSGlassEffectContainerView` for single-pass GPU fusion), and SwiftUI `RXButtonStyle` (`.bordered`, `.primary`, `.danger`) to native `NSGlassEffectView` / `.glassEffect()` with no extra white rim layers, click pass-through directly to `NSButton`, and automatic fallbacks on macOS 14–15 or Reduce Transparency.\n\n### Fixed\n- **Fixed macOS “What’s New” sheet not closing when clicking Continue from Settings › About.** Added an explicit `onClose` callback to `MacWhatsNewSheet` and wired both AppKit `beginSheet` call sites (`AboutSettingsVC.openWhatsNew` and `MacAboutWindowVC.openWhatsNew`) to call `endSheet(sheet)`, since SwiftUI’s `@Environment(\\.dismiss)` is disconnected from a host `NSWindow`.\n",
+      "downloadURL": "https://github.com/zxfccmm4/tamio/releases/download/v1.0.9/TamioMobile-v1.0.9.ipa",
+      "size": 37333856,
       "versions": [
         {
-          "version": "1.0.1",
-          "date": "2026-12-29",
-          "localizedDescription": "### Added\n- **Quick-close buttons and Close All Sessions on macOS and iOS.** Adds hover `×` close buttons on macOS sidebar session rows and sub-terminal rows (fading out trailing tool icons with no overlap), a Close All Sessions button and context menu on the `Sessions` header, and a `Close All Sessions` menu action across macOS sidebar menus, iPad top tab strip context menus, and the iOS tab switcher.\n\n### Fixed\n- **Fixed untappable close (`×`) buttons on the iPad top terminal tab strip.** Moved each tab's close button out of its non-interactive label stack so taps register reliably.\n\n---\n### Downloads\n- **iOS / iPadOS**: `TamioMobile-v1.0.1.ipa` (unsigned sideloadable IPA for AltStore, SideStore, Sideloadly, Feather, or TrollStore)\n- **macOS**: `Tamio-v1.0.1-macOS.dmg` (ad-hoc signed DMG; right-click → Open on first launch if Gatekeeper prompts)\n",
-          "downloadURL": "https://github.com/zxfccmm4/tamio/releases/download/v1.0.1/TamioMobile-v1.0.1.ipa",
-          "size": 34308948
+          "version": "1.0.9",
+          "date": "2026-12-30",
+          "localizedDescription": "## [1.0.9] - 2026-12-30\n\n### Changed\n- **Upgraded macOS buttons and Picker bars to native macOS 26 Liquid Glass.** Migrated `RXNativeButton` (`.primary`, `.secondary`, `.tonal`, `.destructive`, keeping `.ghost` lightweight), `RXMailCategoryPickerView` / `RXMailPickerPillNSView` (wrapped in `NSGlassEffectContainerView` for single-pass GPU fusion), and SwiftUI `RXButtonStyle` (`.bordered`, `.primary`, `.danger`) to native `NSGlassEffectView` / `.glassEffect()` with no extra white rim layers, click pass-through directly to `NSButton`, and automatic fallbacks on macOS 14–15 or Reduce Transparency.\n\n### Fixed\n- **Fixed macOS “What’s New” sheet not closing when clicking Continue from Settings › About.** Added an explicit `onClose` callback to `MacWhatsNewSheet` and wired both AppKit `beginSheet` call sites (`AboutSettingsVC.openWhatsNew` and `MacAboutWindowVC.openWhatsNew`) to call `endSheet(sheet)`, since SwiftUI’s `@Environment(\\.dismiss)` is disconnected from a host `NSWindow`.\n",
+          "downloadURL": "https://github.com/zxfccmm4/tamio/releases/download/v1.0.9/TamioMobile-v1.0.9.ipa",
+          "size": 37333856
         }
       ]
     },
@@ -213,18 +213,18 @@
       "subtitle": "iOS Wallet 卡面、状态栏与系统自定义工具",
       "localizedDescription": "iOS Wallet card face, status bar & system customization utility (iOS 16.0–27.3 RC)。",
       "iconURL": "https://raw.githubusercontent.com/huami1314/Facet/main/Sources/Assets.xcassets/AppIcon.appiconset/AppIcon.png",
-      "version": "0.4.3",
+      "version": "0.4.5",
       "versionDate": "2026-12-29",
-      "versionDescription": "English | [简体中文](https://github.com/huami1314/Facet/blob/v0.4.3/CHANGELOG_ZH-CN.md)\n\nSupports iOS/iPadOS 27.0–27.2.1.\n\n### Added\n\n- **Status bar clock seconds**: when the time format includes seconds, the clock now ticks live every second instead of only updating each minute.\n- **Custom path replacement (advanced)**: in System Font, replace the font at any system path you specify with a font you pick.\n- **Auto target on import**: importing a Chinese font now auto-selects the Chinese target, so a Chinese font no longer looks \"too large\" on the English slot.\n- **Sort apps by icon color**: a new Home Organizer option that arranges apps into a color order.\n\n### Fixed\n\n- Fixed initialization, file access, and \"Apply\" failing/crashing on more device models, so applying changes now works on those devices.\n- Fixed importing fonts from files other apps provide.\n- Removed an incorrect signing/Bundle ID warning that could appear even when everything was working.\n- Various stability fixes.\n\n",
-      "downloadURL": "https://github.com/huami1314/Facet/releases/download/v0.4.3/Facet_0.4.3.ipa",
-      "size": 4102909,
+      "versionDescription": "English | [简体中文](https://github.com/huami1314/Facet/blob/v0.4.5/CHANGELOG_ZH-CN.md)\n\nSupports iOS/iPadOS 27.0–27.2.1.\n\n### Added\n\n- Lock Screen clock font: import any font to restyle the Lock Screen clock digits, with adjustable size and spacing and a live preview.\n\n",
+      "downloadURL": "https://github.com/huami1314/Facet/releases/download/v0.4.5/Facet_0.4.5.ipa",
+      "size": 4176267,
       "versions": [
         {
-          "version": "0.4.3",
+          "version": "0.4.5",
           "date": "2026-12-29",
-          "localizedDescription": "English | [简体中文](https://github.com/huami1314/Facet/blob/v0.4.3/CHANGELOG_ZH-CN.md)\n\nSupports iOS/iPadOS 27.0–27.2.1.\n\n### Added\n\n- **Status bar clock seconds**: when the time format includes seconds, the clock now ticks live every second instead of only updating each minute.\n- **Custom path replacement (advanced)**: in System Font, replace the font at any system path you specify with a font you pick.\n- **Auto target on import**: importing a Chinese font now auto-selects the Chinese target, so a Chinese font no longer looks \"too large\" on the English slot.\n- **Sort apps by icon color**: a new Home Organizer option that arranges apps into a color order.\n\n### Fixed\n\n- Fixed initialization, file access, and \"Apply\" failing/crashing on more device models, so applying changes now works on those devices.\n- Fixed importing fonts from files other apps provide.\n- Removed an incorrect signing/Bundle ID warning that could appear even when everything was working.\n- Various stability fixes.\n\n",
-          "downloadURL": "https://github.com/huami1314/Facet/releases/download/v0.4.3/Facet_0.4.3.ipa",
-          "size": 4102909
+          "localizedDescription": "English | [简体中文](https://github.com/huami1314/Facet/blob/v0.4.5/CHANGELOG_ZH-CN.md)\n\nSupports iOS/iPadOS 27.0–27.2.1.\n\n### Added\n\n- Lock Screen clock font: import any font to restyle the Lock Screen clock digits, with adjustable size and spacing and a live preview.\n\n",
+          "downloadURL": "https://github.com/huami1314/Facet/releases/download/v0.4.5/Facet_0.4.5.ipa",
+          "size": 4176267
         }
       ]
     },
@@ -279,18 +279,18 @@
       "subtitle": "在 iPhone 上直接安装 SideStore 与 LiveContainer，无需电脑（iOS 17.4+）",
       "localizedDescription": "iLoader X：在 iPhone 本机安装 SideStore 与 LiveContainer，无需电脑（iOS 17.4+，iOS 27 可自配对）。SideInstaller 的 fork。",
       "iconURL": "https://raw.githubusercontent.com/iamgasgass/iLoaderX/main/docs/icon.png",
-      "version": "1.8.1",
-      "versionDate": "2026-12-26",
-      "versionDescription": "**Developer portal, expiry widgets, and anisette made on this iPhone** (with SideInstaller 2.7.1)\n\n- **Developer portal** (Tools): the team's devices, App IDs and app groups, to add and delete, and each App ID's provisioning profile to save.\n- **Expiry widgets** for the Home Screen and the Lock Screen, reminders before an app expires, and Refresh in the background.\n- **SideStore and AltStore open signed in** (Settings › SideStore, AltStore): SideStore with a token, without the password.\n- **Anisette made on this iPhone** (Settings › Anisette Server, off by default): macOS's own ADI, downloaded from Apple, instead of a server.\n- **Client configuration** for it, with everything SideStore's page has, **Reset to defaults** and **Reset adi.pb**.\n- **Sign-in gets past error -20970**. When Apple answers -29004 it goes on to up to 20 anisette identities on each server, or up to 100 made on this iPhone, says which one it's at, and Cancel stops it.\n- **My apps › Delete app**, and the SHA-256 a source gives is checked before an .ipa is kept.\n- New strings translated in all nine languages. Confirmed working on an iPhone.\n\nBuilt with Xcode 27.2 and the iOS 27.2 SDK. Bundle ID `com.iamgasgass.iloaderx`.\n\n- **iLoaderX.ipa**: SideStore, AltStore, LiveContainer, Sideloadly\n- **iLoaderX.tipa**: TrollStore\n\nInstall page: https://iamgasgass.github.io/iLoaderX/\n\niLoader X is a fork of [SideInstaller by FrizzleM](https://github.com/FrizzleM/SideInstaller); it is not the official SideInstaller.\n",
-      "downloadURL": "https://github.com/iamgasgass/iLoaderX/releases/download/v1.8.1/iLoaderX.ipa",
-      "size": 26926827,
+      "version": "1.8.2",
+      "versionDate": "2026-12-29",
+      "versionDescription": "**JIT inside LiveContainer, App IDs and extensions, Update all** (with SideInstaller 2.7.2)\n\n- **Sign-in Apple takes the first time**: a new anisette identity is made with a serial number shaped like a Mac's, as iloader found, and Apple no longer answers -29004. If Apple came to refuse that number, the next are made without it.\n- **SideStore can sign in by itself too**: it's set to say a serial number shaped like a Mac's, without which Apple answers its new identities with -29004, and keeps that and its client info through the clean-up of its first launch.\n- **SideStore opens signed in for real**, inside LiveContainer too: it gets a sign-in of its own, as it can't use iLoader X's. AltStore's password is asked about before it's handed over, and the old `Account.sideconf` that made SideStore ask for a “File Password” at every launch is deleted.\n- **JIT inside LiveContainer** (Tools › JIT, and Shortcuts), and **Auto** picks the mode from the app's own code.\n- **Extensions and App IDs** under Customize: leave out every extension, give each its own App ID, or sign as an App ID the team has already. When iOS refuses an app because of its extensions, the install asks what to do and goes on.\n- **LiveContainer2 and LiveContainer3** (Install › Advanced), sharing LiveContainer's apps.\n- **Sources**: Update all, beta builds, screenshots, a source's apps kept when it can't be reached, and sources with thousands of apps, which froze the page.\n- **Quick refresh** renews apps whose IPA is gone, never signs one from another build's IPA, and does iLoader X's own copy last.\n- **Developer portal**: profiles, renaming, and which app groups and capabilities an App ID has.\n- **Signing**: a library whose signature was cut off by another tool, and a 64-bit universal one (`fat64`), are signed.\n- An install waits for the 2FA code on iOS 26 and later, Location reads more CSV files, and an app opens again after Customize takes two libraries out of it.\n- **Not yet tried on an iPhone:** this vers",
+      "downloadURL": "https://github.com/iamgasgass/iLoaderX/releases/download/v1.8.2/iLoaderX.ipa",
+      "size": 27621478,
       "versions": [
         {
-          "version": "1.8.1",
-          "date": "2026-12-26",
-          "localizedDescription": "**Developer portal, expiry widgets, and anisette made on this iPhone** (with SideInstaller 2.7.1)\n\n- **Developer portal** (Tools): the team's devices, App IDs and app groups, to add and delete, and each App ID's provisioning profile to save.\n- **Expiry widgets** for the Home Screen and the Lock Screen, reminders before an app expires, and Refresh in the background.\n- **SideStore and AltStore open signed in** (Settings › SideStore, AltStore): SideStore with a token, without the password.\n- **Anisette made on this iPhone** (Settings › Anisette Server, off by default): macOS's own ADI, downloaded from Apple, instead of a server.\n- **Client configuration** for it, with everything SideStore's page has, **Reset to defaults** and **Reset adi.pb**.\n- **Sign-in gets past error -20970**. When Apple answers -29004 it goes on to up to 20 anisette identities on each server, or up to 100 made on this iPhone, says which one it's at, and Cancel stops it.\n- **My apps › Delete app**, and the SHA-256 a source gives is checked before an .ipa is kept.\n- New strings translated in all nine languages. Confirmed working on an iPhone.\n\nBuilt with Xcode 27.2 and the iOS 27.2 SDK. Bundle ID `com.iamgasgass.iloaderx`.\n\n- **iLoaderX.ipa**: SideStore, AltStore, LiveContainer, Sideloadly\n- **iLoaderX.tipa**: TrollStore\n\nInstall page: https://iamgasgass.github.io/iLoaderX/\n\niLoader X is a fork of [SideInstaller by FrizzleM](https://github.com/FrizzleM/SideInstaller); it is not the official SideInstaller.\n",
-          "downloadURL": "https://github.com/iamgasgass/iLoaderX/releases/download/v1.8.1/iLoaderX.ipa",
-          "size": 26926827
+          "version": "1.8.2",
+          "date": "2026-12-29",
+          "localizedDescription": "**JIT inside LiveContainer, App IDs and extensions, Update all** (with SideInstaller 2.7.2)\n\n- **Sign-in Apple takes the first time**: a new anisette identity is made with a serial number shaped like a Mac's, as iloader found, and Apple no longer answers -29004. If Apple came to refuse that number, the next are made without it.\n- **SideStore can sign in by itself too**: it's set to say a serial number shaped like a Mac's, without which Apple answers its new identities with -29004, and keeps that and its client info through the clean-up of its first launch.\n- **SideStore opens signed in for real**, inside LiveContainer too: it gets a sign-in of its own, as it can't use iLoader X's. AltStore's password is asked about before it's handed over, and the old `Account.sideconf` that made SideStore ask for a “File Password” at every launch is deleted.\n- **JIT inside LiveContainer** (Tools › JIT, and Shortcuts), and **Auto** picks the mode from the app's own code.\n- **Extensions and App IDs** under Customize: leave out every extension, give each its own App ID, or sign as an App ID the team has already. When iOS refuses an app because of its extensions, the install asks what to do and goes on.\n- **LiveContainer2 and LiveContainer3** (Install › Advanced), sharing LiveContainer's apps.\n- **Sources**: Update all, beta builds, screenshots, a source's apps kept when it can't be reached, and sources with thousands of apps, which froze the page.\n- **Quick refresh** renews apps whose IPA is gone, never signs one from another build's IPA, and does iLoader X's own copy last.\n- **Developer portal**: profiles, renaming, and which app groups and capabilities an App ID has.\n- **Signing**: a library whose signature was cut off by another tool, and a 64-bit universal one (`fat64`), are signed.\n- An install waits for the 2FA code on iOS 26 and later, Location reads more CSV files, and an app opens again after Customize takes two libraries out of it.\n- **Not yet tried on an iPhone:** this vers",
+          "downloadURL": "https://github.com/iamgasgass/iLoaderX/releases/download/v1.8.2/iLoaderX.ipa",
+          "size": 27621478
         }
       ]
     },
@@ -323,18 +323,18 @@
       "subtitle": "在 iOS 本机导入 3u FairPlay 加密包安装，无需电脑（iOS 17+）",
       "localizedDescription": "3uFPSync-iOS：在 iPhone / iPad 本机导入 3u 的 FairPlay 加密安装包（.3u / .ipa），经内置回环隧道完成授权与安装，无需电脑与 3uTools（iOS 17+；重签需保留 VPN 等 entitlements，免费证书可能无法使用回环隧道）。",
       "iconURL": "https://raw.githubusercontent.com/soci-art/3uFPSync-iOS/main/docs/icon.png",
-      "version": "1.1.0",
-      "versionDate": "2026-12-29",
-      "versionDescription": "简体中文 | [English](https://github.com/soci-art/3uFPSync-iOS/blob/main/docs/RELEASE-1.1.0.en.md)\n\n> [!WARNING]\n> **iOS 15/16 的 classic 首次授权、TLS ATC 仍未真机验证（本次修复依据 issue #16 的日志与代码路径核对）。**\n> 遇到问题请提交到仓库 issues：https://github.com/soci-art/3uFPSync-iOS/issues\n\n# 3uFPSync-iOS v1.1.0（build 2）\n\n## 修复内容\n\n### iOS 15/16 授权与安装\n- 修复 iOS 15/16「设备授权 / 重新授权」报 `code=15 InvalidService`（issue #16）：设备授权改为走 classic 回环路径（此前被排除，落入 iOS 17+ 的 CoreDeviceProxy / RSD 路径）；缺 classic 配对或 10.7.0.1:62078 不可达时给出明确提示\n- classic `com.apple.atc` 不再发送 RSDCheckin（该消息只属于 iOS 17+ 的 `.shim.remote` 服务），修复 ATC 帧错位\n- 重新授权完成后直接结束，不再进入 IPA 处理阶段\n- 经典路径安装遇 keybag 授权类失败（`e8008018` / `ApplicationVerificationFailed` / code signature / keybag 等）时，自动执行一次授权同步并重试安装\n- 授权后离线安装：跳过在线授权，阶段/日志显示「使用已保存的设备授权」「已授权，跳过 step2 / ATC / step3 在线认证」\n- classic ATC 的 TLS 读写等待改为 25 s / 15 s（原 8 s），超时统一由 30 s watchdog 判定；明文 ATC 读超时 3 s → 10 s\n- 修复 classic ATC 连接与 AFC socket 未关闭的问题\n- 取消安装时统一显示「已取消」，不再显示底层 socket / AFC 原始错误\n\n### 免 VPN 直连\n- 免 VPN 直连（ldprobe + CoreDeviceProxy）仅限 iOS 26.4 及以上；iOS 17–26.3 复合配对直接走远程配对 + 回环，纯传统配对给出「需要远程配对」提示\n- 主页状态：iOS 17–26.3 显示「免 VPN · 需 iOS 26.4+」；iOS 15/16 显示「iOS 15/16 · 需开启回环」\n\n### 其它\n- 授权状态（首次授权时间）继续保存在 Keychain，按 3u / i4 分开；卸载、重装、更换或清除配对文件不会清除授权状态\n- 构建号升至 2（版本号仍为 1.1.0）\n\n## 兼容性\n\n- 最低系统：iOS 15.0\n- iOS 15/16：classic 回环路径（需开启内置回环或 LocalDevVPN，10.7.0.1:62078 可达）\n- iOS 17/18/26/27：RSD / RemotePairing；免 VPN 直连需 iOS 26.4+\n- 无线配对：iOS 27\n\n## 已知限制\n\n- 内置回环需要签名带 NetworkExtension 权限；无权限时使用 LocalDevVPN 或外部回环\n- 其他账户加密的 IPA 需要填写源 FairPlay 凭证\n- aid 路线已移除\n- iOS 15/16 的 classic 首次授权、TLS ATC 尚未真机验证\n\n## 校验\n\nSHA-256（`3uFPSync-iOS-1.1.0-unsigned.ipa`，build 2）：\n`541a2833b5d21d0a7b580ccad0c23120d9a5375408a71b494e44949125f3e721`\n",
-      "downloadURL": "https://github.com/soci-art/3uFPSync-iOS/releases/download/v1.1.0/3uFPSync-iOS-1.1.0-unsigned.ipa",
-      "size": 9889565,
+      "version": "1.1.0-build5",
+      "versionDate": "2026-12-30",
+      "versionDescription": "简体中文 | [English](https://github.com/soci-art/3uFPSync-iOS/blob/main/docs/RELEASE-1.1.0-build5.en.md)\n\n> [!WARNING]\n> **此版本为针对 iOS 15/16 系统的修复版本，iOS 17 及以上系统可以忽略。**\n> 遇到问题请提交到仓库 issues：https://github.com/soci-art/3uFPSync-iOS/issues\n\n# 3uFPSync-iOS v1.1.0 (build 5)\n\n## 修复内容\n\n- 修复 iOS 15/16 授权时提示「响应包被截断」导致授权失败的问题（issue #18）\n\n## 兼容性\n\n- 最低系统：iOS 15.0\n- iOS 15/16：classic 回环路径（内置回环或 LocalDevVPN，`10.7.0.1:62078` 可达）\n- iOS 17/18/26/27：RSD / RemotePairing；免 VPN 直连需 iOS 26.4+\n- 无线配对：iOS 27\n\n## 已知限制\n\n- 内置回环需要签名带 NetworkExtension 权限（packet-tunnel-provider 与 allow-vpn）；无权限时请用 LocalDevVPN 或其它外部回环\n- 其他账户加密的 IPA 需要填写源 FairPlay 凭证\n- aid 路线已移除\n- iOS 15/16 的 classic 首次授权、TLS ATC 仍在真机验证中\n\n## 校验\n\nSHA-256（`3uFPSync-iOS-1.1.0-build5-unsigned.ipa`，build 5）：\n`5ef0d525c07eb4df624ef479f8b9c3691a9a2e4dcec4ccca02fe211d9e8dca69`\n",
+      "downloadURL": "https://github.com/soci-art/3uFPSync-iOS/releases/download/v1.1.0-build5/3uFPSync-iOS-1.1.0-build5-unsigned.ipa",
+      "size": 9889964,
       "versions": [
         {
-          "version": "1.1.0",
-          "date": "2026-12-29",
-          "localizedDescription": "简体中文 | [English](https://github.com/soci-art/3uFPSync-iOS/blob/main/docs/RELEASE-1.1.0.en.md)\n\n> [!WARNING]\n> **iOS 15/16 的 classic 首次授权、TLS ATC 仍未真机验证（本次修复依据 issue #16 的日志与代码路径核对）。**\n> 遇到问题请提交到仓库 issues：https://github.com/soci-art/3uFPSync-iOS/issues\n\n# 3uFPSync-iOS v1.1.0（build 2）\n\n## 修复内容\n\n### iOS 15/16 授权与安装\n- 修复 iOS 15/16「设备授权 / 重新授权」报 `code=15 InvalidService`（issue #16）：设备授权改为走 classic 回环路径（此前被排除，落入 iOS 17+ 的 CoreDeviceProxy / RSD 路径）；缺 classic 配对或 10.7.0.1:62078 不可达时给出明确提示\n- classic `com.apple.atc` 不再发送 RSDCheckin（该消息只属于 iOS 17+ 的 `.shim.remote` 服务），修复 ATC 帧错位\n- 重新授权完成后直接结束，不再进入 IPA 处理阶段\n- 经典路径安装遇 keybag 授权类失败（`e8008018` / `ApplicationVerificationFailed` / code signature / keybag 等）时，自动执行一次授权同步并重试安装\n- 授权后离线安装：跳过在线授权，阶段/日志显示「使用已保存的设备授权」「已授权，跳过 step2 / ATC / step3 在线认证」\n- classic ATC 的 TLS 读写等待改为 25 s / 15 s（原 8 s），超时统一由 30 s watchdog 判定；明文 ATC 读超时 3 s → 10 s\n- 修复 classic ATC 连接与 AFC socket 未关闭的问题\n- 取消安装时统一显示「已取消」，不再显示底层 socket / AFC 原始错误\n\n### 免 VPN 直连\n- 免 VPN 直连（ldprobe + CoreDeviceProxy）仅限 iOS 26.4 及以上；iOS 17–26.3 复合配对直接走远程配对 + 回环，纯传统配对给出「需要远程配对」提示\n- 主页状态：iOS 17–26.3 显示「免 VPN · 需 iOS 26.4+」；iOS 15/16 显示「iOS 15/16 · 需开启回环」\n\n### 其它\n- 授权状态（首次授权时间）继续保存在 Keychain，按 3u / i4 分开；卸载、重装、更换或清除配对文件不会清除授权状态\n- 构建号升至 2（版本号仍为 1.1.0）\n\n## 兼容性\n\n- 最低系统：iOS 15.0\n- iOS 15/16：classic 回环路径（需开启内置回环或 LocalDevVPN，10.7.0.1:62078 可达）\n- iOS 17/18/26/27：RSD / RemotePairing；免 VPN 直连需 iOS 26.4+\n- 无线配对：iOS 27\n\n## 已知限制\n\n- 内置回环需要签名带 NetworkExtension 权限；无权限时使用 LocalDevVPN 或外部回环\n- 其他账户加密的 IPA 需要填写源 FairPlay 凭证\n- aid 路线已移除\n- iOS 15/16 的 classic 首次授权、TLS ATC 尚未真机验证\n\n## 校验\n\nSHA-256（`3uFPSync-iOS-1.1.0-unsigned.ipa`，build 2）：\n`541a2833b5d21d0a7b580ccad0c23120d9a5375408a71b494e44949125f3e721`\n",
-          "downloadURL": "https://github.com/soci-art/3uFPSync-iOS/releases/download/v1.1.0/3uFPSync-iOS-1.1.0-unsigned.ipa",
-          "size": 9889565
+          "version": "1.1.0-build5",
+          "date": "2026-12-30",
+          "localizedDescription": "简体中文 | [English](https://github.com/soci-art/3uFPSync-iOS/blob/main/docs/RELEASE-1.1.0-build5.en.md)\n\n> [!WARNING]\n> **此版本为针对 iOS 15/16 系统的修复版本，iOS 17 及以上系统可以忽略。**\n> 遇到问题请提交到仓库 issues：https://github.com/soci-art/3uFPSync-iOS/issues\n\n# 3uFPSync-iOS v1.1.0 (build 5)\n\n## 修复内容\n\n- 修复 iOS 15/16 授权时提示「响应包被截断」导致授权失败的问题（issue #18）\n\n## 兼容性\n\n- 最低系统：iOS 15.0\n- iOS 15/16：classic 回环路径（内置回环或 LocalDevVPN，`10.7.0.1:62078` 可达）\n- iOS 17/18/26/27：RSD / RemotePairing；免 VPN 直连需 iOS 26.4+\n- 无线配对：iOS 27\n\n## 已知限制\n\n- 内置回环需要签名带 NetworkExtension 权限（packet-tunnel-provider 与 allow-vpn）；无权限时请用 LocalDevVPN 或其它外部回环\n- 其他账户加密的 IPA 需要填写源 FairPlay 凭证\n- aid 路线已移除\n- iOS 15/16 的 classic 首次授权、TLS ATC 仍在真机验证中\n\n## 校验\n\nSHA-256（`3uFPSync-iOS-1.1.0-build5-unsigned.ipa`，build 5）：\n`5ef0d525c07eb4df624ef479f8b9c3691a9a2e4dcec4ccca02fe211d9e8dca69`\n",
+          "downloadURL": "https://github.com/soci-art/3uFPSync-iOS/releases/download/v1.1.0-build5/3uFPSync-iOS-1.1.0-build5-unsigned.ipa",
+          "size": 9889964
         }
       ]
     },
@@ -357,6 +357,28 @@
           "localizedDescription": "## What's New\n\n1. Fixed an issue causing Apple ID sign-in failures that occurred today\n2. Refinements, enhancements, and fixes across features, details, and overall experience for better usability and higher efficiency\n\n## 更新日志\n\n1. 修复今天出现的Apple ID登录失败问题\n2. 一些问题、功能、细节和体验等优化、增强和修复，体验更好，效率更高\n",
           "downloadURL": "https://github.com/zhosix/sidekite/releases/download/v2.3.2/SideKite_2.3.2.ipa",
           "size": 64589454
+        }
+      ]
+    },
+    {
+      "name": "LiveContainer+SideStore",
+      "bundleIdentifier": "com.kdt.livecontainer",
+      "developerName": "hugeBlack",
+      "subtitle": "Run iOS apps without actually installing them!",
+      "localizedDescription": "Run iOS apps in a container. Nightly build with built-in SideStore.",
+      "iconURL": "https://raw.githubusercontent.com/LiveContainer/LiveContainer/main/screenshots/AppIcon1024.png",
+      "version": "3.8.18",
+      "versionDate": "2026-12-27",
+      "versionDescription": "> [!NOTE]\r\n> LiveContainer+SideStore ipa has been updated to fix the signing in issue\r\n> The fix is by BariStore (from itzzArshad's repo). We will switch back to SideStore's official fix once they've done it\r\n\r\n**Commit:** [527ea7ec64b4a2ac9de4016cc7d20969a32e81f1](https://github.com/LiveContainer/LiveContainer/commit/527ea7ec64b4a2ac9de4016cc7d20969a32e81f1)\r\n**Message:** allow add-on to set badge for a tab\r\n\r\nThis is a nightly release [created automatically with GitHub Actions workflow](https://github.com/LiveContainer/LiveContainer/actions/runs/52115113882/attempts/1).",
+      "downloadURL": "https://github.com/LiveContainer/LiveContainer/releases/download/nightly/LiveContainer%2BSideStore.ipa",
+      "size": 22123736,
+      "versions": [
+        {
+          "version": "3.8.18",
+          "date": "2026-12-27",
+          "localizedDescription": "> [!NOTE]\r\n> LiveContainer+SideStore ipa has been updated to fix the signing in issue\r\n> The fix is by BariStore (from itzzArshad's repo). We will switch back to SideStore's official fix once they've done it\r\n\r\n**Commit:** [527ea7ec64b4a2ac9de4016cc7d20969a32e81f1](https://github.com/LiveContainer/LiveContainer/commit/527ea7ec64b4a2ac9de4016cc7d20969a32e81f1)\r\n**Message:** allow add-on to set badge for a tab\r\n\r\nThis is a nightly release [created automatically with GitHub Actions workflow](https://github.com/LiveContainer/LiveContainer/actions/runs/52115113882/attempts/1).",
+          "downloadURL": "https://github.com/LiveContainer/LiveContainer/releases/download/nightly/LiveContainer%2BSideStore.ipa",
+          "size": 22123736
         }
       ]
     },
@@ -995,19 +1017,19 @@
       "iconURL": "https://raw.githubusercontent.com/FrizzleM/SideInstaller/main/ios-app/Assets.xcassets/AppIcon.appiconset/AppIcon~ios-marketing.png",
       "subtitle": "An an app that installs Sidestore on iOS 27, fully on-device",
       "localizedDescription": "Install SideStore and LiveContainer directly on your iPhone. No PC required.",
-      "version": "2.7.3",
-      "versionDate": "2026-12-28T11:36:44Z",
-      "versionDescription": "## v2.7.3: Sign-in gets past error -29004\n\n### Fixed\n- **Sign-in no longer stops at error -29004**, \"possible environment mismatch\". Apple turns down most new anisette identities made without a serial number, so SideInstaller now makes them with one, as iLoader does. A first sign-in takes seconds instead of minutes. If you're signed in, you stay signed in.\n- **A new SideStore installed by SideInstaller gets the same serial number**, so its own sign-in shouldn't stop there either. A SideStore you've already opened is left as it is: the [README](https://github.com/FrizzleM/SideInstaller#sign-in-stops-at-error--29004) has the steps for it.\n\n### Can't sign in to update?\nIn 2.7.2, go to **Settings › Anisette Server › Client config**, enter `C02000000000` (C02 and nine zeros) as the serial number, save, and sign in again.",
-      "downloadURL": "https://github.com/FrizzleM/SideInstaller/releases/download/v2.7.3/SideInstaller.ipa",
-      "size": 14065473,
+      "version": "2.7.4",
+      "versionDate": "2026-12-29T17:56:23Z",
+      "versionDescription": "## v2.7.4: Very large sources no longer hang Sources\n\n### Fixed\n- **A very large source no longer hangs Sources** (#280). With a source of some 11,000 apps the page built a row for every app at once and decoded every icon at full size, so iOS closed SideInstaller a few seconds after the page was opened, every time, and the source could not be removed. The list now builds only the rows on screen, icons are decoded at the size they are drawn, off the main thread, and the list of apps is sorted once per change, not on every redraw.",
+      "downloadURL": "https://github.com/FrizzleM/SideInstaller/releases/download/v2.7.4/SideInstaller.ipa",
+      "size": 14075619,
       "versions": [
         {
-          "version": "2.7.3",
-          "date": "2026-12-28T11:36:44Z",
-          "downloadURL": "https://github.com/FrizzleM/SideInstaller/releases/download/v2.7.3/SideInstaller.ipa",
-          "localizedDescription": "## v2.7.3: Sign-in gets past error -29004\n\n### Fixed\n- **Sign-in no longer stops at error -29004**, \"possible environment mismatch\". Apple turns down most new anisette identities made without a serial number, so SideInstaller now makes them with one, as iLoader does. A first sign-in takes seconds instead of minutes. If you're signed in, you stay signed in.\n- **A new SideStore installed by SideInstaller gets the same serial number**, so its own sign-in shouldn't stop there either. A SideStore you've already opened is left as it is: the [README](https://github.com/FrizzleM/SideInstaller#sign-in-stops-at-error--29004) has the steps for it.\n\n### Can't sign in to update?\nIn 2.7.2, go to **Settings › Anisette Server › Client config**, enter `C02000000000` (C02 and nine zeros) as the serial number, save, and sign in again.",
-          "size": 14065473,
-          "sha256": "4daeea5e6349d4fc6c894d4937301ab18dede0f4145164226b612543be2fc5dc"
+          "version": "2.7.4",
+          "date": "2026-12-29T17:56:23Z",
+          "downloadURL": "https://github.com/FrizzleM/SideInstaller/releases/download/v2.7.4/SideInstaller.ipa",
+          "localizedDescription": "## v2.7.4: Very large sources no longer hang Sources\n\n### Fixed\n- **A very large source no longer hangs Sources** (#280). With a source of some 11,000 apps the page built a row for every app at once and decoded every icon at full size, so iOS closed SideInstaller a few seconds after the page was opened, every time, and the source could not be removed. The list now builds only the rows on screen, icons are decoded at the size they are drawn, off the main thread, and the list of apps is sorted once per change, not on every redraw.",
+          "size": 14075619,
+          "sha256": "27d1360461cbf82eaf48c993b5a9d64e0399c73b4730e856cd207c9f26acc5ed"
         }
       ]
     },
@@ -1018,19 +1040,19 @@
       "iconURL": "https://raw.githubusercontent.com/FrizzleM/Nightflix/main/NightFlix/Assets.xcassets/AppIcon.appiconset/AppIcon-Light.png",
       "subtitle": "An iOS movie and series streaming app",
       "localizedDescription": "New here? Read the wiki",
-      "version": "3.0.1",
-      "versionDate": "2026-11-27T10:15:25Z",
-      "versionDescription": "- Fixes player buttons (fullscreen, settings, skip) that often did not respond to taps. Ad scripts on the player page were swallowing every tap; they can no longer block the player's controls.\n- Note: when the player's controls have hidden themselves, the first tap only brings them back, as in Safari.",
-      "downloadURL": "https://github.com/FrizzleM/Nightflix/releases/download/v3.0.1/Nightflix.ipa",
-      "size": 6318722,
+      "version": "3.0.2",
+      "versionDate": "2026-12-29T20:33:58Z",
+      "versionDescription": "- Fixes the season and episode at the top of the player, which didn't change when the next episode started.\n- Fixes the progress bar and episode in Continue Watching, which stopped updating. Tapping a title there resumes where you left off again.",
+      "downloadURL": "https://github.com/FrizzleM/Nightflix/releases/download/v3.0.2/Nightflix.ipa",
+      "size": 6306028,
       "versions": [
         {
-          "version": "3.0.1",
-          "date": "2026-11-27T10:15:25Z",
-          "downloadURL": "https://github.com/FrizzleM/Nightflix/releases/download/v3.0.1/Nightflix.ipa",
-          "localizedDescription": "- Fixes player buttons (fullscreen, settings, skip) that often did not respond to taps. Ad scripts on the player page were swallowing every tap; they can no longer block the player's controls.\n- Note: when the player's controls have hidden themselves, the first tap only brings them back, as in Safari.",
-          "size": 6318722,
-          "sha256": "f6772dc96cec57d1eeef0cc4bcabfd29eb1a05ba1ca260d328f50767e362527a"
+          "version": "3.0.2",
+          "date": "2026-12-29T20:33:58Z",
+          "downloadURL": "https://github.com/FrizzleM/Nightflix/releases/download/v3.0.2/Nightflix.ipa",
+          "localizedDescription": "- Fixes the season and episode at the top of the player, which didn't change when the next episode started.\n- Fixes the progress bar and episode in Continue Watching, which stopped updating. Tapping a title there resumes where you left off again.",
+          "size": 6306028,
+          "sha256": "db50bce9711dbbd2b1bfe05401849eb546ec6ba1e612adc11eebc83b0ded4f0d"
         }
       ],
       "screenshotURLs": [
@@ -1063,41 +1085,6 @@
           "NSLocationAlwaysAndWhenInUseUsageDescription": "Swipt gets your approximate location only to keep automating this device while you use other apps or the device is locked. It doesn’t keep your location or send it anywhere.",
           "NSLocationWhenInUseUsageDescription": "Swipt gets your approximate location only to keep automating this device while you use other apps or the device is locked. It doesn’t keep your location or send it anywhere."
         }
-      }
-    },
-    {
-      "name": "LiveContainer+SideStore",
-      "bundleIdentifier": "com.kdt.livecontainer",
-      "developerName": "hugeBlack",
-      "subtitle": "Run iOS apps without actually installing them!",
-      "localizedDescription": "Run iOS apps in a container. Nightly build with built-in SideStore.",
-      "iconURL": "https://raw.githubusercontent.com/LiveContainer/LiveContainer/main/screenshots/AppIcon1024.png",
-      "tintColor": "741eff",
-      "category": "utilities",
-      "screenshotURLs": [
-        "https://raw.githubusercontent.com/LiveContainer/LiveContainer/main/screenshots/1.png"
-      ],
-      "version": "3.8.18",
-      "versionDate": "2026-12-27T13:27:13Z",
-      "versionDescription": "Nightly Release @ 20261227. Allow add-on to show badges (only for 3app variant). Bump version to 3.8.18.",
-      "downloadURL": "https://github.com/LiveContainer/LiveContainer/releases/download/nightly/LiveContainer%2BSideStore.ipa",
-      "size": 22045396,
-      "versions": [
-        {
-          "version": "3.8.18",
-          "date": "2026-12-27T13:27:13Z",
-          "downloadURL": "https://github.com/LiveContainer/LiveContainer/releases/download/nightly/LiveContainer%2BSideStore.ipa",
-          "size": 22045396
-        }
-      ],
-      "appPermissions": {
-        "entitlements": [
-          "com.apple.developer.kernel.increased-memory-limit",
-          "com.apple.developer.kernel.extended-virtual-addressing",
-          "com.apple.security.application-groups",
-          "com.apple.developer.networking.vpn.api"
-        ],
-        "privacy": {}
       }
     }
   ]
