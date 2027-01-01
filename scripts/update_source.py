@@ -227,6 +227,16 @@ APPS = [
         # 一体版资产名固定，区别于本体版 LiveContainer.ipa
         "asset_match": "LiveContainer+SideStore.ipa",
     },
+    {
+        "name": "jinsb",
+        "bundleIdentifier": "com.34306.jinsb",
+        "developerName": "34306",
+        "subtitle": "SpringBoard tweak injection for iOS 27",
+        "localizedDescription": "A random injection tool for SpringBoard and apps. Does not work in LiveContainer; install the IPA directly with a signing tool that keeps arm64e.",
+        "kind": "github",
+        "repo": "34306/jinsb",
+        "iconURL": "https://raw.githubusercontent.com/34306/jinsb/main/jinsb/Assets.xcassets/AppIcon.appiconset/AppIcon-1024.png",
+    },
 ]
 
 
